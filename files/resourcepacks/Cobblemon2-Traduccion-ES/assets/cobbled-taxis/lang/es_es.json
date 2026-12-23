@@ -1,0 +1,18 @@
+{
+  "block.cobbled-taxis.taxi_point": "Parada de Taxi",
+  "screen.cobbled-taxis.naming": "Nombra esta parada de taxi",
+  "screen.cobbled-taxis.name": "Nombre",
+  "screen.cobbled-taxis.confirm": "Confirmar",
+  "screen.cobbled-taxis.public": "Pública",
+  "screen.cobbled-taxis.private": "Privada",
+  "screen.cobbled-taxis.picker": "¿Adónde vamos?",
+  "screen.cobbled-taxis.depart": "Salir",
+  "screen.cobbled-taxis.edit": "Renombrar",
+  "screen.cobbled-taxis.distance": "%s bloques",
+  "screen.cobbled-taxis.distance_owned": "%s bloques · %s",
+  "screen.cobbled-taxis.no_destinations": "Aún no hay destinos. Visita otra parada de taxi para añadirla a tus rutas.",
+  "message.cobbled-taxis.returned": "Tu taxi no pudo llegar. Has vuelto a %s.",
+  "message.cobbled-taxis.pad_blocked": "No hay espacio para que aterrice un taxi aquí.",
+  "message.cobbled-taxis.unreachable": "Ese destino ya no está disponible.",
+  "message.cobbled-taxis.not_yours": "%s pertenece a otra persona."
+}

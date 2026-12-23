@@ -1,0 +1,113 @@
+{
+  "configVersion": 6,
+  "defaultPose": "cobblemonbattleanimations:classic",
+  "battleTypes": {
+    "pvp": true,
+    "npc": true,
+    "wild": true
+  },
+  "allPosesFree": false,
+  "economy": {
+    "provider": "auto",
+    "item": "minecraft:emerald",
+    "freeWithoutEconomy": true
+  },
+  "gestures": {
+    "sendOut": true,
+    "recall": true,
+    "commands": true,
+    "recallAfterBattle": true
+  },
+  "adminPermissionLevel": 2,
+  "poseOverrides": {
+    "cobblemonbattleanimations:confident": {
+      "price": 600
+    },
+    "cobblemonbattleanimations:offensive": {
+      "price": 750
+    },
+    "cobblemonbattleanimations:dynamic": {
+      "price": 1000
+    },
+    "cobblemonbattleanimations:heroic": {
+      "price": 1200
+    },
+    "cobblemonbattleanimations:point_up": {
+      "price": 1500
+    },
+    "cobblemonbattleanimations:rat": {
+      "price": 1500
+    },
+    "cobblemonbattleanimations:ninja": {
+      "price": 1800
+    },
+    "cobblemonbattleanimations:absolute_cinema": {
+      "price": 2000
+    },
+    "cobblemonbattleanimations:recoome": {
+      "price": 2000
+    },
+    "cobblemonbattleanimations:burter": {
+      "price": 2000
+    },
+    "cobblemonbattleanimations:guldo": {
+      "price": 2000
+    },
+    "cobblemonbattleanimations:jeice": {
+      "price": 2000
+    },
+    "cobblemonbattleanimations:ginyu": {
+      "price": 2500
+    },
+    "cobblemonbattleanimations:eltopoquegira": {
+      "price": 2500,
+      "spinSpeed": 540.0
+    },
+    "cobblemonbattleanimations:comic": {
+      "price": 2500
+    },
+    "cobblemonbattleanimations:siuuu": {
+      "price": 3000
+    },
+    "cobblemonbattleanimations:messi": {
+      "price": 3000
+    },
+    "cobblemonbattleanimations:the_thinker": {
+      "price": 3000
+    },
+    "cobblemonbattleanimations:red_trainer": {
+      "price": 3000
+    },
+    "cobblemonbattleanimations:samurai": {
+      "price": 3500
+    },
+    "cobblemonbattleanimations:basic_instinct": {
+      "price": 3500
+    },
+    "cobblemonbattleanimations:frieza": {
+      "price": 4000
+    },
+    "cobblemonbattleanimations:knight_stance": {
+      "price": 4000
+    },
+    "cobblemonbattleanimations:joseph": {
+      "price": 4000
+    },
+    "cobblemonbattleanimations:knight_oath": {
+      "price": 4500
+    },
+    "cobblemonbattleanimations:jotaro": {
+      "price": 4500
+    },
+    "cobblemonbattleanimations:dio": {
+      "price": 5000
+    },
+    "cobblemonbattleanimations:lazy_bones": {
+      "price": 5000,
+      "effectColor": "#1E90FF"
+    },
+    "cobblemonbattleanimations:low_class_warrior": {
+      "price": 6000
+    }
+  }
+}

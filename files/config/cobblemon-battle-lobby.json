@@ -1,0 +1,6 @@
+{
+  "useCobblemonDistances": true,
+  "fallbackPvpMaxDistance": 32.0,
+  "fallbackSpectateMaxDistance": 64.0,
+  "defaultPreviewSeconds": 60
+}

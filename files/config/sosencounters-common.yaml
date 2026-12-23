@@ -1,0 +1,77 @@
+CHAINING:
+    # Chaining thresholds for IV floors
+    iv_thresholds:
+        5: 1
+        10: 2
+        20: 3
+        30: 4
+
+    # Chaining thresholds for number of shiny rolls per spawn
+    shiny_thresholds:
+        11: 5
+        21: 9
+        31: 13
+
+    # Chaining thresholds for hidden ability chances
+    ha_thresholds:
+        10: 0.05
+        20: 0.1
+        30: 0.15
+
+    # The chance for Pokemon from SOS calls to have a matching nature if the player's Pokemon has Synchronize
+    synchronize_rate: 0.5
+
+    # Whether Pokemon from SOS battles give double EVs
+    ev_bonus: true
+
+SPAWNING:
+    # SOS call rates based on the Pokémon's base catch rate (1 - 255)
+    call_rates:
+        1: 0.03
+        50: 0.06
+        100: 0.09
+        200: 0.15
+
+    # The default minimum and maximum level offset relative to the calling Pokémon
+    default_level_offset:
+        min: -5
+        max: 0
+
+    # A list of Pokémon labels to blacklist from encounters.
+    label_blacklist:
+      - legendary
+      - mythical
+      - ultra_beast
+      - paradox
+
+    # A list of Pokémon properties to blacklist from encounters. Supports property strings such as "rattata alolan".
+    pokemon_blacklist:
+      - floette flower=eternal
+
+    # A list of Pokémon aspects to blacklist from encounters.
+    aspects_blacklist:
+      - raid-boss
+
+    # A list of dimensions to disable encounters.
+    dimension_blacklist:
+      - cobblemonraiddens:raid_dimension
+      - hyperspace_wormholes:hyperspace
+
+    # A list of SOS spawn overriders from Pokémon properties. Supports property strings such as "rattata alolan".
+    # SOS spawning will always be based on the original Pokémon at the start of the battle, not whichever Pokémon is currently active.
+    #  
+    # Format:
+    # properties:     The Pokémon properties. Required.
+    # call_rate:      The base probability of the Pokémon making an SOS call. Default: Refer to the `call_rates` config value.
+    # spawn_weights:  A weighted list of Pokémon properties that can spawn from an SOS call. Default: The base, non-baby Pokémon of this evolutionary line.
+    # level_offset:   The minimum and maximum level offset relative to the calling Pokémon. Default: Refer to the `default_level_offset` config value.
+    #  
+    # Example:
+    # -   properties: charizard
+    #     call_rate: 0.03
+    #     spawn_weights:
+    #         charmander: 10.0
+    #     level_offset:
+    #         min: -5
+    #         max: 0
+    spawn_overrides: []

@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 2,
+  "roulettes": [
+    {
+      "id": "main_plates",
+      "name": "Ruleta de Tipos (5 Tablas)",
+      "category": "MAIN_PLATES",
+      "participantMode": "NONE",
+      "spinDurationTicks": 150,
+      "templateLocked": true,
+      "deletable": false,
+      "entries": [
+        {
+          "id": "draco",
+          "label": "Tabla Draco (Castigo)",
+          "colorHex": "#8E44AD",
+          "iconKey": "plate_draco",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Castigo o evento adverso"
+        },
+        {
+          "id": "pradal",
+          "label": "Tabla Pradal (Anuncio)",
+          "colorHex": "#2ECC71",
+          "iconKey": "plate_pradal",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Anuncio especial del servidor"
+        },
+        {
+          "id": "linfa",
+          "label": "Tabla Linfa (Premio)",
+          "colorHex": "#3498DB",
+          "iconKey": "plate_linfa",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Premio o bendición"
+        },
+        {
+          "id": "terrax",
+          "label": "Tabla Terrax (Combate)",
+          "colorHex": "#E67E22",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Combate PvP entre entrenadores"
+        },
+        {
+          "id": "trueno",
+          "label": "Tabla Trueno (Dificultad)",
+          "colorHex": "#F1C40F",
+          "iconKey": "plate_trueno",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Cambio de dificultad"
+        }
+      ]
+    },
+    {
+      "id": "combat_formats",
+      "name": "Tipos de Combate",
+      "category": "COMBAT_FORMAT",
+      "participantMode": "NONE",
+      "spinDurationTicks": 130,
+      "templateLocked": true,
+      "deletable": false,
+      "entries": [
+        {
+          "id": "singles",
+          "label": "Singles 1v1",
+          "colorHex": "#E67E22",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Combate individual 1v1"
+        },
+        {
+          "id": "doubles",
+          "label": "Dobles 2v2",
+          "colorHex": "#D35400",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Combate doble individual"
+        },
+        {
+          "id": "duos",
+          "label": "Dúos (Parejas 2v2)",
+          "colorHex": "#CA6F1E",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Dos parejas de entrenadores"
+        },
+        {
+          "id": "royale",
+          "label": "Battle Royale (4)",
+          "colorHex": "#B03A2E",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Todos contra todos (4 jugadores)"
+        },
+        {
+          "id": "thematic",
+          "label": "Combate Temático",
+          "colorHex": "#9B59B6",
+          "iconKey": "plate_terrax",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Combate con temática especial"
+        }
+      ]
+    },
+    {
+      "id": "participants",
+      "name": "Emparejamientos PvP",
+      "category": "PARTICIPANTS",
+      "participantMode": "SINGLES_1V1",
+      "spinDurationTicks": 140,
+      "templateLocked": true,
+      "deletable": false,
+      "entries": [
+        {
+          "id": "rodrox222",
+          "label": "rodrox222",
+          "colorHex": "#3498DB",
+          "iconKey": "",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "combat_themes",
+      "name": "Temáticas de Combate",
+      "category": "CUSTOM",
+      "participantMode": "NONE",
+      "spinDurationTicks": 130,
+      "templateLocked": false,
+      "deletable": false,
+      "entries": [
+        {
+          "id": "monotype",
+          "label": "Monotype",
+          "colorHex": "#9B59B6",
+          "iconKey": "",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Todos los Pokémon comparten un tipo."
+        },
+        {
+          "id": "no_legendary",
+          "label": "Sin Legendarios",
+          "colorHex": "#3498DB",
+          "iconKey": "",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Prohibidos Pokémon legendarios y míticos."
+        },
+        {
+          "id": "little_cup",
+          "label": "Solo Nivel 5 (Little Cup)",
+          "colorHex": "#2ECC71",
+          "iconKey": "",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": "Solo Pokémon primera etapa."
+        },
+        {
+          "id": "item_62500_4",
+          "label": "asd",
+          "colorHex": "#E67E22",
+          "iconKey": "",
+          "weight": 1,
+          "crossedOut": false,
+          "actionType": "NONE",
+          "actionValue": "",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "manualParticipants": [
+    {
+      "id": "m1",
+      "label": "Entrenador 1",
+      "colorHex": "#3498DB",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "m2",
+      "label": "Entrenador 2",
+      "colorHex": "#E74C3C",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_7054_3",
+      "label": "entrenado 3",
+      "colorHex": "#2ECC71",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_10947_4",
+      "label": "entrenado 4",
+      "colorHex": "#E67E22",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_12493_5",
+      "label": "5",
+      "colorHex": "#E74C3C",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_13364_6",
+      "label": "6",
+      "colorHex": "#F1C40F",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_14086_7",
+      "label": "7",
+      "colorHex": "#9B59B6",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_14913_8",
+      "label": "8",
+      "colorHex": "#3498DB",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_15613_9",
+      "label": "9",
+      "colorHex": "#2ECC71",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    },
+    {
+      "id": "item_17748_10",
+      "label": "10",
+      "colorHex": "#E67E22",
+      "iconKey": "",
+      "weight": 1,
+      "crossedOut": false,
+      "actionType": "NONE",
+      "actionValue": "",
+      "description": ""
+    }
+  ],
+  "scheduleDays": [],
+  "history": [
+    {
+      "id": "0a317700-82df-4079-b214-172f1a744f9f",
+      "timestampMs": 1797833546900,
+      "rouletteId": "main_plates",
+      "rouletteName": "Ruleta de Tipos (5 Tablas)",
+      "savedRoulette": true,
+      "resultLabel": "Tabla Linfa (Premio)",
+      "resultColorHex": "#3498DB",
+      "description": "Premio o bendición",
+      "globalScope": true,
+      "targetPlayer": ""
+    },
+    {
+      "id": "06b2559e-9ae8-4dfe-ab52-3a9603ec8acc",
+      "timestampMs": 1797736954688,
+      "rouletteId": "main_plates",
+      "rouletteName": "Ruleta de Tipos (5 Tablas)",
+      "savedRoulette": true,
+      "resultLabel": "Tabla Draco (Castigo)",
+      "resultColorHex": "#8E44AD",
+      "description": "La penalizacion por muerte aumenta un 20%",
+      "globalScope": true,
+      "targetPlayer": ""
+    }
+  ]
+}

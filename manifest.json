@@ -1,0 +1,4428 @@
+{
+  "pack_name": "Cobblemon Extremo 2.0.0",
+  "version": "2.0.0",
+  "changelog": "Versión inicial Cobblemon Extremo 2.0.0",
+  "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
+  "files": [
+    {
+      "path": "config/accessories.json5",
+      "sha256": "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8",
+      "size": 926,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/almanac/almanac.json5",
+      "sha256": "74f858bad679e77d95b71631286b01564f116c65da8b2e1ab889099f03cae0d7",
+      "size": 1499,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/anime_sendout.json",
+      "sha256": "22a59365a3dd63e7c6b1bdf46008e1142e084bb9c60a9d7bceff21344afb18f5",
+      "size": 281,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/arceusroulette/roulettes.json",
+      "sha256": "ed910b68c2c36192120de15cbeebdad109dd8528ea9c1b7b4b55474336340316",
+      "size": 9147,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/ashpikachu_reborn.json",
+      "sha256": "bb374c072842345649f9e7a1b6b9d7247a6a4dbc1eb5f2f66b5ac814e2f6ca6c",
+      "size": 3823,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/ashpikachu_reborn_client.json",
+      "sha256": "10e21cd482999c0db8e8ccc1e1d8c94a7a4697da5eea191c9b63336076b55780",
+      "size": 251,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/asymmetricbattles-common.yaml",
+      "sha256": "ee892c770bc8557ed85b6c7f8abe250797e3747fafd9ef92b9d7799e5483808b",
+      "size": 536,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/battlecinema.json",
+      "sha256": "601501cc1428e68f1961afaebebc0c4a2fe5d509fcf2fd78c93eb9137757c120",
+      "size": 929,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/betterpingdisplay.json",
+      "sha256": "d9b413555ca6e7add44924c507e5ec5dc8db060f9b04fdfefcd505e61faec0e0",
+      "size": 122,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/biomesoplenty/biome_toggles.json",
+      "sha256": "adcd92e2dd2d6ca3528b4ded3a159fce6f4a3951e815d60494dc277d12289106",
+      "size": 2192,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/biomesoplenty/gameplay.toml",
+      "sha256": "b9abd11468b8f1a0a56024f78e27cc6d79c2cce4cce8754b1ba4f0f44289a741",
+      "size": 109,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/biomesoplenty/generation.toml",
+      "sha256": "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030",
+      "size": 521,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/capture_xp.json",
+      "sha256": "e366ad9e6bec059e8fa8a6f2b2fa6b42fc1c82ac2199abc44b4313e5aedeb81b",
+      "size": 312,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/carpet/default_carpet.conf",
+      "sha256": "dd95721929538c1db8a851cbaf1fe1b8b2327e5e03f382957814b2c5dc05bbf7",
+      "size": 192,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/chiselmon/config.json",
+      "sha256": "b665417a3207876244b5e68964728754f9400fcd470e07a133ca97412bc85ce0",
+      "size": 2190,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/chiselmon/Custom_PC_Wallpapers/assets/cobblemon/textures/gui/pc/wallpaper/instructions.txt",
+      "sha256": "c5ace8994eef47caddecf5a24187c880f93b45f5c05e2b215f53944f628670c7",
+      "size": 863,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/chiselmon/Custom_PC_Wallpapers/pack.mcmeta",
+      "sha256": "e99f5245b1e2b902b94b0d77cfff12ea99ce7691c431cb44aadae5aa1ef4d818",
+      "size": 117,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/chiselmon/filters.json",
+      "sha256": "0c57939c4658b251f8e5dc841e663b15d4425d030c67e4d9e1b880e936de684e",
+      "size": 814,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobble_chunk_manager.json",
+      "sha256": "a6ac58aa1edce717922ac3bbf157dca1d454df77412e9cb2fcfd97941f3328b0",
+      "size": 681,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbleboost.json",
+      "sha256": "17ace1b681638cbd4ab1074b5c823448990634b87f388cf442641f438e096f3d",
+      "size": 778,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblecuisine.json",
+      "sha256": "d62cf266ad2fcac146d9c7949a6b2bd70eab47e5bc2c07e48de4f017bc55f15b",
+      "size": 8477,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbled-taxis/config",
+      "sha256": "d19757e79bd104c576f12a79e3ca6a7467c4d4108f4730c35de925f4841aada4",
+      "size": 311,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledlevels.json",
+      "sha256": "c672ece267b70f221cb81cd3fc5c9e4dd55f898c97a728e432a6362c75fefc61",
+      "size": 4282,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars/client.json",
+      "sha256": "7f772dbb3202da636736ea98587e32da7b4755cde1ec86917d56070c296cea8c",
+      "size": 39,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars/common.json",
+      "sha256": "440c2b14c1857cef3669643058ca461846c799ed7f54446f074d25c100cf87df",
+      "size": 198,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars/default_bank.json",
+      "sha256": "fabb3a4028b6618f4fc1e1957368646920778da625141ac6c39284e879e9a894",
+      "size": 63,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars/default_shop.json",
+      "sha256": "79841608035b5d1bef1c633ca691ede254fef7f7d11ba83647b59784429b2595",
+      "size": 4728,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars_villagers_overhaul_rca/config.json",
+      "sha256": "3fd32052e4e701d23b72f820953591ef3080569c24044d09ac5494c18a585724",
+      "size": 1591,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbledollars_villagers_overhaul_rca/custom_currency.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261220-212351.zip",
+      "sha256": "7797e5d14aec7e2889ac4adc1423335af1987a45ff4302fa0eca23bdc04d79a4",
+      "size": 31698,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261221-035157.zip",
+      "sha256": "aca4d7c1dad6bad4068344032bbe1df3d6a80427c9153bc570fb678e40f3adc7",
+      "size": 65045,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261221-045757.zip",
+      "sha256": "0a58d8320edd7f63f7886d6026e7cd9e84c9a6fe0b36877f4c1b8ecad55266c7",
+      "size": 45639,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261221-061109.zip",
+      "sha256": "e6b29e18cc2e05c58f67ccfb602021903806c2f595bfa4671993bfb8b14b31c4",
+      "size": 46401,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261221-173423.zip",
+      "sha256": "f143098386c886dda0615850fe0f964adc64c2fe62f86256a232755170acf714",
+      "size": 46402,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/backups/backup-20261221-185718.zip",
+      "sha256": "597b26ac4aecb8a14afd98faa0debabae8d2ed0dccb67214b3d88522696cfcd8",
+      "size": 46402,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/banner-sets.properties",
+      "sha256": "7f5271322e3c62f7542708964b210d21184aa78a1a43bd29fa17ee5c67d83b76",
+      "size": 3076,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/chest-loot55.json",
+      "sha256": "5e2e16fb2f3beae3186cf01a2d57a2b2a623c9f3ce48c45963fb67c7c730790b",
+      "size": 817,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-auto-shop.json",
+      "sha256": "06fa58b6e5e67276de5d3da8fc0cd1b27c49143245d8436a8b8e70b59c96e593",
+      "size": 263,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-daily.json",
+      "sha256": "28aa79b85f4b57c6aab874fec304d2cc3f71744131517804ebe2e1e5b5dbc2f2",
+      "size": 38,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-potential-prism.json",
+      "sha256": "51a3eab34e1a969550dcdaabd2f2a4d5aaeadf9e83b3c1f7d96bb2060fdf8272",
+      "size": 326,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-quests.json",
+      "sha256": "626f4bba6ab3dac129bb066f188d292178b55dbca6d94b4a46c3bb8d3c0e965e",
+      "size": 133058,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-shop.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobblegacha-ui.properties",
+      "sha256": "9f3909d6b9f53953f829ceb0d1984e5dc8393fb97943d6e586e7b3fc22a01e1c",
+      "size": 88,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobbleserverutils-auto-rotation.properties",
+      "sha256": "7ee7ec9b8061dc37b87a9296fd20b9363079aaba22038234419c79c58c7b3da9",
+      "size": 357,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobbleserverutils-banners.properties",
+      "sha256": "e9976d067ed51e3da316d07160abd96c5f875d08e7566a06998da3a642bb60d6",
+      "size": 225327,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/cobbleserverutils.json",
+      "sha256": "53018b604118d427eadba70f8041992c06f1f362b272cd02aacc9226439f524e",
+      "size": 9680,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/mode.txt",
+      "sha256": "e43d1feb7fa3a9eefa8b5cf36c80e37094f300f6144d11e9cb31405e4873b165",
+      "size": 10,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblegacha/permissions.json",
+      "sha256": "7601c8760ab03fb8cb4f9761b5fda763f7d9919e2dc7fa7f2fc46b1a1fed2b1c",
+      "size": 2876,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-additions/cobblemon-additions.json",
+      "sha256": "10517e4bcd1d6776b0fd8a19a28706fad488c3e4256ed5030c1b5c1b75a129f7",
+      "size": 213,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-auctions.json",
+      "sha256": "aa626a28f9fe683eda27837cdb514e93e318c5f6bd20949ab6fd09449ec2306b",
+      "size": 393,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras-profiles.json",
+      "sha256": "e3124701c503dc0aacdb121d91bae394fc5b757562eb02327f1c279e7036f3cf",
+      "size": 83,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras-server.json",
+      "sha256": "6e3f0ed5aa64ae9843c1bb36c63f2122b726dc884d98f78d70dbbbde38c219f9",
+      "size": 72,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras.json",
+      "sha256": "1dde980a74230fbc22808bc6daecdfd580882d229e45973ebdbaa6ca06d07ed5",
+      "size": 4027,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras/profiles/profile-1.json",
+      "sha256": "0042e7fd43906674a932b0973d8078592cd9167f678ae29dd7ef8d891704d89f",
+      "size": 4025,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras/profiles/profile-2.json",
+      "sha256": "6479e076d9d0cdeb0ac818293d2b761f24e29a40f0b677fc6292a7e5df944550",
+      "size": 4024,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-extras/profiles/profile-3.json",
+      "sha256": "413ff93e8ec9a186478f6a37913c1d4c1038d7bcc0dc564489df1d41badf5d09",
+      "size": 4021,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-battle-lobby.json",
+      "sha256": "5cdace954853b75545ce478106e1e86d4c8ba093475bc3054707087b88d3e57d",
+      "size": 139,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-clasificacion.json",
+      "sha256": "59f2fca3081e8eda786e9183348429fa02fc392dd2153156d5ae1473e1d1952a",
+      "size": 834,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon-loot-menu/config.json",
+      "sha256": "e25225935c86a979607541eab06fa366313b9c512f3db8b11fe0b93df9dfef82",
+      "size": 377,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon/main.json",
+      "sha256": "500c28d9731ac96b77d21f2a83db9286d6e0369c5763db2d7ac4b25edcabc0eb",
+      "size": 4126,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon/starters.json",
+      "sha256": "35a700a51aaf34806a28e4daa620a58b94f6f866438ec29dc9a2153c128f46ca",
+      "size": 3140,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/bp_boss_mode.json",
+      "sha256": "32846269ccb33af31887c50ff84a8db5e013a735fd29a236a18f47ab6c2c8749",
+      "size": 432,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/bp_per_floor.json",
+      "sha256": "32846269ccb33af31887c50ff84a8db5e013a735fd29a236a18f47ab6c2c8749",
+      "size": 432,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/bp_shop_items.json",
+      "sha256": "76e492ae0cd3d1aa419aea1969e8446ef09a8de820df958e3664e49adf7b8c42",
+      "size": 13968,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/config.json",
+      "sha256": "8a6b8e8e6db4a2e2bb8772ae98da1c238967c2e78b18d4255f51b11a2405badd",
+      "size": 369,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/itemusage.json",
+      "sha256": "b61e3c94075e6be93f87ad91dac52fb977a38e198c5714657706d5f2b71cab8e",
+      "size": 347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/skins/README.txt",
+      "sha256": "a454519966415ca1f88231b3f349fb655235eaa302beb4275d47a1210fb97b0c",
+      "size": 477,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_battle_tower/tasks.json",
+      "sha256": "9465e56eb002cfe2661545cefa3260303765266b87d37409d9daa3c7939657b4",
+      "size": 9574,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_breathers/client.toml",
+      "sha256": "29b1bfcdf6ad61845666cfa05625b191498766e642fe19ad4c6937bf4e0c1a47",
+      "size": 110,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_breathers/server.toml",
+      "sha256": "5e60384a8453c828be2ac2952a49488c254f8cee74c0964fbf734d1943e773c8",
+      "size": 1398,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_build_guides/settings.json",
+      "sha256": "7def12887b51a5d59352822935b1ddbae685e79e6b9f11aa2dc131a97995a1c8",
+      "size": 81,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions.json",
+      "sha256": "490fb4f6c1c53afbea5c0b0bfebf12d079de02ab534a5a8d0236e8fade6f655b",
+      "size": 3738,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions/augments/lucky_charm.json",
+      "sha256": "de03027b5f93108970e6c2a32a9b748cd75eba7735bf45d8f1f7ab17dd2923bc",
+      "size": 381,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions/augments/power_crystal.json",
+      "sha256": "10301282f725265d41d337a0027d0b072b8229e90678592998f5795c0e54f4c5",
+      "size": 391,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions/augments/scholars_lens.json",
+      "sha256": "f82e81a1755670398212250bab1ab00fda124fd0f874a3259b4f695da66bd09f",
+      "size": 384,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions/augments/soothing_bell.json",
+      "sha256": "43073eaa86986610199632d23c0ddc3d92027ef804c920e6a7749a1d798593b3",
+      "size": 378,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_expeditions/augments/swift_feather.json",
+      "sha256": "81cf6beaf3f47cb01bea1630a97b66fc884e9c740e65a7b4fc2c0f3498da0232",
+      "size": 383,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_fatehunt.json",
+      "sha256": "4e4d5fe2b203622167c88388f51019ffb5be34b4b4a82759574143ccdcb37f80",
+      "size": 310,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_fatehunt_extended_pool.json",
+      "sha256": "56a2be5b6feec9e91b3cac1cbb195826a97f09a31fa57c64b2cd2d5d32862f87",
+      "size": 456796,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_fatehunt_pool.json",
+      "sha256": "b6ffc82e450bb416515e5ea3c52c5463fbebd7eb3381b4c2c6b56ec51376f488",
+      "size": 35468,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_oak_package/blue.jsonc",
+      "sha256": "dc3c79d5b2dc9eb75623cefdc3a090f1ae8cd6a822e7423b5151c59a07ca9519",
+      "size": 43761,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_oak_package/general.jsonc",
+      "sha256": "a3867dcb46aefb6664a1fa0debbb19739c188abd67ef3783bda7001066423169",
+      "size": 809,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_oak_package/starter.jsonc",
+      "sha256": "c59042673c7985a9f4b14161dad8f02d348eaf89c9a6a67fbba9c446c0cbdd46",
+      "size": 18154,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_oak_package/yellow.jsonc",
+      "sha256": "4c2c29f0e27dbf4bda9ec252ccbe999d6dfed82c920ca41672d737d2e7459c75",
+      "size": 44262,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_occupied_pokeballs.json",
+      "sha256": "b62d5ce9eb8f0ddd025ef3c9168d40d2cbd8d6b540a9f0c5e7e6d31ed55f2ccf",
+      "size": 59,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_party_extras.json",
+      "sha256": "537906525a39b808a307545c625d88ced443a268870b60774d8a948bb00d2a40",
+      "size": 897,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_pokestops/client.toml",
+      "sha256": "22412074a6b106cb55d7430cd7106cb85e1bb15ca63b82946cda4aeaeff5bad2",
+      "size": 325,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_pokestops/common.toml",
+      "sha256": "9d2068d59fb62a3a9fcd21cb60614927a2798db03385b317b3858132767a90d8",
+      "size": 1813,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_pokestops/startup.toml",
+      "sha256": "579db8bb4b779ba074f0ca214d1a93694d6c76720e74719840cacb7a94e4c6bc",
+      "size": 138,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_relics.json",
+      "sha256": "f7ab4d2fe3c221b0bbd6a804738439058f271e6ad6caaaf7fb41919afa861487",
+      "size": 1015,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_relics_abilities.json",
+      "sha256": "2f9d68166ec847a86cd4494fba0bd07c6684cceb62060cebcade331a8da39fa2",
+      "size": 3498,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_relics_guide_shiny.txt",
+      "sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+      "size": 5,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_riders_call-client.json",
+      "sha256": "e9df047220cb1d75933d9dd9aa621377dc68891ce11ccce1df8031c8f6b61470",
+      "size": 93,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_riders_call.json",
+      "sha256": "1d8ff71b736b1d34994f2e78bae6e76a09e84b3d01007decd2d40641d8b48410",
+      "size": 452,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_sanctuary-server.toml",
+      "sha256": "f69a490bcc3385fc32ad3130ee5f0e371acbe12120eb7eec53d030d247d87adb",
+      "size": 14125,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemon_trainers_backpack-common.toml",
+      "sha256": "940799c1af025c306afac5522824f58d4c5411af1a9725712571c975aed161e9",
+      "size": 748,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonbattleanimations.json",
+      "sha256": "e53f9eab951ade1f49b8d7b9a4b1e96556d9df3e61e7e6f6bdc674ae5a0041bc",
+      "size": 2570,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonbattleintroduction/battleintroduction.json",
+      "sha256": "1c54cd04372bc570357909a79f6f4c02c2d37c5ebe27a5b9cbde1f3429c4e2d9",
+      "size": 699,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonchallenge-config.properties",
+      "sha256": "e70a09ad21d54e139be69c2a6b60e32bd6e93626f406caf5c9236799dbefafec",
+      "size": 160,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/client.yml",
+      "sha256": "73f9ab3b4579ace02ff2c7c2907cabb8cb758d0770f7afa92c28342c095d9ee3",
+      "size": 28,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/config.yml",
+      "sha256": "bc3308578aab139f9d1215fe07f870b836330a99fd9a034960a64983be289a02",
+      "size": 2751,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/gacha/basic.yml",
+      "sha256": "0a420592285bc043935de194fdafaec9bb278a2167ae92b8a9dce602c4541600",
+      "size": 25,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/gacha/great.yml",
+      "sha256": "0a420592285bc043935de194fdafaec9bb278a2167ae92b8a9dce602c4541600",
+      "size": 25,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/gacha/master.yml",
+      "sha256": "0a420592285bc043935de194fdafaec9bb278a2167ae92b8a9dce602c4541600",
+      "size": 25,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/gacha/ultra.yml",
+      "sha256": "0a420592285bc043935de194fdafaec9bb278a2167ae92b8a9dce602c4541600",
+      "size": 25,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/keybinds.yml",
+      "sha256": "f6ef790d37e5bcbfb5233a976f5cea6fa065760964a867fbb8113ce6cbcfc552",
+      "size": 1812,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/shop/cobblemon.yml",
+      "sha256": "71a718d6044381f543211030ada14f28de7fcfe783fe93e6b465e8cd427c0a3f",
+      "size": 28516,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonminigames/shop/mega_showdown.yml",
+      "sha256": "debac08010f4eecab5da9226785b1fd78b473a3933107bd2df71dda6a93b546e",
+      "size": 26755,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/blacklist.json5",
+      "sha256": "194b20d13a09f7565fe09d16a78c9bcac92c0b6ce159edc7db744897ca0d3314",
+      "size": 885,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/client.json5",
+      "sha256": "94983af4333ec51dc273b0420272eed392ecd12fa9a1104772c9b9ced245f76a",
+      "size": 1057,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/common.json5",
+      "sha256": "709e5cc4cd3b691cde4247fc8abcc7d06ce393764d707cd6340bb899c5133f92",
+      "size": 2956,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/conditions.json5",
+      "sha256": "ddc73b1a539e1f78e8daed69e4795734a19dc5fc511d5309e8b34b4585baed49",
+      "size": 459,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/generator.json5",
+      "sha256": "cb11b94d475a55fff2e18744f23d60df71e23f391de495da2fea4d51eabe24aa",
+      "size": 871,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_five.json5",
+      "sha256": "3bd0a463eaf81c17bc10f929e90d19fc472c3654288ab1d88041020ff687abcc",
+      "size": 2471,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_four.json5",
+      "sha256": "2d04606f6e04cb762edf9b5efdff3773bbd1e8c1fbed9829778a2861ab867414",
+      "size": 2468,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_one.json5",
+      "sha256": "1d421b925887e837c5d2a6bee1a70e049f8faaa3a740282d85a4dfff1709bd13",
+      "size": 2464,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_seven.json5",
+      "sha256": "d049c8e6eb030947c8d5672be1d2b7de3ff673e1337a2b901d6c99895abdd205",
+      "size": 2507,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_six.json5",
+      "sha256": "9f370e821da8d5950388680eaa34ad3f6e797dfa35913077150fb242da2b97aa",
+      "size": 2470,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_three.json5",
+      "sha256": "339ad79da993bfba8ee0f7aacaf23dc90d3d5053c5c52e176a8de4d0de3a65d9",
+      "size": 2464,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonraiddens/tier_two.json5",
+      "sha256": "6b940820d18740006aa4e218c520cf468015363c6f725d5435f595f94daa92c7",
+      "size": 2464,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemonsafewhiteout.json",
+      "sha256": "0a2c965a3be19134dd9cc1acdc8196001774726e093b5d38f58c4639865aebc9",
+      "size": 664,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblemontrialsedition.toml",
+      "sha256": "1c4325afbef204f57eb87b21b30fe7e0dd25868c0b547756dfb0698701fe83ac",
+      "size": 741,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblenav/client-config.json",
+      "sha256": "f2c054d961a909f537426e45331c35e9fac68fb4301baa597b6418056b4923cd",
+      "size": 435,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblenav/server-config.json",
+      "sha256": "d9cdbe4c56f4f2099ba600319c833fe8b20d4eb52e060e5b4978bc2e6bf801f4",
+      "size": 1095,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbleoptimizer.toml",
+      "sha256": "21edbb8a800bfe72e402fcf22135f3be3b2e5e73978de5cce885155806908f4b",
+      "size": 5794,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/CobblePCEnhanced/server.json",
+      "sha256": "ce708b2c8eb68b272f7cb008332b20aa9e8a6978655cba690b762ece7585d5c8",
+      "size": 2087,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/client_settings.json",
+      "sha256": "9ec6830ef071768536584767c020be8f3ceb2f676ff993edc932d705f38ff6b3",
+      "size": 338,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/csboss_settings.json",
+      "sha256": "c3a0996ce1b43878a1be631da6c217577e6fd24c2ff9c9fd39a6963c18316718",
+      "size": 491,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/csmusic_settings.json",
+      "sha256": "da54401d9e7cc4be4e6d709bc19faaf2c1889a4a135a6783246559a79afe382d",
+      "size": 143,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/dimensional_restrictions_config.json",
+      "sha256": "dd21e2b8b516ab06a8bad150f6021d79eda92b3fe9874a7e7d8bccfbb60e1e6a",
+      "size": 5171,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/dimensional_timer_config.json",
+      "sha256": "f4a959388536e986f73857790352f31e848da8a5948502cd74db2be2a4b345cd",
+      "size": 1927,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/dungeon_spawn_config.json",
+      "sha256": "5c62e1e4a575096f7e64081fc9b49dc59a25187d137377bb3f4000ff6c31d7c1",
+      "size": 1818,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/encounter_boost_config.json",
+      "sha256": "694db8ca095c5239396f17a8a18a51b0e50dd50cc656936cc64bc3b3f515cd36",
+      "size": 2889,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/gts_settings.json",
+      "sha256": "b8c3a69534644824ecb3ebe79936583fed46ca5b2ac4ea1319a719c6c629846c",
+      "size": 228,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/incubator_config.json",
+      "sha256": "0e309fd8803e2924f9fc8423ba858a4d6bca8b9bcc3eada57e2e791aa12e5522",
+      "size": 154,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/misc_config.json",
+      "sha256": "7d099bdb34ab426f6efbda79615c4ffc10b8f92a42a83fda31108b97acf5cbe6",
+      "size": 2350,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/randomizer_items_config.json",
+      "sha256": "a3067a04181279709efa969b0a3b00279003e5f4af88e6d4b3334a14f72ded76",
+      "size": 2848,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/rotomphone_config.json",
+      "sha256": "3d8b027e977de516426a1e43735ea15ac0941849693a89fcce192e3f05427ec3",
+      "size": 874,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/safari_config.json",
+      "sha256": "58f61c0ec1c5ac51518e4a791813fda6754d1a2472a1a8d701fe92c0a490e347",
+      "size": 827,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/secretbase_pc_config.json",
+      "sha256": "3000a397fda8a58849d4eaa7ba55fa13393ab3cb60153f9f47b20ac75acf6af7",
+      "size": 3862,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblesafari/wondertrade_settings.json",
+      "sha256": "82161049b99a465777fb70fb0c49d06e7a17abea590259068a26a028f65fbb34",
+      "size": 466,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblethemes/config.json",
+      "sha256": "38ecefc8642bf3974b46506125c6a0d7e1e3d4b8211b0b1d932a1b12379edaa9",
+      "size": 25,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobblethemes/library.json",
+      "sha256": "b6334607c121f8ef93d3d824c405210ecf12e005540a4b36f5e8ca2510e3e966",
+      "size": 18,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbleworkers/cobbleworkers.json",
+      "sha256": "1899716eade1a64d7a6d75ed82b7ee205e11f999c18a91c67c81862e9ee754f9",
+      "size": 155,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cobbreeding/main.json",
+      "sha256": "993c3cadb89057bda5d22ebb52f7be34cd8ef54e708d2abd94fbe1a319086153",
+      "size": 1064,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/config.json",
+      "sha256": "354d7f8a04cd5f801725fcf4a01ee29ea186a2086c2b77b16c73cb2babe6f40b",
+      "size": 62,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cri-server.json",
+      "sha256": "0f46c30573b86effb966abce9b28e28dc9b6640bcc1fe47f75d52f90b6742255",
+      "size": 27,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cri.json",
+      "sha256": "6223277dea868a09eefbf2b828b8aff8932fb5080c0b769356d703ad19064025",
+      "size": 104,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/cwb.json",
+      "sha256": "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983",
+      "size": 366,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/drippyloadingscreen/options.txt",
+      "sha256": "1e131f710131eb8188d574b977087a3f9c98ebc782b12d34a179aea0c9f08a20",
+      "size": 4628,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/dungeonconfig/dungeonconfig.json5",
+      "sha256": "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595",
+      "size": 1007,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/custom_skin.cfg",
+      "sha256": "4809c48413dd93ab713faade279526f50cb51f97b6c7143ada444b17a4d906f1",
+      "size": 610,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/dialog_client.cfg",
+      "sha256": "80dd2f9c122750ea718096628a0e951460175773dc28a75fc2135ee9825f13e3",
+      "size": 279,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/dialog_options.cfg",
+      "sha256": "4f98972b2adbc1bfcae92bae7c388356f3515e96b5e33fbb93c96a026311cba1",
+      "size": 475,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/highlight_client.cfg",
+      "sha256": "15b953579a6a51a87b11c57c2b42a120ee850f4ea08fa0537a5e6cadfd37706d",
+      "size": 192,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/name_tag_client.cfg",
+      "sha256": "e2e79908544e4c7215ff7dfad1c67d127b22f739f0ba983103021d2bdde65d26",
+      "size": 465,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/npc_base.cfg",
+      "sha256": "179b39d81c5304390bdcb5857d3876de5a288003b5fb47afff854d9880f15109",
+      "size": 571,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/remote_texture.cfg",
+      "sha256": "18b5d443b0868d484bb3fdedc4f9a2b131ff6bae19763447032cba5defe06a47",
+      "size": 247,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/render_entity_type_support.cfg",
+      "sha256": "e5d699ae752e6e62365c2b975d8f672589b67df4c209735572916c27aaeffbc6",
+      "size": 31656,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/security.cfg",
+      "sha256": "92356e020437be9d9e02046626491075eea1b75f128c5d521f629978398fa4bc",
+      "size": 4211,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/allay/allay_template.png",
+      "sha256": "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a",
+      "size": 246,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/cat/cat_template.png",
+      "sha256": "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364",
+      "size": 283,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/chicken/chicken_template.png",
+      "sha256": "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422",
+      "size": 287,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/creeper/creeper_template.png",
+      "sha256": "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385",
+      "size": 255,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
+      "sha256": "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3",
+      "size": 276,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/fairy/fairy_template.png",
+      "sha256": "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb",
+      "size": 434,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/fox/fox_template.png",
+      "sha256": "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6",
+      "size": 335,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+      "sha256": "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c",
+      "size": 360,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+      "sha256": "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd",
+      "size": 384,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/husk/husk_template.png",
+      "sha256": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624",
+      "size": 531,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/illager/illager_template.png",
+      "sha256": "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c",
+      "size": 300,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
+      "sha256": "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6",
+      "size": 451,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/orc/orc_template.png",
+      "sha256": "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817",
+      "size": 521,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/pig/pig_template.png",
+      "sha256": "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a",
+      "size": 270,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/piglin/piglin_template.png",
+      "sha256": "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5",
+      "size": 361,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
+      "sha256": "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6",
+      "size": 259,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/spider/spider_template.png",
+      "sha256": "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e",
+      "size": 308,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/stray/stray_template.png",
+      "sha256": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624",
+      "size": 531,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/vex/vex_template.png",
+      "sha256": "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf",
+      "size": 247,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/villager/villager_template.png",
+      "sha256": "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c",
+      "size": 357,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
+      "sha256": "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5",
+      "size": 331,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/witch/witch_template.png",
+      "sha256": "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722",
+      "size": 431,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/wolf/wolf_template.png",
+      "sha256": "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a",
+      "size": 321,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/zombie/zombie_template.png",
+      "sha256": "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54",
+      "size": 292,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+      "sha256": "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516",
+      "size": 356,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/spawner_type.cfg",
+      "sha256": "3473aa498756f1cdcad5082d614d2b6f26ab0d7230ddd86f532bc5564555f86d",
+      "size": 1186,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/speech_bubble_client.cfg",
+      "sha256": "525a465da0c265d8b334ba90e0ea61f9c3d9694484a09583bdec08d2dec94227",
+      "size": 874,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/easy_npc/storage.cfg",
+      "sha256": "aa22ff204acf5f1e920aecf41713b24354c15a6e7fa5963a767869858fe8d0d1",
+      "size": 1146,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/emi.css",
+      "sha256": "1b149cd175b2bd85417ae3bf162c4f5169505129c4a811387c4c02ae90bec4cb",
+      "size": 10183,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/eventointro.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "size": 2,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/explorerscompass.json",
+      "sha256": "463441d3cf88b9bcae3a92d0dc6aaa6dd8d2779f86e0e04bb4f5fab06f2dc536",
+      "size": 2833,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/exposure-client.toml",
+      "sha256": "d2f9b7dc9155c116f5aca00c8eabdef3a9da0eb84b321da7e7fdeefb94fe9905",
+      "size": 7717,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/exposure-common.toml",
+      "sha256": "f437a2bff2337eecc996f8d0d17d348403eae070045dfbd37065c6fcb79ce6ce",
+      "size": 351,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/exposure-server.toml",
+      "sha256": "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675",
+      "size": 5376,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "sha256": "7c9a478bba4669f2910fadfa517e5b04aef39795dfe1f4bd41e397820e029388",
+      "size": 290,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/faismythicalmonstrosities.json",
+      "sha256": "704446462f1e7a3083d99d8550d940426590b22fe05ff70b2e5c65bf350ea47f",
+      "size": 6933,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/faismythicalmonstrosities_blood_moon_spawns.json",
+      "sha256": "091ea09fd14fea24b3a0f635bc9dec47ab6f0875cad7d4413068649385d035b4",
+      "size": 9524,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/conf.png",
+      "sha256": "0a50c3560709e202088838d8211528d4029ad6961f41b6e1bcc797c3e776c8fc",
+      "size": 7058389,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/conff.png",
+      "sha256": "b35136af4897aa508554303cf1f52164cd2357f0e086ce606ea23e269a6b2d25",
+      "size": 3712739,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/fondo.mp4",
+      "sha256": "7376c03a05ca01081f41eb4a520b1f1c45df8fcbc6ba7ed121d99013ab9deb13",
+      "size": 2362349,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/join.png",
+      "sha256": "e78b56520902bacc01c60045c5e7a15bf19753759649c98c03311d5d94436148",
+      "size": 4329048,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/joinf.png",
+      "sha256": "95137e6f01125b7ee1527c53d0f66216b89cc0d5113b5219d5a949b6f07c1adc",
+      "size": 3689834,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/logo.png",
+      "sha256": "894ce78041e22efe8c7639181f2fcb8f5a8f22470b15052bf55fec6993b21c38",
+      "size": 3578005,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/mult.png",
+      "sha256": "882dcbd1b7d3be882effeba0399a6553e8ccc4697b5acb425dd06493b3a448f5",
+      "size": 4315673,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/multf.png",
+      "sha256": "a8cea4db3831ecb7e55efe08c5d6d3ba192641d15dcadf58243288648b55aeef",
+      "size": 3693923,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/quit.png",
+      "sha256": "a95ef0de2815c1af8f4c731c0fbb15c733441951fdea7e046ca13ef9442691f3",
+      "size": 4084536,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/quitf.png",
+      "sha256": "763d588939526c654ca22848091dc719bedc70f2e846f3dd796acf0d9e101fe4",
+      "size": 5729762,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/sol.png",
+      "sha256": "25744cc24877c21b8d447a7f75f0b05a0262f9aec2e126e127673d4296cea1f5",
+      "size": 4200281,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/solf.png",
+      "sha256": "72c118e06333722ec48663bf86be3a61a829082048afe5246fbaa351453f105f",
+      "size": 3668929,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/assets/titulo.png",
+      "sha256": "c868e9849f5ae72f8f98c3ab796c0d4f72e5920ca0654b12fa6a48088b351372",
+      "size": 355078,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880",
+      "size": 51,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "sha256": "b41cd03e8ccac220b6732ead0c144886b2a329faba783dec3288e172f9b7e490",
+      "size": 191,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/customization/server.txt",
+      "sha256": "a30dce4a982cfe0afb59a8ab94992ca2fcdf07d3b70d0d8e8ed9192195e3efc0",
+      "size": 67332,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "sha256": "dde78158886246ef02815222af96f88b743ff326378bc395cbe9106b2bd0194d",
+      "size": 44072,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "sha256": "d4e66bc22fcfa56158ca7100017623c71b1437fb4722229b6e064e0a48a5f5de",
+      "size": 198,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0",
+      "size": 42,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "sha256": "155b31b7974c9d390ca6587d3680bb049a1a3fbb708f0645354b6fcea84cfe66",
+      "size": 4721,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+      "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452",
+      "size": 9349,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+      "sha256": "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50",
+      "size": 9347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "sha256": "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3",
+      "size": 9329,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+      "sha256": "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26",
+      "size": 9359,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "sha256": "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153",
+      "size": 9331,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+      "sha256": "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a",
+      "size": 9361,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+      "sha256": "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311",
+      "size": 9345,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/purple_void.json",
+      "sha256": "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0",
+      "size": 9343,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/spooky_season.json",
+      "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd",
+      "size": 9347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fancymenu/video_element_controller_metas.json",
+      "sha256": "ec5f01efa56b3bad1cb0d6861c5433a9c8cc9de4f9f73ea268231d15aa4a15f7",
+      "size": 386,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/farmersdelight-client.json",
+      "sha256": "bc7d65ca1c81b0316131863b10385e8790e57fdd4f3ec53bc1fc53fce489fe53",
+      "size": 281,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/farmersdelight-common.json",
+      "sha256": "9a45925a70ea25782a2465053ff587338c62b3e907f75509ec61e6e535857fe0",
+      "size": 1284,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fastpaintings-common.json",
+      "sha256": "ef6c0fc1203f5c97e2697563613ecf56566d9311b3de42684c9606a41fc02197",
+      "size": 44,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/faststats/config.properties",
+      "sha256": "df6535938948b01b5308b0c5c729e52b9e0d1fb14ab50f93738d6cee06718c7e",
+      "size": 1124,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fightorflight.json5",
+      "sha256": "8e9e9777aa93a8c356fc1e26b1527f206618b46a5d8d6f0d36fac21933874b8a",
+      "size": 19589,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fightorflight_moves.json5",
+      "sha256": "4a42a31515ff75d8623ddb4eb94e3268a986d51248ea28068dda4bc507d28a0b",
+      "size": 13158,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/fightorflight_visual_effect.json5",
+      "sha256": "ad696ca19907a065bdced3b5edf6d2c780197e769ccb63fcde1801e2a533a7f8",
+      "size": 3663,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/filament.json",
+      "sha256": "20b88a58361df0d8bb7d65bc972216c17fe3b0242957893e1769711b102dfa7d",
+      "size": 316,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/forgeconfigapiport.toml",
+      "sha256": "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450",
+      "size": 523,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/gamblepokemon.json",
+      "sha256": "5321d2ec9998b1eca39c6bd602e165526b952f93b2d08e7437be97a1a37bfa1f",
+      "size": 1273,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/hemonawa-shake.json",
+      "sha256": "1e9dea3bddfc1723d9c8ff2d1656615a662b59ca6dc2f8d31066e7ef25f3f818",
+      "size": 48,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/hordeencounters-common.yaml",
+      "sha256": "c2db5bf78641530645fb27f17d2e8b0ccc484f6f940120d4511f36bd901da748",
+      "size": 2181,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "sha256": "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa",
+      "size": 149,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "sha256": "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709",
+      "size": 243,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "sha256": "5754114a0a663b321793a61f741bafa70c2a6dd649657260cdc096600763ad94",
+      "size": 1090,
+      "mode": "create_only"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "sha256": "51ffc6acf1365fef1a17bb1ab56fafed5c19d8aa2f7549efe8669d8574f8d65c",
+      "size": 3070,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "sha256": "34eb1b3086c6198cb8b8ef7cf153dc3ddf6967e73bc522e766bb3f0570bebc32",
+      "size": 2693,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/jade/usernamecache.json",
+      "sha256": "acc895740129ce270020f54043d19c9f454f059114de4290ff363b89f0501415",
+      "size": 788,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "sha256": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef",
+      "size": 369,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "sha256": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a",
+      "size": 426,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "sha256": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8",
+      "size": 313,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "sha256": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c",
+      "size": 322,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/LegendaryMonuments/config.json",
+      "sha256": "113bf2557354e9f45013ce78d6dd7890402dfc7be93838db0008a72fda3e9293",
+      "size": 3331,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/letmedespawn/letmedespawn.json5",
+      "sha256": "1334df0a2e9c4e4d0938b3eb19c1a0fa2d29d8090838797259de0865d3bbec88",
+      "size": 1449,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/lithostitched.json",
+      "sha256": "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0",
+      "size": 273,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/lootr.json",
+      "sha256": "1ca66f443b353d4054fe4ac78c31628c7d51544f53d3fc52899dae970766fe06",
+      "size": 2008,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/matthiesen_core-common.toml",
+      "sha256": "734b1ffbb5d0ee02444547af658b903c1c816eeb2ecf7953ca60ff39f1a66200",
+      "size": 843,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/mega_showdown/config.json",
+      "sha256": "d083746166802e0504d91eb68d5a63f451a8e230608724c9ef0981efbdb30840",
+      "size": 574,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/megaanim-client.json5",
+      "sha256": "eb5b24b4a98dd93acf0c42c05d7e9f81cca01555eca41cd3039e6bc2cbf289b4",
+      "size": 93,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/megashock.json",
+      "sha256": "6591093ef1779abbea4f9fcf8b8493b2ea0066fbaba53c60ac17e79308d4d651",
+      "size": 2057,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/mezz_config/client/default/settings.ini",
+      "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249",
+      "size": 1452,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/mobsbegone-blacklist.json",
+      "sha256": "ec1d33894085baa6a6ddfd9368b3ac8aa29c579de920b6fbbf4aafa40dc37ddc",
+      "size": 2071,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/moonlight-client.json",
+      "sha256": "2e1fc3c9057e5279957ddae39140390c809fe1eef6c3c1585901ccbbaaad865b",
+      "size": 459,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/moonlight-common.json",
+      "sha256": "66b4381d7d2230f64c12f3a7109aa50e6a60af7974e52d0a546797bcd3efbfc8",
+      "size": 215,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/naturescompass.json",
+      "sha256": "3ae1ca2df618b3449ef0e9cadddf87af33ddefac4ac2542b0983d9b5ba25fd07",
+      "size": 2865,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/obc-common.toml",
+      "sha256": "014ff2bc151df7d4bbf20b9764f3a36187be8c60aba0cf2b354725b34def0599",
+      "size": 849,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/openloader/options.json",
+      "sha256": "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786",
+      "size": 1080,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/osweather-cobblemon/osweather-cobblemon.properties",
+      "sha256": "7a7b57021431c97c549e025671383f36e4f934123a9a357b18682bcb3acacf03",
+      "size": 262,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/osweather/client.toml",
+      "sha256": "1bda1da2d5437be6d189fa0e96560b8d3c3e7b97f5a98d2898a9cb029a742548",
+      "size": 459,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/osweather/server.toml",
+      "sha256": "2eab5eb6c8761049e953fa1b968dd63677a525daa10c39487c9e8c482981d27c",
+      "size": 489,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/packed_packs/__version.json",
+      "sha256": "53d0bd0d7dcc4f7d177829026f9f473fd8a5b5cd328c483a883de9a70ba33f1f",
+      "size": 18,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/packed_packs/config.json",
+      "sha256": "b94454cbe5be35c89a8571eb9e762c18a89fceec3cf31650a844c7b440dd8fdc",
+      "size": 645,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/packed_packs/config.meta.json",
+      "sha256": "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67",
+      "size": 144,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/packed_packs/preferences.properties",
+      "sha256": "146ab53489a356855ebd366d72a65e18731515c84fdef8f14674e1e332f365a6",
+      "size": 142,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pastureloot-overrides.toml",
+      "sha256": "43aa5947a026a5ed049b137206dcf4c3c3562ce6b416745ef1145d34a9a79f40",
+      "size": 1916,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pastureloot.toml",
+      "sha256": "8e55f78d8fda2234b4cd414c9c7eecbd581f1ab1fa95558e3e836a254473e9ba",
+      "size": 1317,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pehkui/config.json",
+      "sha256": "d5fd720a54dec7c1755cc44646e860f95aff7893f540a4abadef6b81fa8ae4d3",
+      "size": 3344,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/playerxp/playerxp.json",
+      "sha256": "86d001534a64675caf951a137a7d2c12faf9c078046ce4cba7c2de41dd0f9571",
+      "size": 229,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pokebelt.json",
+      "sha256": "ffa145f16aed9cdebd40b2c4638ecbfffb0cd38e5906e1e7b9a6952f974d6a8c",
+      "size": 427,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pokebike/pokebike-client.json",
+      "sha256": "f324da5340f6d2b9e87ed5af2964b7fa1233dd99d79e3be3ab2b50f3b1d1a785",
+      "size": 128,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pokebike/pokebike-server.json",
+      "sha256": "bdee86e3c048846aa30b8b517a385f9047d3de36b1d38fff461ebfca5f2dacc8",
+      "size": 814,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pokemon-editor/data-editor/manifest.json",
+      "sha256": "ae396d4580c46fd36614fb3028967fa596a1f601309e8362ce777bd5e2a96f52",
+      "size": 144,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/pokemon_editor-server.properties",
+      "sha256": "fe58def26782d09119149204747e9b72ee49331c18be64c6405029d800501040",
+      "size": 364,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/polymer/client.json",
+      "sha256": "d8a4e36c8c4df8c5612aa9485d6a2e7a43cb2aa7f1584a52bb6373d6c94037c4",
+      "size": 587,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/polymer/common.json",
+      "sha256": "310dee45deffb1f13169492bf25cee00503e91403daa8cffa653939feb76cc03",
+      "size": 630,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/polymer/resource-pack.json",
+      "sha256": "1773da4bbb50e8307a36c939d90b56db97ef3fd1c7ade36f642fe90ec76624dc",
+      "size": 1008,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/polymer/server.json",
+      "sha256": "233d56a8a7228e1d85fec9080a0821e92c910807a3a80c4c7392f29f80850558",
+      "size": 948,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rctmod-client.toml",
+      "sha256": "fea22def4a675a7bda428aeced4e5724aa4080fec6b01f2432afa4d18fbb13a2",
+      "size": 808,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rctmod-server.toml",
+      "sha256": "272dd762eed4b2ee6ea5d88fe2cc4475697ed121461370aa04a360b855ca5bb4",
+      "size": 9425,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/ReactiveMusic.json5",
+      "sha256": "70845c471fa9e916c8fcb73f54ec77476cbd779c60d86b9ad61e55a23726f508",
+      "size": 448,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots-teamrocket/rustlingspots-teamrocket-server.json",
+      "sha256": "642987c11b70edbaf5fd2c3b8d6270a5fa9c1e97371dd8679e7f3d75aacae4c5",
+      "size": 1301,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots-teamrocket/trainers.json",
+      "sha256": "da73df259d90bf7bd4eb3cf178e2b405d47b507a087c6d8399750e7622d88982",
+      "size": 14368,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots-teamrocket/trainers.json.migration.bak",
+      "sha256": "c9b6e0ace29131c951572a5c26c4ef2071a39340ffe1a5a7ff3981c6a0d3478c",
+      "size": 14368,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/cave.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/end.json",
+      "sha256": "cd898bb0e1299a0de815f63279a3b4ae29cc0b2ebc74994f1a90ef22513186ee",
+      "size": 85,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/flying.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/geode.json",
+      "sha256": "cd898bb0e1299a0de815f63279a3b4ae29cc0b2ebc74994f1a90ef22513186ee",
+      "size": 85,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/grass.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/leaves.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/netherflamme.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/sand.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/snow.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/soulflame.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/underwater.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/biome_tags/water.json",
+      "sha256": "88446453c508a28a88eecddfd0e9b90978fec3042317c1ee319c14dd06efb2be",
+      "size": 86,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/cave.json",
+      "sha256": "5b4b0fcfcdd1b2015350e7cededabe436afb9dc4fa020436d76ece1f5cd24cd7",
+      "size": 1023,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/end.json",
+      "sha256": "9a237e68d584da30f50c310bd34bc53ba28c6341a731fc51ed913c6167441a39",
+      "size": 210,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/flying.json",
+      "sha256": "ebdd818fe4af494ec6fa72950023eba1c31c2372a4b9ae7cc04b4690357f0741",
+      "size": 564,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/geode.json",
+      "sha256": "159f5d0e8eff576d73d6a1d8ad6cf27ce96fb12343c114ce9f475e55b9959abd",
+      "size": 62,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/grass.json",
+      "sha256": "bde090cfb1bd0dddc421d9a6e2cacde58c4650ac7c1edf530323acad65bb66e5",
+      "size": 648,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/leaves.json",
+      "sha256": "84a81a00708ae8ce76024e41be5cbfb04a9eaa75e290d5011894826f0e68d8b6",
+      "size": 348,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/netherflamme.json",
+      "sha256": "f9da82928427b708d02358c1439d5e822ce3437d9853bb9d0aa9bbf24acf4a82",
+      "size": 78,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/sand.json",
+      "sha256": "ad891a0c76683537e56700293f55f64d1b2722344b6dd9489fd1ea5824bb0db9",
+      "size": 134,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/snow.json",
+      "sha256": "1e1e937a3f0d355d84273f9d7e08c9192a96c38cf065811828de390cbcec346a",
+      "size": 217,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/soulflame.json",
+      "sha256": "1c134312b456dd53fe257b3fd77662571421f69ba336e461cf339864f610b3e4",
+      "size": 82,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/underwater.json",
+      "sha256": "3cf2d42d4342c7d418a74e4eea8e810079679a838e891e440d7118ab5cc9b37e",
+      "size": 51,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/families/water.json",
+      "sha256": "3cf2d42d4342c7d418a74e4eea8e810079679a838e891e440d7118ab5cc9b37e",
+      "size": 51,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/cave.json",
+      "sha256": "18732c4fb2fc26835adeb8bb40376698f65e2c497534a42444d69e068f2548e8",
+      "size": 2612,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/end.json",
+      "sha256": "24acbedce2587183ef82c156d9324460fcade91be022c4017544f71b5a0b82ba",
+      "size": 438,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/flying.json",
+      "sha256": "df2a6223e73793c153caed922daa8b88a563a46e6f41ef05f01b9cefcfd0e7ba",
+      "size": 1569,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/geode.json",
+      "sha256": "b8e3f6719fae9a54bb97dd13303bb304bcdb18225c06b491202ed1b29d2a1cc9",
+      "size": 361,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/grass.json",
+      "sha256": "40272448fd8fb8da124ff349f75690b789098e3b21d172753aa8742cbf054250",
+      "size": 2081,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/leaves.json",
+      "sha256": "da392c9743f3e5f9a714bfaaf85a5efa92b2acfeffa3ab8447cd30c2acff3e4d",
+      "size": 1812,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/netherflamme.json",
+      "sha256": "973c313fbf03ba48e2fac9129b74a83a3327ff8ad85b18ba2a6ce02d1c8d7a75",
+      "size": 1200,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/sand.json",
+      "sha256": "e6e47c3b5e69aa42352a65e71974a2d027896eac2c3bf88264f076f22418639b",
+      "size": 1323,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/snow.json",
+      "sha256": "1836413e163b9eb12f41936efb69fc35d55106c398528cb64cea5101854a299e",
+      "size": 1056,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/soulflame.json",
+      "sha256": "8fba133525adcce3926ca914d8192d333be9120ad3c8ada76bb1f6b6e3637c7b",
+      "size": 1258,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/underwater.json",
+      "sha256": "0aec96c1f5394e3cb08bedeee7fd7ba9729b089fa6986ddf76066811ff185023",
+      "size": 1197,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/families/water.json",
+      "sha256": "0aec96c1f5394e3cb08bedeee7fd7ba9729b089fa6986ddf76066811ff185023",
+      "size": 1197,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/loot/global_loot.json",
+      "sha256": "c062b105099b7279275e107778498f39e40581a597fbcccc5b2227e25b15a444",
+      "size": 217,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/cave.json",
+      "sha256": "94a19a688ea61fe745d777f91bcd546f925df34ef60a7dec9390b46e62d12947",
+      "size": 11271,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/end.json",
+      "sha256": "1be4616c8191b62418268b3caab609c55e289245941a5eba40f66a535027b2cc",
+      "size": 1118,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/flying.json",
+      "sha256": "ece559b4074a37eee4068995147c2d96e43e0243f5642047592763fee0e24600",
+      "size": 6076,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/geode.json",
+      "sha256": "8adeaf1dfda836c097873a50628db789c654225b349aa95e4739e9d8fae2e5aa",
+      "size": 1120,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/grass.json",
+      "sha256": "efbfe4924813ae2fcc5a31de972611e914599f91d98380179cbe52c15c1f3527",
+      "size": 8216,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/leaves.json",
+      "sha256": "bbeeb83b461fb3fe4cdcd8f778a53fb19d19ee5537ad63384a87f9b0647f868f",
+      "size": 6980,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/netherflamme.json",
+      "sha256": "f586c09ac921743afb1c198d1fcf2c201170b508ca420d30776627d3cc52407b",
+      "size": 5716,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/netherflamme_lava.json",
+      "sha256": "05ff60ec42096c611e77a46f01e1e9a4d471b37dd7cb7c2f1e08e9a9a2804dbd",
+      "size": 188,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/sand.json",
+      "sha256": "238ce3b2daaa4be2106138c1e1a2b858011c9ea755e71ab93555235068115d9e",
+      "size": 5219,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/snow.json",
+      "sha256": "43977efb910c28a7cb1484787ebcad17dbb140b8956bc2589270c5d2bce43c80",
+      "size": 3753,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/soulflame.json",
+      "sha256": "dc3ab124f2ba68727b91df56950ce38994276cc63cf591ac1ce35687e63ade16",
+      "size": 4031,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/underwater.json",
+      "sha256": "ca17cf02eab684ecab011be6c0f619c172e2ee11bb6f8cee1a2ea3005d2fd555",
+      "size": 11768,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/pokemon/families/water.json",
+      "sha256": "09cc79c896486ddcea8702cfe6f5550ddaaa3875024f415c0f956f87237dde41",
+      "size": 10558,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/rustlingspots-client.json",
+      "sha256": "a6f144e2faa530038ee546fbd4275cff2bc642093c5868cf7c689bf5fa842c2f",
+      "size": 158,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/rustlingspots-families.json",
+      "sha256": "3075be787da4efd56edb93feee985cb8d9a04eec1674b035aea5542e262eafaf",
+      "size": 255,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/rustlingspots-pokemon.json",
+      "sha256": "e461d4f04810b45bd727ff357a10e7927a8b1a8b019fac52d324fec2bf54388c",
+      "size": 169,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/rustlingspots-server.json",
+      "sha256": "4ff1b223c0a71e03d71970f42adafc0f71d73571e2e0b2f54088096c5f56a73c",
+      "size": 691,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/rustlingspots/rustlingspots-sound.json",
+      "sha256": "03f92fdbaff176e7945ca95fe1268d4d02c3c5bd1b28dfbfc5abf75e8e4d663d",
+      "size": 62,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/safepastures/safepastures.json",
+      "sha256": "b93bc044ee45790ed760481b50adec6c4d6b761793ce4d990d2680c5dc89ccaa",
+      "size": 1517,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/skinrestorer/config.json",
+      "sha256": "f534c528527dec2b5d13f9817b97179ba4107bec810d2ed4c605876a37b8b79f",
+      "size": 1206,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/skinrestorer/mojang_profile_cache.json",
+      "sha256": "c920613b38b1b6d35ede520c9240b3606ecbe74630540734958d2a7949ef704c",
+      "size": 862,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "sha256": "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f",
+      "size": 118,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/sophisticatedbackpacks-server.toml",
+      "sha256": "d2944bb537615f55187e50d279979f1e7158235967fa472c2b4d85ed55240577",
+      "size": 19693,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/sophisticatedcore-client.toml",
+      "sha256": "c298f506a9243beba0f3a3ca52199dc8058ac6d1e5357a533549bfd18fbdc63e",
+      "size": 347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "sha256": "f4120f1d3257e91db4a13dc18db4fccdb5c21890327667850af8bbb4e1386253",
+      "size": 3407,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/sosencounters-common.yaml",
+      "sha256": "f49267c117797378d138ec0f3d015d79717b3e928518c3d91c70de343e7ef353",
+      "size": 2484,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/staaaaaaaaaaaack-client.json5",
+      "sha256": "5e1a4bcdc841ab695a20c05cc14c3398f4b643c38aa66cf046e725adae2dc0f9",
+      "size": 483,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/staaaaaaaaaaaack-common.json5",
+      "sha256": "6859b1aabd84ddbd1125010d89a4e7615dcf067b85a396b8a6041b4edd37b863",
+      "size": 1480,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/structurify.json",
+      "sha256": "33eeffcf3b9ad262acc1d25b42a1281963f2ce1598ce554b5c9122e5ad720900",
+      "size": 268,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/structurify/structurify_backup_2026-12-08_16-27-53.json",
+      "sha256": "9ed6dcc372885bce5f6fdf3535338a9afbf76e86a86b3d0c5f4548d388b0cb88",
+      "size": 201,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/structurify/structurify_backup_2026-12-11_15-17-49.json",
+      "sha256": "2bb462d2889cabac10526c4d396749123e93033f1ade7e1fd86a32d24487a765",
+      "size": 268,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/structurify/structurify_backup_2026-12-11_15-24-46.json",
+      "sha256": "39d4681a4ff7269012aebf018c843e6678b4aa4858759ac21570dd894dcc88d7",
+      "size": 229,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/tbcs-server.toml",
+      "sha256": "011feec63f9ba31651d003e74842449a892fd296587f3357f1bcbe30003c0e6a",
+      "size": 695,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/terrablender.toml",
+      "sha256": "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927",
+      "size": 988,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/tim_core.json",
+      "sha256": "78ee7757eb661e26a75e56299fe57ed6486ebd7447f20cea4e3455627175139d",
+      "size": 1162,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/transition.json",
+      "sha256": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+      "size": 97,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/travelerstitles-fabric-1_21.toml",
+      "sha256": "539e5dc2f37d4be21e352947d6a3db35e3e06e11feeb5a8e3bb2a8d837585913",
+      "size": 726,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/trender.json",
+      "sha256": "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124",
+      "size": 47,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/ultraspace-wormhole.properties",
+      "sha256": "e9c78d6c226d443255ffe31603b6d34cd010bb669f5e491c0a7496d34eb38bca",
+      "size": 329,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/ultraspace.json",
+      "sha256": "6b2e6dc667464954db0d1be98f7dec2cfc0b641ceb6617ee784053757cf93cd5",
+      "size": 5303,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/vanillabackport-client.toml",
+      "sha256": "5e6c86ba02af9d41837de740ab5c2bcc5449e6ca4c3182e43d64da0012e7f06a",
+      "size": 1869,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/vanillabackport-common.toml",
+      "sha256": "30066506123de1613137b21ae1e0794b636c6d513033811571c09df13c28f0b1",
+      "size": 5282,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/voicechat/translations.properties",
+      "sha256": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1",
+      "size": 1182,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/voicechat/voicechat-server.properties",
+      "sha256": "aa5a4d65460b8d1ec0d7fa1fa353b6f9785704dd2200c875906bfa36c2f34850",
+      "size": 3214,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/waterconfig.toml",
+      "sha256": "e5806ca350b26f9c299c7b75728f3f9c0664c286470daa027e4ce547097b90a5",
+      "size": 677,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/waterframes-client.toml",
+      "sha256": "996f6c99a2899c2ea85b9b5bce35310c6041a5f20a634a3439d2005f27bc11b1",
+      "size": 945,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/waterframes-server.toml",
+      "sha256": "66471893e842716fb68163c5f4776d50ad285a2663ca99d32845741c81a6ea45",
+      "size": 2911,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/watermedia.toml",
+      "sha256": "6750cfbf1fb1e579baf786362c453834d82293a9080ae98668823949be12d041",
+      "size": 9598,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/wild_battle_api.json",
+      "sha256": "526ec336329ce1c7bdcfd2f9bd3be494214caafda4318730908049436113e9c9",
+      "size": 4462,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/wild_battle_api_rules.json",
+      "sha256": "bed1fd53f48db4f491a7c5f2c6a8e28b7a497c330c3fc425f13df8bd3b0f3be7",
+      "size": 2586,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/wildbosses/wildbosses.json",
+      "sha256": "334b726bb92aad7a62fb8dbbb05d6cde84798b611bca32d4b16071cd5e8509be",
+      "size": 2110,
+      "mode": "overwrite"
+    },
+    {
+      "path": "config/yacl.json5",
+      "sha256": "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e",
+      "size": 250,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/[v.1.5] Cobblemon Stellar Blue.zip",
+      "sha256": "063f3145c6052d344414da9e83c03d01a3cd79d3a3244ead6da82af5d4e927de",
+      "size": 3424424,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/All-the-Moves-1.0.0.zip",
+      "sha256": "6268eeaaf1e96a047317b9c75ab981fb78a809dc672e28ba0a14efd223b4a70a",
+      "size": 90112,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon Biome Expanded Spawns 6.4.3 No Specials.zip",
+      "sha256": "bdefa2a34b060ffc53215a2a698abd699488783c6e8369281bcc8449eefbdb21",
+      "size": 715946,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon improvedmon v1.1.zip",
+      "sha256": "ba74e6ad6c52fcf70740e23fef25ab0e26bdd7580c90236c9db2a5478cac5efd",
+      "size": 1407637,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-Cities-Dialogos-ES.zip",
+      "sha256": "59da5bea96c8865a439647d4135ac48f43cb91c56985bdef94c5d2d74b4e8a6f",
+      "size": 252464,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-LegendaryMonuments-Fix.zip",
+      "sha256": "6c70064195e856609672f38d4375c686a36c0974a3c1fb034d4f5fe4f5664cf6",
+      "size": 7003,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-LM-Dialogos-ES.zip",
+      "sha256": "f4904caac2f78b56d1f8c7488e5785416644cef9e21746766298dc8846c17f2a",
+      "size": 8399,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-Mods-Fixes.zip",
+      "sha256": "f36bb6c99a1c09e6ec232491cbbdb22bfa9c7875bb4f576c368a8ead806603a8",
+      "size": 4775,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-Pokedex-Regionales.zip",
+      "sha256": "08332171c7b5025e72015030163ca5a6d25aed980c837a479061e54ab3c8939f",
+      "size": 22101,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-Sanctuary-Logros-ES.zip",
+      "sha256": "d06da06248900b181a1b4c6256c1547169d1ae5a232447fb6f0bef2a067b149b",
+      "size": 7135,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Cobblemon2-Traduccion-Fixes.zip",
+      "sha256": "942d8d35a6628d6069023cda3e910492b3350abab8089e3e155a23a73d4a70a5",
+      "size": 20043,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/CobblemonRaidDenDesigns-0.7_RELEASE.zip",
+      "sha256": "21bbed933d93c7de728d171edbd3aa7bcf5975b8d1bdc3007e5788964ad823ae",
+      "size": 4602974,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/cobbleworkers-delight.zip",
+      "sha256": "f9b34429984a932447b16de86ee02a513d98fbb7aac8441888d85297076141b1",
+      "size": 5974,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Complete Galar Fossilmon.zip",
+      "sha256": "91d5532ce0aaff9dc0b944e18ed22f84bfb60daa92b746172b9a09cb5064520f",
+      "size": 228382,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/CraftemonRedux.zip",
+      "sha256": "84217328ab63cb24b7a3b079811093526fe7e470c60dae6b3d06ae0f1918d6df",
+      "size": 1350596,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Dragon Replacer.zip",
+      "sha256": "6978fca9a4ae431dfba56a7f0b9198006b716ffeb13898905fece685cde50bdf",
+      "size": 26970,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Eldoria Region 1.1.3.zip",
+      "sha256": "f99a56b901be8f123edf69d3e2c03ec8bc0e57c56247dd678f0c52e3c7bc0590",
+      "size": 289727,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Extra Eeveelutions 1.2.zip",
+      "sha256": "0883f878350914bf83a3df4fd17e385269acb555b991366bdd1532048243d609",
+      "size": 304230,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/extra paradox mons 1.8.zip",
+      "sha256": "9e10291f4b684c89b335f11861c0bbd2173475b4c9f256387e07d2c7025c0dd8",
+      "size": 4994520,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/fals_beasts_v1.0.7+mc1.21.1.zip",
+      "sha256": "d005bc0bd6945bd926bbb76637c8f7c5704def67f66765f548d36be10dc558dc",
+      "size": 613155,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/horizon-mons-v1.1.1.zip",
+      "sha256": "af59a2fdeaaffcc937a1db00f21c5d9206058886ce32903d6491754a91035cc8",
+      "size": 2199570,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Kazeran_Eeveelutions_v1.6.1.zip",
+      "sha256": "44c7933c610f74c7d24c5d65b05d72d838d83e0ab07c623dcadab82de579d5b5",
+      "size": 1293225,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Lotus Megas V3.zip",
+      "sha256": "05a686dd710fd433099f0e30e3a17355f870b5632b626825b318780d9d5e0965",
+      "size": 846829,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Northala datapack.zip",
+      "sha256": "2f5c704d3f4c7de6e85bd1a47b711a0cd09748daea792a59ae2f22c5c224eb3b",
+      "size": 314771,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/Rogue Megas.zip",
+      "sha256": "b4431b702e64463127e621e9942c58d21f1bb4438d79ac45549365121f317877",
+      "size": 143670,
+      "mode": "overwrite"
+    },
+    {
+      "path": "datapacks/§8§k0.2.0 §4Eternal §8§k0.zip",
+      "sha256": "6111b0694f85e33943468a634656db88ddf724687a73244478ed173391faab0b",
+      "size": 37824,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
+      "size": 1103673,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/actualizador_mod-1.0.0.jar",
+      "sha256": "25823dcc0c7129a655501bc89b2d7b0f270b41b817c103445741090d9a00ef10",
+      "size": 65554,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/almanac-fabric-1.21.1-1.26.11.1.jar",
+      "sha256": "72a6b1a6781b87c93905f999ebef929e96d1d25e64979fd4f34cbb8b3220ce4d",
+      "size": 443955,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
+      "size": 1082585,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "size": 600949,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ash_pikachu_true_form-1.0.2.jar",
+      "sha256": "86762fa586f94966eac40af4bca23f63ddcf51b57c6d7856d354116d2b27b4a0",
+      "size": 7400549,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/asymmetricbattles-fabric-1.5.7+1.21.1.jar",
+      "sha256": "25e5b8dbfd23434627e91465dc08c7a818bf1ac6bd2398ef6621dce6a78be754",
+      "size": 1416117,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
+      "sha256": "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4",
+      "size": 88425,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ATM x MSD [v5.0].jar",
+      "sha256": "e8a06739e188aa517ccb8d86f4d5e41a0816a7244d5c17bfcb7c948232b0b42f",
+      "size": 7745957,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+      "size": 122050,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BetterF1-Fabric-1.1+1.21.7.jar",
+      "sha256": "abfb3f37f130ae4dea89e282f1d0fc0e9c4b2235762745931329defb9387bbdf",
+      "size": 22834,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
+      "sha256": "e0e4bb25fbe23b16b7574474ee9fde5cdc9757d05885bc43978f4ea5e8e258ad",
+      "size": 1810710,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+      "sha256": "6477ddd7bf15d4e09562f165e79359c9c8be058f9470ea61224111a6a6a5a0b0",
+      "size": 14850,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+      "sha256": "f9ec9dc6508b20d32a3c770ecc77641e8f87c98e298d58e2757a6ef14abbb457",
+      "size": 52188,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/bigsmall-1.1.1.jar",
+      "sha256": "b202ec1b6c4355a54300bb67f1450d90df6ae8afbabae62c57fc75b501b5b337",
+      "size": 17030872,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar",
+      "sha256": "12b70618d74324fda96e8ae051c99ea56ceba192e3edbfc7d39e87aceac7199c",
+      "size": 22349809,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/blackwhite-battle-music-1.2.jar",
+      "sha256": "4665fead75abfd7c1f66fcd148a2b97a8f7a1a994ea8332925abccd2d9977aff",
+      "size": 5792146,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "sha256": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8",
+      "size": 330355,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+      "sha256": "f135f582a97249c23dc650190135c9b7851331cb321ee13ad268d8bd802d3911",
+      "size": 3810456,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/capturexp-fabric-1.8.4-1.3.0.jar",
+      "sha256": "24ee134719aebdeb9eed2fecb142a323e28b261c7a837b7a927d90d5e0ec80de",
+      "size": 23382,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/castmod-fabric-1.21.1-0.5.0.jar.disabled",
+      "sha256": "93b9d000dddfaa586ddc129e0885d03ff59f69c09f324f2c674d79c360be545f",
+      "size": 32757,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Champs Moves & Abilities 1.6 M-D.jar",
+      "sha256": "ac130dab2b6a525fb086b64f89907d425b910ddc0321bd911f03fce3f7da3193",
+      "size": 1645199,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/chipped-fabric-1.21.1-4.0.2.jar",
+      "sha256": "1721c94365fd8d2d3c3fdcac7efbfd7e605daa7dfb8adc4c126c5bbde2820c79",
+      "size": 15016830,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Chiselmon-fabric-1.5.1+cobblemon-1.8.0.jar",
+      "sha256": "68470b99ddd07135084f099e5b7ae4fd3451cb25c20cf0fb33d8405c267c263b",
+      "size": 3629494,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/clearview-fabric-1.1.0.jar",
+      "sha256": "933c0548b85c555d8f164824ecc56714b595c59cf6101fc8a2701f6c677b8d96",
+      "size": 42534,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cloth-config-15.0.166-fabric.jar",
+      "sha256": "3ddd4363fc38e024253a70ed838cc38f9cb5fff351498eabe29908c6dd0bce65",
+      "size": 1157952,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7",
+      "size": 20723,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobble-chunk-manager-1.2.0.jar",
+      "sha256": "6d2ec34d0fbd2f8df3e48c5ac497f3c5ef3212dc4147f77350454e17378c69b5",
+      "size": 91761,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobbleboost-1.3.2.jar",
+      "sha256": "e118dca4e289c0b6cc18b80a0824008e5469dca70e34cdd79e0a1672d31ae7fd",
+      "size": 92293,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblecuisine-2.2.0-1.8.4-alpha1.jar",
+      "sha256": "34a4131de8398b783403941b90789b3711f90999b1268efa6df6fe836c7d72ce",
+      "size": 1191031,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblecuisine-delight-1.1.jar",
+      "sha256": "aa16cf9ec6741e1568c6a6a18c48d65192fd78b73423236393e4abc795c50e25",
+      "size": 32533,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobbled-taxis-1.0.0.jar",
+      "sha256": "ba569c57c7ed1cff250f2f8bd3c35215fe21635910f7109e044b7eff6e5991d7",
+      "size": 248201,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobbledgacha-fabric-1.21.1-3.0.3.jar",
+      "sha256": "1eea99f3433331f667adac58af51401b9866cccaa30286dbd56031358f888838",
+      "size": 1148291,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobbledLevels-fabric-2.1.0.jar",
+      "sha256": "60833c4c1bc26e8185e50068e716a94795a53e4120111607a1c17d3a2b811069",
+      "size": 30628,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+      "sha256": "a007523e2dd8c6f47edc914d33d26ad0a860a0124038e1ec6303a593a919c1b4",
+      "size": 500815,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobbledollars-villagers-overhaul-rca-fabric-0.5.0.jar",
+      "sha256": "8924346503f1bf48651e694ec4030921c9201d49e25047f93f7f96ddc34b4185",
+      "size": 443219,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobbleFurnies-Fabric-1.21.1-1.2.1.jar",
+      "sha256": "e28eb53a849237c493963c4996a33b8a09f0ef0449a08268ad2c80f7dbe6d991",
+      "size": 2519324,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblehardcoremon-fabric-1.2.0.jar.disabled",
+      "sha256": "bd31373a9e24cd372e13e162b399adb1ba873ad23c26ec6a4e799ac5dafa128d",
+      "size": 74416,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Cobblemon AFP 2.0.2-1.21.1-Fabric.jar",
+      "sha256": "8828a6e1faee7c89397d298864606d0397634f74b1cceb360df95eef0d1e18ce",
+      "size": 121034692,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/nHMcH3tj/versions/gzbzVgfi/Cobblemon%20AFP%202.0.2-1.21.1-Fabric.jar"
+    },
+    {
+      "path": "mods/Cobblemon Cities & Structures-1.1.00.jar",
+      "sha256": "162a601b9eb302eb163815053072aff1313b5a993f1657aa8554567fac3fc5b7",
+      "size": 3804743,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-additions-5.0.0-RC4.jar",
+      "sha256": "f79c73808a05a8703ad208509b6292e6a930198ed0e10dd025f75cdb455f04a2",
+      "size": 7762401,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-arceus-roulette-1.0.0.jar",
+      "sha256": "4cf2fa6107062e960150d4d02535481c03cf2e67506de996361feaa7f0497955",
+      "size": 1260936,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-auctions-1.0.0.jar",
+      "sha256": "107aca104eb8f837c86b4aa5eb03c22917b4df4e4650899429c53af80c96b339",
+      "size": 70041,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-ball-satchel-fabric-1.21.1-v1.11.1.jar",
+      "sha256": "94c42dbdeed7c83dcd6e8ea59f468c464ac6478e6f9ff9fb34d1d8a018ee8f93",
+      "size": 179834,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-battle-animations-1.0.2.jar",
+      "sha256": "9ed8ff1061b7cff8c044d9ba6c688bb3751689685a8646d68e7a549356e4dbb1",
+      "size": 371371,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
+      "sha256": "8c489add554a5c9c08a2bf0e19f619d0b4d5def928f1206f58fcbd6c067ef24f",
+      "size": 1520770,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-battle-introduction-1.1.jar",
+      "sha256": "249c8a2c30c4a52fac9680483e5e1b1810cb9e4acd5970b8219e332de5622bcb",
+      "size": 403623,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-battle-lobby-1.0.0.jar",
+      "sha256": "b79eb81a68d42ada176fbccd836c091bae317413baf72e0915c01e79cdff5b54",
+      "size": 122347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-breathers-fabric-1.7.0.jar",
+      "sha256": "39accd1a219a8d44276af54b51a97d2706fb5fea2e4ad8df4c523fec3a5c2cf7",
+      "size": 81960,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-build-guides-fabric-1.2.0-1.21.1.jar",
+      "sha256": "f0098338f24fec2839805d4632037b6206d7389fb1c06207b74250ca3efc72b3",
+      "size": 450764,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-dex-tags-1.0.0.jar",
+      "sha256": "095b84164324ae3a117918a93ee108fb36b6d2d3d9ba764112cc83fd57f3cf54",
+      "size": 4164,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-expeditions-fabric-1.8.3.jar",
+      "sha256": "fe7ce2bed8c9f5d0f23b1f5da384be006f272d5d0b39713add31dc0df6d81471",
+      "size": 1123696,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+      "size": 139966403,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/Cobblemon-Fate-Hunt-1.0.1-Fabric-1.21.1.jar",
+      "sha256": "95f26f9c9a21cab456888d8e0f8fdd088f4c0dbd6eacca270c17c2c0cbe6b9e9",
+      "size": 715396,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-gacha-es-2.0.0.jar",
+      "sha256": "9c16a40b4d3fc872fd6b99ba6a63c2fde50f85881472351ab4c81f7226be7843",
+      "size": 114900,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-indestructible-habitat-fabric-1.1.1.jar",
+      "sha256": "fd9dd1b67e026db9cc83800dce760804259720f3146005af4396fa8a34f88cb8",
+      "size": 18238,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-interactive-battles-1.3.0.jar",
+      "sha256": "e46136ec1720b3a32ad636abcfba771f32b96cfd3b0d4fddfdfe51a2f1d58bda",
+      "size": 1097231,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-league-screen-0.2.0.jar",
+      "sha256": "4c0022abd574a9061aa81c16fa22c3b8ad5c9d64f2b0b7302b0a5122211074d3",
+      "size": 3326576,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-lm-es-1.0.0.jar",
+      "sha256": "9f76713e1d2bbda8d1d6cef0a90507ddc7059ddd29b6fc33a800dc807097d241",
+      "size": 10282,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-loot-menu-1.1.jar",
+      "sha256": "5f8041cdcab7957baba4231c0d04f4e7c5407a1ab914af06166ffe272010724d",
+      "size": 172562,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-mega-animations-1.2.0.jar",
+      "sha256": "d60d48883e1146f78b0501c407cd018d50344e0d83eb61e6fbe072923a89da8f",
+      "size": 240926,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-oak-package-1.23.0.jar",
+      "sha256": "aac2888d45317f4ad4a22f2e186be176fcb9d7d65830620cde3c82482558034d",
+      "size": 1674271,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-occupied-pokeballs-fabric-1.3.1.jar",
+      "sha256": "bf4ee24a350636764560864185a3c405424b01b652e5d906074f3306334902e8",
+      "size": 81138,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-pokestops-fabric-1.12.0.jar",
+      "sha256": "d50876341f1b35df2db728015616a9f11575970f07f189f2de2b78f54cfad335",
+      "size": 429767,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-relics-1.0.224.jar",
+      "sha256": "7cace12845b012f8ff6f70248c7178fc6e20209909017db7dff2a9226711f2e9",
+      "size": 4354979,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-riders-call-fabric-1.1.4+1.21.1.jar",
+      "sha256": "90e2ca13d7bc53ae5430a4b76229dd1bc8094eb6bd8629f0037da626f1f41686",
+      "size": 618642,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-rlm-fabric-1.7.2.jar",
+      "sha256": "c5e56a55bf07740cb5c78dab1e01739e8fb6f999423c1fa355dddfcc65590990",
+      "size": 13269816,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-safe-whiteout-1.0.0.jar",
+      "sha256": "b275274bc65dadc663c59fd73e8ca2a2ecce172c5be3a4972c0d16f5c1791a45",
+      "size": 25347,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-sanctuary-es-1.0.0.jar",
+      "sha256": "9d98f5c814faf6aa6b0ce824d70eca71af6ac8c2c6fcfefb038292c8c39d2257",
+      "size": 46797,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-team-preview-fabric-1.1.0+1.21.1.jar",
+      "sha256": "db5efebddee45af108f56ba0c4eb391debf168befb5fadd839300301bbee6589",
+      "size": 136354,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon-trainers-2.4.0.jar",
+      "sha256": "f3bd5c69dbdeffe883ecbaa6c7725bf7ddeb35d8f86caa663056e863957bf10e",
+      "size": 44747518,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/khlinTrc/versions/3sZ4i41m/cobblemon-trainers-2.4.0.jar"
+    },
+    {
+      "path": "mods/cobblemon-ultraspace-es-1.0.0.jar",
+      "sha256": "c6780d241d838de0c12c3396125ba396ab23bb76f0ff8c212f663daa5acf206d",
+      "size": 22730,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Cobblemon-Utility+-fabric-1.8.0.jar",
+      "sha256": "4533822d90dd738d73d61f467448de53ab77f823e906f1d94fccd9cb5d4cbf9f",
+      "size": 180270,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon2-serverfixes-1.0.0.jar",
+      "sha256": "c3803373b710cfd9e8547d6a654090547164f10ceefca8da0fbde2a8923f4455",
+      "size": 4908,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon2-uifixes-1.0.0.jar",
+      "sha256": "1af89067448b2895b74bc6f656837380c1de97c3f05ee40235a8d30359b83313",
+      "size": 14513,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon2-videoplayer-1.0.0.jar",
+      "sha256": "dd11e81b1012d7d6f40de042534aef9f75f6c33f127ee1023aff37839e6bda91",
+      "size": 11334,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon_armor_sets-fabric-1.21.1-3.0.jar",
+      "sha256": "b1401b109f38562056137bfd0bb80ac687dc632b340ac4ef702f79d11d59db50",
+      "size": 2832920,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
+      "sha256": "e3ec368ad9f13def60f77407e9a88fc40576cc3ae36fa75795ed861220599c24",
+      "size": 52073009,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar"
+    },
+    {
+      "path": "mods/cobblemon_party_extras-fabric-1.8.15.jar",
+      "sha256": "02cb7394ea15e2bc3e303d077e156ff9daafa28cfbb242bad7958d62771a6af2",
+      "size": 394695,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon_sanctuary-fabric-1.37.9.jar",
+      "sha256": "c0bb1b2de520a5de9ca73ad0f853ec39f16afba4a1e6dba99924f09d1a3127f0",
+      "size": 2520111,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon_skins_viewer-1.0.0.jar",
+      "sha256": "26a4e7668cd0b5f14a4481e22009b752dd025ed8304c1e237ec196b28f42b12d",
+      "size": 48361,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemon_trainers_backpack-fabric-1.0.2.jar",
+      "sha256": "547b4bc99f86a13cde199bb02e3fedeb34a81e2ed7e9512b2b12d69d379e88a9",
+      "size": 219345,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+      "sha256": "657e684836dc2aea6a947706a0b12eb94a99d07c1023099797d96ad12806577d",
+      "size": 920690,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemonchallenge-fabric-2.5.0.jar",
+      "sha256": "65ee86d6d0d7ef5123f4a0cdf3320a11ef48709a65897bdc78da612591eeb120",
+      "size": 93556,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobblemonIntros-1.0.0.jar",
+      "sha256": "f431d44bc04cdfd5a61b4343aec935dad073638bdfa2e3291ac10183c0ebcfe2",
+      "size": 13961,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemonminigames-fabric-4.4.0+cobblemon1.8.0.jar",
+      "sha256": "111437d9dc0b7b344b061f3c88041f0fabd22cd32f8e6deaf6dbc3cf52b190e8",
+      "size": 8056677,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblemonopponents-fabric-1.8.0.jar",
+      "sha256": "e8b8f559f8e3bc38b1a1c29183903b44baf003e971c19eec82094c10dc467611",
+      "size": 30740566,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/12e2QV8Q/versions/nmq9DGIq/cobblemonopponents-fabric-1.8.0.jar"
+    },
+    {
+      "path": "mods/cobblemonraiddens-fabric-0.14.10+1.21.1.jar",
+      "sha256": "efc5784ec9d392c8d6704144b3d3519264c0ea8cdc53a9afedb4c5ed4ab345f8",
+      "size": 3135677,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "sha256": "67615704ec847d09434252e65daadecba59f98312af7ecc78d6cadaa10dc0b5e",
+      "size": 528867,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblenav-fabric-2.4.4.jar",
+      "sha256": "1d04e5e2862b4fe8f4c429092e35c6202148be7fbceaa4f239bfa66e6c2680e1",
+      "size": 1186301,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobbleOptimizer-5.0.0.jar",
+      "sha256": "d8e55c884e179f263e2c8959c9e17f082f84a3c6001be7c17ff3b23893dd4ebe",
+      "size": 501082,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblepcenhanced-fabric-1.21.1-1.8.0.jar",
+      "sha256": "f215b1ae1170990a2291db83c24b50b2c5bc712107e0ec08aa41620170ec1f3e",
+      "size": 4288975,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
+      "sha256": "57c144e22552149bf4f2f3ca48a2580845f8483a28babb16e3641b442aa0bb89",
+      "size": 73776706,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/zj3GsKts/versions/yxoCB8d4/cobblesafari-fabric-1.21.1-0.4.1.jar"
+    },
+    {
+      "path": "mods/cobblesendout-1.0.jar",
+      "sha256": "95986e3b7222199e63e5b69601681def77a301775022330c26f3bad572647606",
+      "size": 1695981,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CobbleThemes-1.0.1.jar",
+      "sha256": "fddd68efc08bf3d0e1bdfcfa35cb6372922c1df0415f479bcc8e9305863787ac",
+      "size": 174223680,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/PAO12Ixe/versions/Qrdq2nlk/CobbleThemes-1.0.1.jar"
+    },
+    {
+      "path": "mods/CobbleverseBadges-1.3.jar",
+      "sha256": "d215d075d4ae80a4ed5e20cb5caf442bb3f3607d2a41dc134ebad035f6a8da77",
+      "size": 137015,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cobbleworkers-fabric-2.0.7+1.8.3.jar",
+      "sha256": "2b7b66f86e1c24bc56a3268c7050e65d63c9b642520aa5ee6b8a306932b26f80",
+      "size": 300895,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Cobbreeding-fabric-2.4.1.jar",
+      "sha256": "25c512ea59891c5873e54c4606e71324314017eb9233d670ae23d0f12fb9f63d",
+      "size": 477771,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CraftTweaker-fabric-1.21.1-21.0.38.jar",
+      "sha256": "0232ca9d69713f366eecec58838772848d969028b6bfe283cde86ac712ede361",
+      "size": 4178419,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar",
+      "sha256": "053467535d419cef7fa546fdd509b633bd21bc4e0e9e95a49e9ea336514bef2d",
+      "size": 3493082,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cri-fabric-1.11.1.jar",
+      "sha256": "5c8ab7bfddc3411c0bcb891e31558bed829b25db1c1ef5fcadf4459f62ca704a",
+      "size": 1169767,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/cwb-5.0.0+1.21.0.fabric.jar",
+      "sha256": "846ffdf1fa896c1479dacb01858a8edef21f1bc4ae02b0bafe27b7a55f4e795c",
+      "size": 88893,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/DesignerRaid-fabric-4.0.jar",
+      "sha256": "1f220e9e1fa4abe1e9c97dd83eefe50ac808a99450348abe2d0defad86bc9cb8",
+      "size": 11379,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/diorama-0.15.1+1.21-1.21.1.jar",
+      "sha256": "cde95ae230203bd520ce56562f926bc2b17ddaf0c8ab72a22ec69ce000f5ae4f",
+      "size": 2079500,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar",
+      "sha256": "6da8774ac75f4f6aa8a551e6dfd86b7b0c5d67936a00a3074b70ef2093ec2de1",
+      "size": 402765,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
+      "size": 217532,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/easy_npc-fabric-1.21.1-7.22.2.jar",
+      "sha256": "b5745f95f811cca4bdde1c3d40c7f84311e62673874d5925a067636d6becc76d",
+      "size": 3188494,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/easy_npc_bundle-fabric-1.21.1-7.22.2.jar",
+      "sha256": "c13538217ce2517b2724127e9d29df6db70446d4ffc28b4a02bde693178e2683",
+      "size": 25260,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/easy_npc_config_ui-fabric-1.21.1-7.22.2.jar",
+      "sha256": "dfaeeb5b466b2f81be95413525068d602a6bb14c4cc02baad969f7ca9a9f53b8",
+      "size": 1043080,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/EasyItemList-0.1.4-1.20.5.jar",
+      "sha256": "b6be36089577a49684a6b24f95cac8328f7e856ad98d7899e1a29277fd9e6c73",
+      "size": 46760,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
+      "sha256": "56ecd418e988cba23dd653d498309fd7b886265708253d5ca7a8fb621dcc5db4",
+      "size": 1098223,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "sha256": "633a77711f650dbf0bd071a43c086b7946d6e117b28ac1a414d038ea7b339f7c",
+      "size": 863362,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/enhancedblockentities-0.10.2+1.21.jar",
+      "sha256": "61396ddd5990ae8177165492067c4b02e2ebacbd7be3e97eb37a46aae13c9679",
+      "size": 201157,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "sha256": "6bb30c1998c26563ba8b95cdc191cda8490a941c823149c4300a363353ae5175",
+      "size": 1536680,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/evento-intro-1.0.0.jar",
+      "sha256": "207f0ae91b8f10f96995496baaca1c77ad3bdc559391765b96e15f523679ecf7",
+      "size": 8815503,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "sha256": "f6327bb26c3ea5981792f1a5a7ada4fcd78b0e4fe3a563612122d37a68d46c4b",
+      "size": 177481,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/exposure-fabric-1.21.1-1.9.21.jar",
+      "sha256": "47e90132bd795de7317efab50d22dfd997ac569fa684ee84c5a89a51f27129f8",
+      "size": 1995103,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+      "size": 2453994,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fabric-carpet-1.21-1.4.147+v240613.jar",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9",
+      "size": 1525027,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "size": 8344584,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fais-mythical-monstrosities-0.1.9.1.jar",
+      "sha256": "b5c298178fad436dc16f385d30476083e798df025fad3a844871e28c0cdab4b5",
+      "size": 19486822,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "sha256": "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
+      "size": 38544780,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5gN8ZkT4/fancymenu_fabric_3.11.1_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/farmers-cutting-biomes-o-plenty-1.21-2.0.0-fabric.jar",
+      "sha256": "75d974d56ef9e70a169a91b32fac0896525d9482816f59a0e2f53279bdce5df2",
+      "size": 53130,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "sha256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
+      "size": 3243316,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/FastItemFrames-v21.1.6-1.21.1-Fabric.jar",
+      "sha256": "6d2bc477af0fd4f7cbff2a277ba9a49e50b13439d355277f28ed02528c02d3c1",
+      "size": 96210,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fastpaintings-1.21-1.3.2-fabric.jar",
+      "sha256": "5beff93ac43bd3b171ec27308700e6a05234196723a9aae0c6d8953e0e658a39",
+      "size": 157452,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/FauxCustomEntityData-fabric-1.21.1-13.0.1.jar",
+      "sha256": "788bc26585ab393c5b956e7a163d73643fa80c8b89b29bb266e8537b23b163ee",
+      "size": 15966,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+      "size": 123450,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/fightorflight-fabric-0.12.0.jar",
+      "sha256": "ebe362ca92cd9ebca031e12ea1c333575ebbc850bf29831ea4675c89a4b6ed01",
+      "size": 1625099,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/filament-1.3.22-patch1+1.21.1.jar",
+      "sha256": "3bd1c0510708a12a5bbbfca5116e7a44bafe6ab38f60a51266ec46ddfbdaf1cb",
+      "size": 2857236,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+      "size": 633065,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Gacha-Time-Fabric-1.0.jar",
+      "sha256": "e024355727a49817abb03594a977655788a032af26ac5e4444192823ed175a23",
+      "size": 56722722,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/Hc0S9Ugh/versions/SPrM3uIo/Gacha-Time-Fabric-1.0.jar"
+    },
+    {
+      "path": "mods/gamblepokemon-3.2.0.jar",
+      "sha256": "f52dcf4e9da56548134e1750978853b10c7103ff61e798dced49aa95528cf4c3",
+      "size": 683159,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "sha256": "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b",
+      "size": 669054,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/GlitchCore-fabric-1.21.1-2.1.0.2.jar",
+      "sha256": "7cbec4ae898c3011bf785dd58155e3478ed2bc92ff240ec39a607951e7c1b139",
+      "size": 329237,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/globalpacks-fabric-1.21.1-21.0.6.jar.disabled",
+      "sha256": "391d960afb1d8f0b63ccfb677970512d68642102b6928a4830ebcd6d3fdba2cc",
+      "size": 394707,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/hordeencounters-fabric-1.2.4+1.21.1.jar",
+      "sha256": "7c3883fc99bac3b5985171e7f6a4d846b72616336a6db45ff33c630132caf920",
+      "size": 94708,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/horretsextendedmega-fabric-1.7.8.jar",
+      "sha256": "b16d967b55ee879a8202dcbb11ebf263b45f25b7018a24b86852e9b33a131c6d",
+      "size": 711045,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "size": 342235,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+      "size": 2791343,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
+      "size": 740746,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+      "size": 786695,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/krypton-0.2.8.jar",
+      "sha256": "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe",
+      "size": 161045,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/language-reload-1.7.6+1.21.1.jar",
+      "sha256": "6431706e6243897c8b2aa8f4de7180037ee86110a865a5d48ee1a292d604a6af",
+      "size": 75091,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lasers-additions-1.4.1.jar",
+      "sha256": "d200436df339b7c7d4e34160874272773e1eb1bc26fc61aa82891eab1a852c2c",
+      "size": 5474373,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lasers-fakemon-pack-1.7.2.jar",
+      "sha256": "29a4fb64264d7ae38de372a3e7a5769b8b643d54c71ad766d03928b03b5905e0",
+      "size": 30481299,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/MkY2yZlo/versions/DOxlQtzH/lasers-fakemon-pack-1.7.2.jar"
+    },
+    {
+      "path": "mods/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+      "sha256": "6a0af09321964db6a2406631851f326d99c03dc419779e70ef3f7bd834ec6296",
+      "size": 16931202,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/letmedespawn-fabric-1.21.1-1.26.11.1.jar",
+      "sha256": "2bf2cfbd8fdf4f9ba61caa66948478864221fc34df62b0bcb0d983d9e5900a1a",
+      "size": 29385,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+      "size": 797454,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "sha256": "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1",
+      "size": 1015426,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lively-mons-1.11.3.jar",
+      "sha256": "db5095b085abe3fedf5610f3805f812493a2efaebf7320ba1ba2453c6a3294b9",
+      "size": 34716312,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/KLxbNxCP/versions/LPkZNr5m/lively-mons-1.11.3.jar"
+    },
+    {
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.128.jar",
+      "sha256": "4c9461f7e8b6cd01ad9c5795b4276b4c9a2feb2d4c97f22d3d4ef94ba95071cb",
+      "size": 1211975,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/lost_lore-fabric-3.2.0.jar",
+      "sha256": "136f38dd0533954c3491a8879357c008db9149bf7a5466539023721243030736",
+      "size": 5199588,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/matthiesen-core-fabric-2.0.2.jar",
+      "sha256": "f1a3d09d8eca05158dbcfb2daa3196a2ae59ec6ec2d2315ea11ced0dc0aaca0a",
+      "size": 662969,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+      "sha256": "15d7dd9b713e14d9533962267996de6fed897800ce4294af11b0c3157d725661",
+      "size": 20276173,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/megashock-1.0.2.jar",
+      "sha256": "32c315b2018c2d24702f344a91ec51b7241c046f7e56f209f236e6df28eabe60",
+      "size": 1299930,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/megatrainers-0.3.2.jar",
+      "sha256": "4f99649e29749b0d612185c8ed28fbe9b3f4465ff24be1f40f757bbb42a8c375",
+      "size": 58849,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha256": "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+      "size": 188035,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+      "sha256": "46a524e3c5bd1bebfd886abfe8b8526e6edd011b123f267b91d892901972d19c",
+      "size": 395153,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/minecraft-cursor-fabric-3.11.3+1.21.1.jar",
+      "sha256": "cf2e26a1bfe7957872e549069fca322b9e6f277c93ab3d78dc4163e18a4a166d",
+      "size": 295354,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/MobsBeGone-0.0.9.jar",
+      "sha256": "9cec5c289fc0e1dcb802abe7bb50935a0e37fbc9803b6c5633c21d4b6fd17cf7",
+      "size": 10563,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "size": 471258,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "size": 975846,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/moonlight-1.21.1-3.9.3-fabric.jar",
+      "sha256": "8c880ad355b9fc84381fb750875c52d8b888b9919be703aaa56d3febffb9cdf7",
+      "size": 2432531,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/moreculling-fabric-1.21.1-1.0.11.jar",
+      "sha256": "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc",
+      "size": 333742,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "sha256": "ca49039369a0d8a9b8ab0a9e03e838c8ac1a5c7724756ec42762c54e80ed87a3",
+      "size": 233392,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "sha256": "d7e471aae3fc221f3fc31104b996b2b6f2dd592a5a9c79da4a8ef310efbea315",
+      "size": 216393,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Only Bottle Caps-1.5.0-fabric.jar",
+      "sha256": "9a47d157c94d9617c0aa19a82cf56a5388afcbe02ee6a81b3f544374b2323cf6",
+      "size": 250957,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/OpenLoader-fabric-1.21.1-21.1.5.jar",
+      "sha256": "95b48a53035f1b7193916b8202637a582d6680ebdcdb0ce6a0c6c0427a443483",
+      "size": 38198,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/os-cobblemon-library-fabric-1.7.1.jar",
+      "sha256": "ad57f348f4513b09b16e7f09c172b30a71b59ecf2dc3c16a5b5cbf4e45f5fb7e",
+      "size": 128396,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/osweather-1.21.1-fabric-1.2.1.jar",
+      "sha256": "c80c68d528123fa5c8bed3b95697c5e69861e2dab1c2064c626d5c167bb6a35b",
+      "size": 246288,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/osweather-cobblemon-fabric-1.2.0.jar",
+      "sha256": "56af6d777354ca2eec8508443e62677498d17d29a9f7bb8791388da1180c8735",
+      "size": 96061,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+      "sha256": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
+      "size": 1183559,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/packed_packs-fabric-2.5.0+1.21.1.jar",
+      "sha256": "dee2e571c49e47810208a95304fc184eeada08723d5271bc58c337fdeadfd849",
+      "size": 1020980,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/PastureLoot-fabric-2.0.0+1.21.1.jar",
+      "sha256": "e99f9cea621371b1473f0bb4dbe4163c8b5df4f7e37dbb8362b83645b995f481",
+      "size": 486720,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Pehkui-3.8.3+1.14.4-1.21.jar",
+      "sha256": "3129e6fd47062007c815eebd1bd6739a8ecceacf5de2f74b22cce0b75fada75b",
+      "size": 555041,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "size": 232325,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/Platform-fabric-1.21.1-1.4.2.jar",
+      "sha256": "77dbfbdb7cbb661f5187f7941f4ffc9657daf8676e252996b7980650aaf5100a",
+      "size": 837643,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/player-animation-lib-fabric-2.0.4+1.21.1.jar",
+      "sha256": "86ef8a23a5bc8f86d67ed37f3a93380d3946bad64123b22862ed057e7b624efd",
+      "size": 204541,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/playerxp-fabric-1.1.2+1.21.1.jar",
+      "sha256": "5e1ab8ff8083ffb84cb67fddac59b9333817552357a7dffde37f45ab34ec5485",
+      "size": 16893,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/pokebelt-0.1.6.jar",
+      "sha256": "5b0e5b33013d6a0f8f0092a281f5d104aa5ed9c36af9765f12211d4332f4c2ef",
+      "size": 1200549,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/pokebike-fabric-1.21.1-4.1.jar",
+      "sha256": "14383ee301bc937454b18434e2a9f62ff24ac128e6d65e0a450a97b236adc4f5",
+      "size": 1012216,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/pokedropemi-fabric-1.21.1-1.2.0.jar",
+      "sha256": "42520113450e1563e15ddff6d81551daa89ab47b6ebad5e9a4e0db0cdb3b165f",
+      "size": 44791,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/pokemon_editor-fabric-1.11.0.jar",
+      "sha256": "b057f2a4e25b9e3b94a39d73d35c65c78343ae41799a4b1d781b9da379df5c75",
+      "size": 1384868,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/polymer-bundled-0.9.19+1.21.1.jar",
+      "sha256": "8c6bb7897bf53e3207a2ca4fc26db55471990b605855f494c2d80bfcabd1ed3b",
+      "size": 1705944,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "sha256": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f",
+      "size": 87229,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/protector-core-1.1.2-mc1.21.1.jar",
+      "sha256": "9e52140eb388447bed738c3a217738b8290a9338f8473ecd1b0b010c906bfa6a",
+      "size": 2869245,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
+      "size": 1507756,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "sha256": "02534113700d1ddfcdd1c1b00fdf42637413804773f8e67437a823150809bd15",
+      "size": 267864,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/rctmod-fabric-1.21.1-0.19.2-beta.jar",
+      "sha256": "2e3d2c61012900fcf5a957e29676269958facca593debc7a9e095138546acb0a",
+      "size": 6807725,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/reactivemusic-fabric-1.3.5+1.21.1.jar",
+      "sha256": "beb9de3cd82d1ddebbba9baae65456f48c6f3be34712e946d782364b1bf6fdc0",
+      "size": 294710534,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/CdeSdetl/reactivemusic-fabric-1.3.5%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/reeses-sodium-options-fabric-2.2.6+mc1.21.1.jar",
+      "sha256": "e7cb49e71bc13b2b7d81d267ac1bd321287c32f5451eb9a86184b1b743be9eb4",
+      "size": 265087,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/renderscale-fabric-1.21.1-1.2.jar",
+      "sha256": "1da40458139045d58d7fb91d64f14ac94576991c03a42fba4021957befcab9ee",
+      "size": 85001,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+      "sha256": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5",
+      "size": 485586,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/rocket_mons-1.0.jar",
+      "sha256": "c6784536286ee72cde952b94ee6a987106734907495657218457605f8dead8ab",
+      "size": 190375,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/rustlingspots-fabric-6.1.1.jar",
+      "sha256": "66fb1c6f95a3c833475e4f354dcf7caa5635b2b3c5fc14f3696fbe942f3bcf53",
+      "size": 875034,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/rustlingspots-teamrocket-fabric-2.1.1.jar",
+      "sha256": "297473a1c9536a56b47563b939c4dc851f9a52357562b96165aa2981d8a6e455",
+      "size": 586044,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/SafePastures(Fabric)-1.1.2+1.21.1.jar",
+      "sha256": "c923f7cf8f7762b551aacb1e87eca483e99acf7f99cba2ee5796ed1746e06ef0",
+      "size": 16517,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
+      "sha256": "3103bd0275fbd9afc58129c1b61ecd81de88612d7f587f247d2b41126fc1a703",
+      "size": 196331,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/skinrestorer-2.11.1+1.21-fabric.jar",
+      "sha256": "f935fd69abf5773c6d67592d19875faa21b857000ab15cc0f3cd431c44724f09",
+      "size": 291538,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "sha256": "ca02f490cf28be9077078f5145d39f1415d2e6ba67acc6c037ad49009d10a7b0",
+      "size": 492939,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
+      "size": 1574609,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sodium-shadowy-path-blocks-fabric-4.1.0.jar",
+      "sha256": "7b08ffad44fb26e45397fdd414faf76a4e8eabb0a30afd85a89613e0b1d6999e",
+      "size": 78261,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
+      "sha256": "2c099bfd5dc02ace6e73ffd9259940b0597cd4da7216a53a2c60c6732900d6aa",
+      "size": 988478,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+      "sha256": "3c71a04d5b03cdf9d9fe50e71849fdf11291dd1fab149621e35688ef6e516054",
+      "size": 2996065,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/sosencounters-fabric-1.3.5+1.21.1.jar",
+      "sha256": "a6328d7f1f98668f34ea0d5e0775d2866342fdd7cfd03aa91e1e4a67ed302b8b",
+      "size": 91399,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/soundsbegone-fabric-1.6.0+mc1.21.jar",
+      "sha256": "d738e6a732878ea77bbc0d8542711ca313f2009acc0c83cc391fce61e1b53ec8",
+      "size": 6151886,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/spark-1.10.109-fabric.jar",
+      "sha256": "fafc121ac53dab1c32e74b7a1cae47d54435ba4cbeeda1180dc96675a7757047",
+      "size": 3609981,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/spiffyhud_fabric_3.2.0_MC_1.21.1.jar",
+      "sha256": "4abbc4a0fb43ade6c5ea334f88307e795d7665b97ff1301090f4e2bec3289796",
+      "size": 1024466,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/staaaaaaaaaaaack-fabric-1.21.1-1.8.jar",
+      "sha256": "b0ad64e076d4f1f5cb27d0d77479ce8bfa3dff6f054cec4e57e3fa600f04f2c5",
+      "size": 244521,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/starlightfusion-fabric-1.8.0.jar",
+      "sha256": "c95b3e17e45a8114a5f70dd2238c8a0791d3823f09078b0d09a7b361fafc9763",
+      "size": 1300094,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/structurify-fabric-2.0.43+mc1.21.1.jar",
+      "sha256": "54ad3c1fff74d13f13a112d5d9e27842b4d0d5925f43413b4bfa045321eb74d6",
+      "size": 539339,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "sha256": "63a29f2acf4be2c5ca89a81a046c1100111ad2865d9638f638e27ca161e7211c",
+      "size": 206993,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/tbcs-fabric-1.21.1-0.15.0-beta.jar",
+      "sha256": "eb875fb4d8863fd5852757cefd58bb4d2318051031bfcf63d13c88db10d7c07b",
+      "size": 80800,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "sha256": "f87e94a7fa1227711c3f8aea9ffac7a14e0c7be212fe50ddee95d2c6ba723cac",
+      "size": 337990,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/timcore-fabric-1.8.4-1.38.1.jar",
+      "sha256": "11ec62f0bbea5b6a8a26712c1f095891f2404ade97304e803ad5ab6a93148ddd",
+      "size": 345303,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/tmcraft-1.4.19+1.8.4.jar",
+      "sha256": "276974718932e5dfb21873e49049e7f66cbe052f35f3abd69a5c4d8c67002e38",
+      "size": 6505640,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/tooltipfix-1.1.1-1.20.jar",
+      "sha256": "50c6c45d16c62b0d9a832692b7f6250d5561f0b28bf7729d8ab25fe1162c90d2",
+      "size": 12432,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/trailphone-1.6.1.jar",
+      "sha256": "4b1c80bc25e55f7eaa20d2abb8243f574b73d6bdc1d4cd68c7a6ca095732762d",
+      "size": 167898,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/TravelersTitles-1.21.1-Fabric-5.1.3.jar",
+      "sha256": "d89c1c377c0d33d8073696073b1af3e9472f418c2d700f607ce7b632939618b7",
+      "size": 349651,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/ultraspace-1.0.82.jar",
+      "sha256": "4ee93c3d8037605b6fd1f89408ce7e73d7042aaba7958461737f69ff8f784d47",
+      "size": 3972995,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/VanillaBackport-fabric-1.21.1-1.2.2.jar",
+      "sha256": "e0f73c72ac1ce16bcde2bd7351fb45c7087e9d48797426c3bed842e5e3e73f70",
+      "size": 63988749,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/6xwxDTgf/versions/pdLJZwZ1/VanillaBackport-fabric-1.21.1-1.2.2.jar"
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.27.jar",
+      "sha256": "bae2c4fa9f7764abac621ee70e1099bd39b7316cbc636280d188045b07f17ab1",
+      "size": 5389006,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/watermedia-3.0.4.jar",
+      "sha256": "1dc4a334d421792baaf56eff7fac4e0f999bbd702be5a41ab8a0ab48b747680f",
+      "size": 3481766,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "sha256": "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3",
+      "size": 152516392,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+    },
+    {
+      "path": "mods/wild_battle_api-fabric-1.1.2.jar",
+      "sha256": "c25fee08e90ed8d28d2a0051f892bae28e1d6d8522c523131bd7dcbef9bcd0a8",
+      "size": 253029,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/wildbosses-1.1.0.jar",
+      "sha256": "b64932d86171694212583413e8aca45baa8b2e8ba63b2de02e73ef627d10915b",
+      "size": 353381,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "size": 1131265,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "sha256": "cd935a9ba45a51bba370fdf77f83db7450cdc533664a4f3d24f2c56f7460f5f3",
+      "size": 1284146,
+      "mode": "overwrite"
+    },
+    {
+      "path": "mods/zamega-fabric-1.8.2+1.8.2.jar",
+      "sha256": "816bdfad0324472535202f257b0aca9171432178766860ca5842904e817e65d4",
+      "size": 896936,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/3D Pokenavs.zip",
+      "sha256": "653a871083616aef781932496f612b36a97b02d43f0ea6b7d0bb5de21ab3ec6d",
+      "size": 162472,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Brickier Cobblestone.zip",
+      "sha256": "3c7878bbfbfdc9f610c725eccea4b8881e0f0f993d6927fd5fd33418edda418f",
+      "size": 34854,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip",
+      "sha256": "4386b800db3f7710c23f5ead9c911c9f265831a02e74c704f7cc29fcd9070880",
+      "size": 7418,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Cursor.zip",
+      "sha256": "023b43d49e12925cc093a3d076a75467e014d37533312bac90aaab8f32b3d4d0",
+      "size": 7554,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Dark Cyan Theme.zip",
+      "sha256": "9decf1c253fbc9abdbf5f312eed12e5edb843c97f4e31c3fec843bba766ac6c2",
+      "size": 405865,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Gui Radiant Diamond Edition v1.1.20 .zip",
+      "sha256": "8ed1057c573947fd3890e1df0fa9416330fe3a77844a0652edddbaf0c3b3a955",
+      "size": 212666,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Interface Modded v1.9.4.zip",
+      "sha256": "3175cde27f4528eb7c2dc6a53b9952d937e0d1ead2b2f0fdbf1809075e9eb7eb",
+      "size": 1053517,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Interface v1.6.0.zip",
+      "sha256": "eb40bd047c2e1443c43731e4d1ef1b9d7d0624476336f540b52a3e8fcb9eb315",
+      "size": 14108266,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Kiria Battle Themes.zip",
+      "sha256": "60c6cd2fe5155f05795d4eecc105cbed5eb45e74069a16e68106e357b20b486d",
+      "size": 241301930,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/9llLIUdz/versions/wDSIKSst/Cobblemon%20Kiria%20Battle%20Themes.zip"
+    },
+    {
+      "path": "resourcepacks/Cobblemon-Reactive-Classic-Music-v1.2.zip",
+      "sha256": "9ddd0394bce6e7b5a558558f111661c0678aa6b9fa7e366450fcfc777655be1c",
+      "size": 255748392,
+      "mode": "overwrite",
+      "url": "https://cdn.modrinth.com/data/TLgPsS8t/versions/DY2X8vjA/Cobblemon-Reactive-Classic-Music-v1.2.zip"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-IronBoulder.zip",
+      "sha256": "c1f2e0ef03f501fb874da53ddadcb639fc771dc9d464913874aeda86622b5f61",
+      "size": 19789,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/apsgraves/lang/es_es.json",
+      "sha256": "755c3f260265147466fbba182d3d4a74ed321bb115af042b7bf8655a9d0e03f0",
+      "size": 10051,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/asymmetricbattles/lang/es_es.json",
+      "sha256": "f35dd769b06fce076a93723ed325b5569676b80f7d2ff20b6a30cbdd5856a6e9",
+      "size": 2499,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/battlecinema/lang/es_es.json",
+      "sha256": "d933a390120a56cc9e7b2d9c4839074274a9e5e8d6b2c3364df161877766c42c",
+      "size": 317,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/battleintroduction/lang/es_es.json",
+      "sha256": "2a4f0d837753ac016deaefee90fbe95f4768b29761198e8cdabbed2e1767e670",
+      "size": 4959,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/bca/lang/es_es.json",
+      "sha256": "6510c36bd93b0ad6599ed098f0c3a4072cce2ff25e5d16f6c651b73e48692c7e",
+      "size": 28887,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/bigsmall/lang/es_es.json",
+      "sha256": "e208a011e9de5dc4fd495c9495473bb7a723d3aa7f9f6f6e4e3dad8677403e22",
+      "size": 3569,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/biomesoplenty/lang/es_es.json",
+      "sha256": "a0a915a4d377ec40ccb3c84a24233ad7055cba65d4a43f20d67d13ab7518f921",
+      "size": 7619,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/chiselmon/lang/es_es.json",
+      "sha256": "a3663df43204cbad7837b08ee12abad129ce34e2b95eacb5ddd191fcdb32be1f",
+      "size": 18319,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbleboost/lang/es_es.json",
+      "sha256": "80541cbd7ef4af23d7eaede792b757fdcabe56b2bce876e5dd7bf6b4c220f51d",
+      "size": 8944,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbleclaims-eco-nate/lang/es_es.json",
+      "sha256": "cdd854998ae08a0fb08563652542774482bc964932f17fcd637648c9cc1db5dc",
+      "size": 520,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblecuisine/lang/es_es.json",
+      "sha256": "b6edc6c674fd7001d109301a7c185a074dce6c27c020c088a68fd86d202595cf",
+      "size": 104987,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbled-taxis/lang/es_es.json",
+      "sha256": "58a7caa6bea7f850a22bde13963262f140ab2e82be34cb161516b5f18d449784",
+      "size": 1002,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbledgacha/lang/es_es.json",
+      "sha256": "67432831cd473417a5d09af2f11d7e5671cbcce3e0628527343ca4d303765c9f",
+      "size": 1280,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbledollars/lang/es_es.json",
+      "sha256": "4479c14010a466ff896ed064c8040eb241a077e44addc80555f02db2db7f5417",
+      "size": 6340,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbledollars_villagers_overhaul_rca/lang/es_es.json",
+      "sha256": "23c254a9d65688a80e677e843500f1c722193fb49d6b6496c323393e60a05fb2",
+      "size": 18591,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblefurnies/lang/es_es.json",
+      "sha256": "fc70c722fceec905f6934111416eba1fddcc8e272bbec9b122bc4ef43102628a",
+      "size": 28942,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon-trainers/lang/es_es.json",
+      "sha256": "890151f4a9262957303a36c8907a3f4b2ef8bee0f79df24526b6f0befa0f2d7c",
+      "size": 15154,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon/lang/es_es.json",
+      "sha256": "eb9ad1c6bbc0446887b388d4b37a777fba753333e80927d4ccafe3103a9d465f",
+      "size": 358086,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_alatia/lang/es_es.json",
+      "sha256": "ee2f750e5e6105dd13e86b900ed275c6f941c0da8bef41cf57f96b3be1033c8b",
+      "size": 1732,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_armor_sets/lang/es_es.json",
+      "sha256": "eab9be756d10663f368c2584c283b9adcb2bde863e0e58bf99636f48954aec43",
+      "size": 71557,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_ball_satchel/lang/es_es.json",
+      "sha256": "bbc57acec8162fdb4365b192cef85646162d7eb36212f6052653332f77207089",
+      "size": 3552,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_battle_tower/lang/es_es.json",
+      "sha256": "1ef42deb1f16ce7a7f3b84dbfe1b05ac150d915a8a79123f58257b55bbc71658",
+      "size": 723,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_breathers/lang/es_es.json",
+      "sha256": "7fde2919e406f75c58f58d2415333ec47fc1b5d3c7820c3adae0fa7bcdf4c63d",
+      "size": 5254,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_build_guides/lang/es_es.json",
+      "sha256": "e97b6a633e3770ec31c6671d49cf410140b1eb9075eeedcbd10aa64a3d047dc7",
+      "size": 30277,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_expeditions/lang/es_es.json",
+      "sha256": "39a5295b21be39ac3a663c875fb1cc475fe5563fb2892ff4fb51daf1d932386c",
+      "size": 23937,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_loot_menu/lang/es_es.json",
+      "sha256": "34b5471e814f6347f418d58fab2a13063d6487d1e8522d17560fd23a73e903fa",
+      "size": 1802,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_oak_package/lang/es_es.json",
+      "sha256": "77d76bf2b3e86e16e1bb9d52f6e1a98231f4f3466efa9cd772468a8197aba470",
+      "size": 16585,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_occupied_pokeballs/lang/es_es.json",
+      "sha256": "4c23aa9485a759664344b889842fb3134e73b56b4e669e568f4c4d58245fc775",
+      "size": 1627,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_party_extras/lang/es_es.json",
+      "sha256": "d6a2fdd60068419ee59ba6deee69d6811a0d082220f012d9196826775916b244",
+      "size": 3413,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_pokestops/lang/es_es.json",
+      "sha256": "38139ec12269acf993641d6fa3f3a3cafa9a68ac1a64bcb2c85b3e05a8b9f7ab",
+      "size": 16703,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_relics/lang/es_es.json",
+      "sha256": "17b3acc5226e4743f2cf4ad12683cc9faecd8163e35ee38c7fe0c47281f13d7d",
+      "size": 33375,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_riders_call/lang/es_es.json",
+      "sha256": "a7ee07857d402ea7fd58c4024a4678d703582d796f86c83d4622b7cdaf255b11",
+      "size": 9321,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_sanctuary/lang/es_es.json",
+      "sha256": "19a72a0661c9b0700b4732a4799bb1344fcd11ad421df5a0b7bfc36b77f84c0f",
+      "size": 1472,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_skins_viewer/lang/es_es.json",
+      "sha256": "bc1a41a4c4031efce4e9fcf392b6932d914eeb32d01c399263ac3321c1d3dd9a",
+      "size": 821,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemon_utility/lang/es_es.json",
+      "sha256": "c1bf2adcdb822355510facca1282cf096593761462124c242e68430eef93e2bd",
+      "size": 6199,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemonarmory/lang/es_es.json",
+      "sha256": "57e712d5021681d5ffe14d4f877411b9f0089e34f172dc05fb8188b1603cdb62",
+      "size": 15629,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemonopponents/lang/es_es.json",
+      "sha256": "a8c3cfdcaf2209d86cfd3a033f7a2f9ec9b958fc8f0e627bab599aa92b0645e1",
+      "size": 670,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemonraiddens/lang/es_es.json",
+      "sha256": "e2a21b0328c71419585719a44d06606d3c502ec1b469461d742b33ada6882b51",
+      "size": 16445,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemonrlm/lang/es_es.json",
+      "sha256": "46c1f2e0d9d198626ccc9356f4d468c8d2eaf39970ab41d80451d674c50d4d49",
+      "size": 6824,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblemontrialsedition/lang/es_es.json",
+      "sha256": "ab1aec62e290724204a919a8d04bceb08f2ddb124c2025b407ee89c5c781596f",
+      "size": 14437,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblenav/lang/es_es.json",
+      "sha256": "c0f52e9d3b41df9bf04f8730aa0f1679c6c5232523f864fc45243d7c39635294",
+      "size": 5684,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblepcenhanced/lang/es_es.json",
+      "sha256": "855cbe7b614d1b622a353345a79be5b98521e72eb2f378aadb5f69947dc40872",
+      "size": 21294,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobblesafari/lang/es_es.json",
+      "sha256": "b58b8da7ac4a12a4d020c2ea1c42f17934c7d85909ffb336420f92963bb60bc6",
+      "size": 234655,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbleserverutils/lang/es_es.json",
+      "sha256": "e276db5db5dc34580d504e51b5035a362c809a0fce7c8937fe7c51bf8141b8d0",
+      "size": 6714,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbleversebadges/lang/es_es.json",
+      "sha256": "98ccd770dc214c9af59e5bab20ecfc81c205652475e4bde853e35312c10c65dc",
+      "size": 3082,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbleworkers/lang/es_es.json",
+      "sha256": "f87369ba456ffb865c8f46dc3ccba6ea806696b4e117ae5183ff01309e9fd947",
+      "size": 978,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/cobbreeding/lang/es_es.json",
+      "sha256": "ac6bdd186172518368e42824ba426b6cefdfde6e43a1cd44f41d55700b75f29c",
+      "size": 29253,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/diorama/lang/es_es.json",
+      "sha256": "d696ffe9874068788c586e49aa3c3d77c6810232c6fd1aa597ea60921f75968f",
+      "size": 38311,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/emi/lang/es_es.json",
+      "sha256": "20ecbfff99ce25e1b62c9e237c1535e4b6a974a1c9742f5d3613898b721ed2a4",
+      "size": 1769,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/faismythicalmonstrosities/lang/es_es.json",
+      "sha256": "a80af1e5a15f73134427919b27ee120b6d17d0e1b8d55092d774550157888cda",
+      "size": 13652,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/farmersdelight/lang/es_es.json",
+      "sha256": "922cca8552d161e2f598431c4c9fe2c35541281cad0359d3e13933e0714ead6f",
+      "size": 19553,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/fightorflight/lang/es_es.json",
+      "sha256": "18ea4e86e090348d0d1ca31203ca3422b8c013d7fcd48021be3072f7ee12f434",
+      "size": 8069,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/gamblepokemon/lang/es_es.json",
+      "sha256": "1385add2b21f709d05b0b5a72d7236761df6bc6fa78f4cdb5c49c425bdfd3673",
+      "size": 570,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/hordeencounters/lang/es_es.json",
+      "sha256": "1b9d0efdf4de805567794ac7d13c89bd573d70bcc2b447cb665fa7ceb097b552",
+      "size": 211,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/horretsextendedmega/lang/es_es.json",
+      "sha256": "798e320de29328c2fb33f635e62bc6401733316d1b3389ba9dbaf568509ad2ab",
+      "size": 1675,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/jade/lang/es_es.json",
+      "sha256": "0abd9ff49042f4ac2f47000470a98f464c878956840c417cfb9969af2e357aee",
+      "size": 5662,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/laserdex/lang/es_es.json",
+      "sha256": "ce718d46ca3362e5fa2d66ad058cae8de92e9f74c933581eca09a8314c799540",
+      "size": 183834,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/legendarymonuments/lang/es_es.json",
+      "sha256": "ce97fc0ccfa3db840888e388e6a5979e401e6cdb46c86255ebe2f5df8fc44b56",
+      "size": 63,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/lost_lore/lang/es_es.json",
+      "sha256": "b1c384cdc1a0772d1ddff2edf8f7263742feebdb930c51af85277a2dfa61ac41",
+      "size": 5492,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/mega_showdown/lang/es_es.json",
+      "sha256": "4af38372bbaa4aac534956adba78dbee4b8de1cc8c6a9d7de0d294bb9f39e78a",
+      "size": 63748,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/megashock/lang/es_es.json",
+      "sha256": "99dfa5a31ee4cc5a8839dd5f613c2611cac2bc3fd2d439e09ce3bd397174856e",
+      "size": 55,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/megatrainers/lang/es_es.json",
+      "sha256": "6907d07e2146cd29f2a7f0b562072812932d43da4bdc10cd366e7608fbd2e424",
+      "size": 54826,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/minecraft/lang/es_es.json",
+      "sha256": "84041eeee43b6d9b0c252d0412f55a40240d5c85ad54ac6d9bedf66427db1224",
+      "size": 136,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/modmenu/lang/es_es.json",
+      "sha256": "6d3cd37fffbbf8c2c0f2c3d48f6e22fe689ad0274ba9bce86207873c0c9351c4",
+      "size": 1276,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/obc/lang/es_es.json",
+      "sha256": "2add6ec0001e6907e452b41f5deec719599a00f1d2a0bcd31e0421bd142e7c51",
+      "size": 5221,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/ourstory/lang/es_es.json",
+      "sha256": "9128f2cc1aef5c6ed4d06d391a45ed9a403c368dfdd92f78270bbc10492257c6",
+      "size": 645,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/pokebelt/lang/es_es.json",
+      "sha256": "349f155c50a33fb8a71e49647188873adc8db835f35ecd4b1db31b42d4d3b916",
+      "size": 1291,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/rctmod/lang/es_es.json",
+      "sha256": "662c779afe9f972b89974b19aba59ef641d5425bcd5d19e5ca40baa343a45d5c",
+      "size": 94332,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/rlm_megas/lang/es_es.json",
+      "sha256": "0bbaf4f02b754be07e1bad888d4e86af3125596bff5fc68840e0f79f7802c232",
+      "size": 826,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/sophisticatedbackpacks/lang/es_es.json",
+      "sha256": "41d4315f71f199272804d7e5c83f9f778d9658a27b109ba10b91b88662f99fae",
+      "size": 6280,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/sosencounters/lang/es_es.json",
+      "sha256": "7b56bdacb2085a8915cbbeb5739115a74a9d9571f224b2c1fba68dbf02446a72",
+      "size": 840,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/structurify/lang/es_es.json",
+      "sha256": "5da10af08bc1ba2b83a9d417e8e4e16a0e487713f5595385a19e0b3fade04fa1",
+      "size": 19149,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/tmcraft/lang/es_es.json",
+      "sha256": "8dd1eae7c4a49292c66854e7ce6fa3effb9b3adecf8b578899303826ff87432a",
+      "size": 3981,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/ultraspace/lang/es_es.json",
+      "sha256": "c22d26c979af59780d40913d5db8d56fb240227d4c5768c5733668db948f1c71",
+      "size": 8116,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/voicechat/lang/es_es.json",
+      "sha256": "383f2daece9ed6fffd601c8f2c6e798008bf95969719147739afa3ec04f7349a",
+      "size": 2235,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/assets/wildbosses/lang/es_es.json",
+      "sha256": "1ceb968e69b4eeac7d3359840bc1dd9fdc3405f494e9cf527c45bf3298f056c1",
+      "size": 15271,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Cobblemon2-Traduccion-ES/pack.mcmeta",
+      "sha256": "6b0cd21cb94a1cd90f3a1b4270f11f72c16cd075e5ef4e32a4073c11895bfd77",
+      "size": 71,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/CqsAnimation.zip",
+      "sha256": "143a8d4f9d61c9ecd8ce7d3055a07b473d54697028dec5eaa8b50b72815b0839",
+      "size": 5384340,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Low Fire.zip",
+      "sha256": "a761f00a176be2b09ac128e5b9eea9f70c742017ded12fb29b3583d70463193b",
+      "size": 42116,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/LowOnFire v26.2§8.zip",
+      "sha256": "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67",
+      "size": 42760,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/more_classic_grass.zip",
+      "sha256": "fb7847933396f77e4c0f3a68c652dbd0f4857f3279162f84a6ac1ba7e8c2bd0d",
+      "size": 130007,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/Oh Snap [Cobblemon X Exposure].zip",
+      "sha256": "c55a73dc87efb88b092574db492c6dea8d104501c560bc6711e1e75675ff46aa",
+      "size": 85469,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/RCT Trainers+ [1.7] v2.2.zip",
+      "sha256": "d9bce7583a806dec8b4e7dd7af8e1bf3a7ade5a05d0caced8dcbc4f447ce60f6",
+      "size": 4893539,
+      "mode": "overwrite"
+    },
+    {
+      "path": "resourcepacks/stoneUI_1.0.zip",
+      "sha256": "18e8cef7e6faabf6d7992bd48a25ff6bf6c5b9b277797c60cd988f2e90bd6e5a",
+      "size": 4527,
+      "mode": "overwrite"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "size": 1791406,
+      "mode": "overwrite"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "size": 567666,
+      "mode": "overwrite"
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+      "size": 3857333,
+      "mode": "overwrite"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
+      "size": 1243081,
+      "mode": "overwrite"
+    }
+  ]
+}

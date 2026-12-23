@@ -1,0 +1,21 @@
+{
+  "screen.cobblemon_loot_menu.title": "¡%1$s ha sido derrotado!",
+  "screen.cobblemon_loot_menu.alpha_title": "¡%1$s Alfa ha sido derrotado!",
+  "screen.cobblemon_loot_menu.drop_all": "Soltar todo",
+  "screen.cobblemon_loot_menu.discard_all": "Descartar todo",
+  "screen.cobblemon_loot_menu.take_all": "Coger todo",
+  "screen.cobblemon_loot_menu.close": "Cerrar",
+  "screen.cobblemon_loot_menu.count": "%1$s restantes · %2$s seleccionados",
+  "screen.cobblemon_loot_menu.click_hint": "Clic: seleccionar",
+  "screen.cobblemon_loot_menu.take_one_hint": "Mayús/clic derecho: coger uno",
+  "screen.cobblemon_loot_menu.no_loot": "No queda botín",
+  "screen.cobblemon_loot_menu.take_selected": "Coger selección",
+  "screen.cobblemon_loot_menu.count_with_queue": "%1$s restantes · %2$s seleccionados · cola: %3$s",
+  "screen.cobblemon_loot_menu.test_title": "Prueba del menú de botín",
+  "message.cobblemon_loot_menu.inventory_overflow": "Inventario lleno: se han soltado %1$s montones (%2$s objetos) cerca de ti.",
+  "command.cobblemon_loot_menu.test_result": "Se han puesto en cola %1$s montones de prueba (%2$s).",
+  "command.cobblemon_loot_menu.pending_none": "No hay sesiones de botín pendientes.",
+  "command.cobblemon_loot_menu.pending_status": "Cola: %1$s · sin resolver: %2$s · expira: %3$ss · origen: %4$s · sesión: %5$s",
+  "command.cobblemon_loot_menu.compat_wildbosses": "WildBosses — instalado: %1$s · activado: %2$s · registrado: %3$s · premios: %4$s · alijos: %5$s · fusiones: %6$s · último: %7$s",
+  "command.cobblemon_loot_menu.compat_rct": "RCT — instalado: %1$s · activado: %2$s · registrado: %3$s · victorias entrenador: %4$s · capturas: %5$s · vigilancias: %6$s · vacío: %7$s · último entrenador: %8$s · último montón: %9$s"
+}

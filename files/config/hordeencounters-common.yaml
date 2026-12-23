@@ -1,0 +1,63 @@
+# Whether to enable wild herd horde encounters.
+enable_herd_hordes: true
+
+# Whether to enable random horde encounters. Encounters from wild herds are unaffected.
+enable_random_hordes: true
+
+# Whether to enable the Sweet Scent effect to force a random horde encounter.
+enable_sweet_scent: true
+
+# Whether wild Pokemon can retry attempts to spawn random horde encounters after the first encounter.
+can_retry_horde: false
+
+# Default horde size for horde encounters.
+default_horde_size: 5
+
+# Default random horde encounter rate.
+default_horde_rate: 0.05
+
+# The default minimum and maximum level offset relative to the lead Pokémon
+default_level_offset:
+    min: 0.4
+    max: 0.6
+
+# Whether to use the FLAT level offset or RELATIVE level offset
+level_offset_mode: RELATIVE
+
+# A list of Pokémon labels to blacklist from random horde encounters.
+label_blacklist:
+  - legendary
+  - mythical
+  - ultra_beast
+  - paradox
+
+# A list of Pokémon properties to blacklist from random horde encounters. Supports property strings such as "rattata alolan".
+pokemon_blacklist:
+  - floette flower=eternal
+
+# A list of Pokémon aspects to blacklist from random horde encounters.
+aspects_blacklist:
+  - raid-boss
+
+# A list of dimensions to disable random horde encounters.
+dimension_blacklist:
+  - cobblemonraiddens:raid_dimension
+  - hyperspace_wormholes:hyperspace
+
+# A list of random horde spawn overriders from Pokémon properties. Supports property strings such as "rattata alolan".
+#  
+# Format:
+# properties:     The Pokémon properties. Required.
+# horde_rate:     The base probability of a random horde encounter from the Pokémon. Default: Refer to the `default_horde_rate` config value.
+# spawn_weights:  A weighted list of Pokémon properties that can spawn from the random horde encounter. Default: The base, non-baby Pokémon of this evolutionary line.
+# level_offset:   The minimum and maximum level offset relative to the lead Pokémon. Default: Refer to the `default_level_offset` config value.
+#  
+# Example:
+# -   properties: charizard
+#     horde_rate: 0.03
+#     spawn_weights:
+#         charmander: 10.0
+#     level_offset:
+#         min: -5
+#         max: 0
+spawn_overrides: []

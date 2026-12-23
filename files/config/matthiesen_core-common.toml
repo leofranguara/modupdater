@@ -1,0 +1,14 @@
+#Data Config
+[data]
+	#The maximum number of username aliases to store for each player. This setting determines how many previous usernames will be retained in the player's record.
+	#This feature is used for tracking player name changes and maintaining a history of usernames associated with a player's UUID.
+	# Default: 5
+	# Range: > 1
+	maxPlayerAliases = 5
+
+#Permissions Config
+[permissions]
+	#If true, the LuckPerms permission validator will be used when the Server is running with LuckPerms installed.
+	#If false, MatthiesenCore will fallback to the loader's default permission validator, or the VanillaPermissionValidator if no other validator is provided.
+	#This setting is only relevant when LuckPerms is installed on the server, and will be ignored if LuckPerms is not present.
+	luckpermsPermissionValidatorEnabled = true

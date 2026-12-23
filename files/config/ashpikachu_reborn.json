@@ -1,0 +1,133 @@
+{
+  "_info_push": "radius: blocks around the transforming Ash Pikachu (3-6 recommended, 1-32 allowed). strength: push acceleration right next to the centre (blocks per tick squared; 0.2 = cannot be walked against at 2 blocks, 0.1 = you can crawl closer). The final boom is 4 times this as a speed. verticalBoost: upward push of the final boom.",
+  "_info_profile": "pushProfile: push-back by distance while the transformation runs (at = fraction of radius, factor = share of the strength). pulses: wave sources with a sound per space warp (tick, angle, offset, sound, impulse). pushWhileTrueForm keeps the force field up for as long as the True Form lasts.",
+  "_info_evolution": "killsRequired: Pokemon that have to be defeated before Pikachu evolves into Ash Pikachu (default 750).",
+  "_info_bond": "maxKillsPerSpecies: a species counts this many times only (750 kills = 75 species x 10). onlyOnePikachu: kills only count with exactly one Pikachu in the party. oneAshPerPlayer: a second Ash Pikachu cannot be made. Losing battles (stressLossPoints) and over-farming a species (stressOverfarmPoints) build up stress; at stressLimit Pikachu sulks for sulkSeconds and no kill counts. Stress fades after stressDecayMinutes.",
+  "_info_protection": "Only real players and Pokemon are pushed. protectedEntityTypes (NPCs, villagers ...) are never touched. Wildcards like easy_npc:* are allowed.",
+  "enabled": true,
+  "requiredAspect": "true-form",
+  "radius": 6.0,
+  "strength": 0.2,
+  "verticalBoost": 0.35,
+  "distanceFalloff": true,
+  "pollIntervalTicks": 20,
+  "affectPlayers": true,
+  "affectPokemon": true,
+  "affectOwner": true,
+  "affectOwnersPokemon": false,
+  "affectCreativePlayers": true,
+  "protectNpcPokemon": true,
+  "extraAffectedEntityTypes": [],
+  "protectedEntityTypes": [
+    "easy_npc:*",
+    "cobblemon:npc",
+    "minecraft:villager",
+    "minecraft:wandering_trader"
+  ],
+  "blastSound": true,
+  "blastParticles": true,
+  "pushWhileTrueForm": true,
+  "pushStartTick": 17,
+  "killsRequired": 750,
+  "killEvolutionId": "pikachu_ashpikachu",
+  "maxKillsPerSpecies": 10,
+  "onlyOnePikachu": true,
+  "oneAshPerPlayer": true,
+  "sulkSeconds": 150,
+  "stressLimit": 6,
+  "stressLossPoints": 2,
+  "stressOverfarmPoints": 1,
+  "stressDecayMinutes": 10,
+  "bondStart": 60,
+  "bondPerKill": 1,
+  "bondLossPenalty": 4,
+  "bondOverfarmPenalty": 1,
+  "bondSulkPenalty": 5,
+  "killTarget": "originaltrainertype=none",
+  "configVersion": 7,
+  "useActivateHook": true,
+  "activateText": "True Form",
+  "pulseOffsetTicks": 0,
+  "fallbackBlastOnAspect": true,
+  "pushProfile": [
+    {
+      "at": 0.0,
+      "factor": 1.0
+    },
+    {
+      "at": 0.25,
+      "factor": 1.0
+    },
+    {
+      "at": 0.33,
+      "factor": 0.8
+    },
+    {
+      "at": 0.5,
+      "factor": 0.5
+    },
+    {
+      "at": 0.66,
+      "factor": 0.3
+    },
+    {
+      "at": 0.83,
+      "factor": 0.15
+    },
+    {
+      "at": 1.0,
+      "factor": 0.0
+    }
+  ],
+  "pulses": [
+    {
+      "tick": 7,
+      "angle": 135.0,
+      "offset": 2.5,
+      "sound": "",
+      "volume": 2.0,
+      "impulse": 0.0
+    },
+    {
+      "tick": 17,
+      "angle": -135.0,
+      "offset": 2.5,
+      "sound": "",
+      "volume": 2.0,
+      "impulse": 0.0
+    },
+    {
+      "tick": 17,
+      "angle": -135.0,
+      "offset": 2.5,
+      "sound": "ashpikachu.air_blast",
+      "volume": 1.4,
+      "impulse": 0.6
+    },
+    {
+      "tick": 25,
+      "angle": 70.0,
+      "offset": 2.5,
+      "sound": "",
+      "volume": 2.0,
+      "impulse": 0.0
+    },
+    {
+      "tick": 29,
+      "angle": -70.0,
+      "offset": 2.5,
+      "sound": "",
+      "volume": 2.0,
+      "impulse": 0.0
+    },
+    {
+      "tick": 36,
+      "angle": 0.0,
+      "offset": 0.0,
+      "sound": "ashpikachu.air_blast",
+      "volume": 2.0,
+      "impulse": 1.0
+    }
+  ],
+  "debug": false
+}

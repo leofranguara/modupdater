@@ -1,0 +1,19 @@
+{
+  "cost": 20,
+  "minimumDistance": 48,
+  "maximumDistance": 96,
+  "triggerDistance": 12,
+  "normalMinutes": 15,
+  "legendaryMinutes": 20,
+  "searchSamples": 160,
+  "oddsVersion": 1,
+  "tierWeights": [
+    405,
+    280,
+    180,
+    120,
+    15
+  ],
+  "normalShinyTickets": 1,
+  "legendaryShinyTickets": 200
+}

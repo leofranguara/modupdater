@@ -1,0 +1,6 @@
+{
+	"animations": true,
+	"cinematicCamera": true,
+	"cameraShot": "ORBIT",
+	"particles": true
+}

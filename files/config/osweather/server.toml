@@ -1,0 +1,12 @@
+# OS Weather server configuration
+# Disable the built-in weather simulation while keeping the public API available to addons.
+enabled = true
+local_weather = true
+gameplay_weather = true
+# Requires gameplay_weather=true and local_weather=false; strikes are world-global.
+real_lightning = false
+sync_interval_ticks = 100
+# Maximum duration in seconds; the actual fade scales with cloud-shape change.
+weather_transition_seconds = 30
+# Range: 0.0 to 0.18
+sleep_calming_bias = 0.10

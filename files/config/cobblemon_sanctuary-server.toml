@@ -1,0 +1,311 @@
+#How many residents can be out at once in a Small sanctuary (the rest rest in their homes and swap in as you walk around).
+# Default: 100
+# Range: 4 ~ 2000
+residentsOutSmall = 100
+#How many residents can be out at once in a Medium sanctuary.
+# Default: 180
+# Range: 4 ~ 2000
+residentsOutMedium = 180
+#How many residents can be out at once in a Large sanctuary.
+# Default: 260
+# Range: 4 ~ 2000
+residentsOutLarge = 260
+#How many residents can be out at once in a Huge sanctuary.
+# Default: 320
+# Range: 4 ~ 2000
+residentsOutHuge = 320
+#Residents come out in the parts of the valley within this many blocks of a player.
+# Default: 128
+# Range: 32 ~ 512
+residentRange = 128
+#Allow the Small size (radius 128).
+allowSmall = true
+#Allow the Medium size (radius 224).
+allowMedium = true
+#Allow the Large size (radius 320).
+allowLarge = true
+#Allow the Huge size (radius 448).
+allowHuge = true
+#Residents needed to unlock the Medium size.
+# Default: 100
+# Range: 0 ~ 10000
+mediumResidents = 100
+#Residents needed to unlock the Large size.
+# Default: 300
+# Range: 0 ~ 10000
+largeResidents = 300
+#Residents needed to unlock the Huge size.
+# Default: 600
+# Range: 0 ~ 100000
+hugeResidents = 600
+#Most terrain columns dressed per tick while a sanctuary is growing.
+# Default: 4096
+# Range: 8 ~ 65536
+maxColumnsPerTick = 4096
+#Milliseconds per tick the sanctuary may spend building biomes (higher = faster building, more server load).
+# Default: 12
+# Range: 1 ~ 40
+generationMillis = 12
+#Build as fast as possible (Pokémon may move a bit jumpy while the valley is being built). false = build more gently so Pokémon always move smoothly.
+buildFast = true
+#When the server has time to spare, building may use up to this many milliseconds per tick (it drops back to generationMillis when the server gets busy). Set it to generationMillis to turn this off.
+# Default: 35
+# Range: 1 ~ 45
+generationMillisMax = 35
+#Size of the town in the middle of the valley, as a percentage of its radius (the rest is habitats, meadows and routes). Reshape after changing it.
+# Default: 14
+# Range: 8 ~ 40
+townPercent = 14
+#Stop wild Pokémon from spawning inside sanctuaries, so only residents live there.
+blockWildSpawns = true
+#Cobblemon Expeditions: loot from residents' expeditions goes straight into the Gathering Basket.
+expeditionLootToBasket = false
+#Cobblemon Expeditions: how much stronger (in percent) a resident is on an expedition that suits the habitat it lives in.
+# Default: 15
+# Range: 0 ~ 100
+expeditionHomeBonus = 15
+#Stop NPC trainers from other mods (like Radical Cobblemon Trainers) from spawning inside sanctuaries.
+blockTrainerSpawns = true
+#Radical Cobblemon Trainers: now and then a trainer suited to you visits the town while you're there, ready for a battle (even with blockTrainerSpawns on).
+trainerVisits = true
+#Radical Cobblemon Trainers: about how many trainers visit per in-game day while a member is in the town.
+# Default: 1.0
+# Range: 0.1 ~ 10.0
+trainerVisitsPerDay = 1.0
+#Radical Cobblemon Trainers: how many minutes a visiting trainer stays (longer if you're battling).
+# Default: 8
+# Range: 1 ~ 60
+trainerVisitMinutes = 8
+#Cobbreeding: sanctuary babies inherit the way Cobbreeding's do (IVs, Power items, Destiny Knot, Everstone, ability, egg moves, Poké Ball, its shiny methods). Who can have a family stays the sanctuary's say, legendaries included.
+familiesCobbreeding = true
+#Cobblemon Pasture Loot: its item filter and its override rules (custom drops, removed items, a rate of 0) also decide what residents bring to the Gathering Basket.
+basketPastureLoot = true
+#Fill rivers and ponds so biomes continue across them.
+fillRivers = true
+#Deepest water (rivers, lakes, ocean) that gets filled in so the biomes continue as land. The Water biome keeps its water.
+# Default: 64
+# Range: 1 ~ 128
+maxFillDepth = 64
+#Build a wall with gates around the sanctuary's edge.
+buildWall = true
+#Reshape the terrain to fit each biome (volcano, lakes, dunes, mesas, peaks, flat hub).
+reshapeTerrain = true
+#Rivers: two rivers wind through the habitats into the lake, with bridges where the routes cross them (needs reshapeTerrain and an awake lake).
+rivers = true
+#Clear natural trees inside the sanctuary so the biomes can grow their own plants. Player builds are never touched.
+clearTrees = true
+#Pokémon of one type needed for its biome to reach full size.
+# Default: 20
+# Range: 1 ~ 1000
+growthFullAt = 20
+#Multiplier for how fast friendships form (1.0 = default).
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+friendshipRate = 1.0
+#Multiplier for how fast rivalries form (1.0 = default).
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+rivalryRate = 1.0
+#Chance that two Pokémon simply don't get along when they first meet.
+# Default: 0.08
+# Range: 0.0 ~ 1.0
+personalDislikeChance = 0.08
+#Chance per second that two nearby idle residents start interacting.
+# Default: 0.15
+# Range: 0.0 ~ 1.0
+meetingChance = 0.15
+#Chance that a resident with a Mega Evolution Mega Evolves during a play-fight (needs Mega Showdown).
+# Default: 0.35
+# Range: 0.0 ~ 1.0
+megaChance = 0.35
+#Shortest time (seconds) a resident stays Mega Evolved or in another form after a play-fight.
+# Default: 20
+# Range: 1 ~ 3600
+megaMinSeconds = 20
+#Longest time (seconds) a resident stays Mega Evolved or in another form (a random time between the two).
+# Default: 180
+# Range: 1 ~ 3600
+megaMaxSeconds = 180
+#Internal: the 1.33 form times (20 to 180 seconds, were 30 to 300) have been applied to this world's settings.
+formDefaults = true
+#Residents bring their Cobblemon drops, berries and apricorns to a Gathering Basket placed in the valley.
+basketEnabled = true
+#Minutes between gathering trips (a few residents bring something each time).
+# Default: 5
+# Range: 1 ~ 1440
+basketMinutes = 5
+#Residents stop bringing an item once the basket holds this many of it.
+# Default: 32
+# Range: 1 ~ 3456
+basketItemCap = 32
+#Residents ask players for small things (a berry, a visit, a bed in their habitat); doing them grows the Valley Heart.
+requestsEnabled = true
+#How many requests can be open at once in a sanctuary.
+# Default: 3
+# Range: 1 ~ 10
+requestMax = 3
+#Minutes between new requests (while fewer than requestMax are open).
+# Default: 8
+# Range: 1 ~ 1440
+requestMinutes = 8
+#Residents fond of their trainer evolve on their own once they meet their evolution's conditions (level, friendship, time of day). An Everstone or the trainer's 'Stay as it is' stops it.
+evolveInSanctuary = true
+#How fond of its trainer a resident must be to evolve in the sanctuary (0-255).
+# Default: 160
+# Range: 0 ~ 255
+evolveFriendship = 160
+#Wild Pokémon visit the sanctuary for a day now and then; befriend one and it can stay. (Legendaries never visit.)
+visitorsEnabled = true
+#About how many visitors come per in-game day before the Valley Heart (it brings more).
+# Default: 1.0
+# Range: 0.05 ~ 10.0
+visitorsPerDay = 1.0
+#Habitat atmosphere: snowfall on the peak, ash over the volcano, fireflies in the swamp at night, petals in the flower garden… (only particles; the sanctuary never has real weather).
+atmosphere = true
+#How often residents' jobs turn up something for the basket (1.0 = default, 0 = jobs only change the valley).
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+jobRate = 1.0
+#Residents that are fond of their trainer come over to say hello.
+greetings = true
+#Friendship a resident needs to come and greet its trainer.
+# Default: 120
+# Range: 0 ~ 255
+greetFriendship = 120
+#No longer used.
+autoLimitCrowd = true
+#Dig big caves (halls and wide tunnels) into the mountain habitats: the Cave & mountain range, and (in valleys planned or reshaped since 1.9.1) the snowy peak, the dragon's den and the volcano, all joined by tunnels.
+caves = true
+#Share of the mountain habitats' residents (that can't fly or swim) that live down in their part of the caves.
+# Default: 0.4
+# Range: 0.0 ~ 1.0
+caveShare = 0.4
+#Share of residents that live in a little pocket of their habitat out in another area (a pond in the forest, an outcrop in the meadow…).
+# Default: 0.3
+# Range: 0.0 ~ 1.0
+pocketShare = 0.3
+#Roughly how many residents are out wandering a neighbouring habitat or the meadows at any time (they go home after a while).
+# Default: 0.25
+# Range: 0.0 ~ 0.9
+wanderShare = 0.25
+#How many blocks residents may roam across their habitat's border, so Pokémon from both sides mix there (0 = stay inside).
+# Default: 14
+# Range: 0 ~ 64
+borderReach = 14
+#Residents keep meeting, making friends and rivals and laying eggs while nobody is in the sanctuary.
+awayLife = true
+#How busy life is while you're away: about (residents / 12 × this) meetings per minute.
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+awayLifeRate = 1.0
+#Let residents that have a Mega Evolution Mega Evolve during play-fights (needs Mega Showdown).
+megaEnabled = true
+#Only residents holding their Mega Stone can Mega Evolve in the sanctuary. Megas without a stone (Rayquaza), Primal Reversions and other form changes still happen.
+megaNeedsStone = false
+#Pokémon that never come out in the sanctuary (they stay in the PC): for ones whose model crashes the game
+#(an addon's model asking for an animation its files don't have, say). Species names, e.g. "arkhaos".
+hiddenSpecies = []
+#Let residents change form for a while during play-fights, as Mega Showdown's items would (Shaymin's Sky Forme,
+#Aegislash's Blade Forme, Darmanitan's Zen Mode…). Primal Groudon and Kyogre follow megaEnabled. With megaNeedsStone,
+#they need the item too (the Gracidea, the Red or Blue Orb…). Uses the mega chance and times above.
+formsEnabled = true
+#Form changes that don't happen in play-fights: any whose aspects contain one of these words
+#(by default Lost Lore's Shadow forms, which are a corruption rather than a power-up).
+formSkip = ["shadow"]
+#Close friends can start a family and lay eggs in the sanctuary. Eggs never hatch on their own.
+eggsEnabled = true
+#Internal: the 1.28 family threshold (55, was 70) has been applied to this world's settings.
+bondsDefaults = true
+#How close two residents must be (relationship, 0..100) before they can have an egg.
+# Default: 55
+# Range: 0 ~ 100
+familyFriendship = 55
+#Chance that a nuzzle between two close friends ends with an egg.
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+eggChance = 0.2
+#Minutes before the same pair can have another egg.
+# Default: 30
+# Range: 0 ~ 100000
+eggCooldownMinutes = 30
+#Most eggs that can wait in the nests of one sanctuary.
+# Default: 40
+# Range: 1 ~ 500
+maxEggs = 40
+#Blocks to walk per egg cycle when carrying an egg (most Pokémon have 20 cycles).
+# Default: 32
+# Range: 1 ~ 1000
+eggStepsPerCycle = 32
+#Seconds per egg cycle in an Incubator.
+# Default: 12
+# Range: 1 ~ 3600
+incubatorSecondsPerCycle = 12
+#Every this many minutes, every Pokémon living in the sanctuary grows a little fonder of its trainer (0 = off).
+# Default: 5
+# Range: 0 ~ 1440
+friendshipGrowthMinutes = 5
+#Friendship points gained each time (Pokémon friendship goes up to 255; friendship evolutions need 160).
+# Default: 2
+# Range: 0 ~ 255
+friendshipGrowthPoints = 2
+#Residents gain a little experience from play-fights.
+playFightXp = true
+#Experience per play-fight is about (5 + level) × this.
+# Default: 1.0
+# Range: 0.0 ~ 100.0
+playFightXpRate = 1.0
+#Residents stop gaining experience from play-fights at this level.
+# Default: 100
+# Range: 1 ~ 100
+playFightXpMaxLevel = 100
+#The valley builder loads the chunks it's building in (so the whole valley is built in one go, whatever players' render distance).
+loadChunksToBuild = true
+#Types added by other mods (Gravelmon's, Lost Lore's…) get a habitat of their own once they have enough Pokémon (off: they always live in a habitat that suits them).
+customTypeBiomes = true
+#How many Pokémon of a custom type it takes for it to get a habitat of its own.
+# Default: 15
+# Range: 1 ~ 1000
+customHabitatMin = 15
+#…and at least this share of a typical habitat's Pokémon (0.4: 40% as many as the middle habitat has), so a
+#custom type only takes a place in the ring when it's really big next to the others.
+# Default: 0.4
+# Range: 0.0 ~ 5.0
+customHabitatShare = 0.4
+#How many Pokémon of a custom type it takes for a sub-biome: a district of its own inside the habitat it lives
+#in, growing with its Pokémon until it becomes a habitat of its own.
+# Default: 10
+# Range: 1 ~ 1000
+customSubMin = 10
+#How many Pokémon of a custom type it takes for a small pocket of its own, inside the habitat it lives in
+#(until it has enough for a whole habitat).
+# Default: 5
+# Range: 1 ~ 1000
+customPocketMin = 5
+#Where Pokémon of custom types live (until they get a habitat of their own), as "type=habitat": habitats are normal, water, ice, rock, ground, fire, dragon, ghost, poison, grass, fairy, electric. The sanctuary's owner can change it on the Region tab.
+customTypeHomes = []
+#Build dens in every biome that residents walk into to rest and come out of.
+dens = true
+#Besides the shift change at dusk and dawn, which residents are out changes every this many minutes (0 = only at dusk and dawn).
+# Default: 40
+# Range: 0 ~ 1440
+rotationMinutes = 40
+#Let sanctuary owners choose 'More' or 'Everyone' for how many Pokémon are out at once (heavier on performance).
+allowBigCrowds = true
+#'More': this many times the normal number of Pokémon out at once.
+# Default: 1.75
+# Range: 1.0 ~ 10.0
+crowdMoreMultiplier = 1.75
+#'Everyone': every resident comes out, up to this many at once.
+# Default: 800
+# Range: 1 ~ 5000
+crowdEveryoneMax = 800
+#Residents are only sent back to rest (to make room for others) when no player is within this many blocks.
+# Default: 48
+# Range: 0 ~ 256
+despawnHiddenDistance = 48
+#Residents behave according to their nature (playful, bold, gentle, laid-back, shy or curious).
+personalities = true
+#How many sanctuaries one player can own or belong to.
+# Default: 1
+# Range: 1 ~ 16
+maxSanctuariesPerPlayer = 1

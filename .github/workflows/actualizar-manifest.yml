@@ -1,0 +1,60 @@
+name: Actualizar manifest.json automáticamente
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "files/**"
+      - "reglas.json"
+      - "config-pack.json"
+  workflow_dispatch:
+    inputs:
+      changelog:
+        description: "Descripción breve de los cambios (opcional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-manifest
+  cancel-in-progress: false
+
+jobs:
+  generar-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar manifest.json
+        env:
+          INPUT_CHANGELOG: ${{ github.event.inputs.changelog }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          CHANGELOG="$INPUT_CHANGELOG"
+          if [ -z "$CHANGELOG" ]; then
+            CHANGELOG="$COMMIT_MSG"
+          fi
+          python3 scripts/generar_manifest.py --repo-dir . --changelog "$CHANGELOG"
+
+      - name: Guardar cambios en manifest.json
+        run: |
+          git config user.name "Actualizador Bot"
+          git config user.email "actions@github.com"
+          if git diff --quiet manifest.json; then
+            echo "Sin cambios en manifest.json."
+          else
+            git add manifest.json
+            git commit -m "Actualizar manifest.json automáticamente [skip ci]"
+            git push
+          fi

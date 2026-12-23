@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "targetIv": 31,
+  "statsPerUse": 1,
+  "prismsPerUse": 1,
+  "statSelection": "RANDOM",
+  "useLimitPeriod": "NONE",
+  "useLimit": 0,
+  "wishlightShopEnabled": true,
+  "wishlightPrice": 200,
+  "wishlightWeeklyStock": 2,
+  "wishprismShopEnabled": true,
+  "wishprismPrice": 150,
+  "wishprismWeeklyStock": 5
+}

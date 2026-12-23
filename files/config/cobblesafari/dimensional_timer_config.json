@@ -1,0 +1,76 @@
+{
+  "dimensions": [
+    {
+      "dimensionId": "cobblesafari:domedimension",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": true
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_jump",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_underground",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:unionroom",
+      "timerDurationSeconds": 3600,
+      "returnToSpawn": false,
+      "allowReset": true
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_distortion",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_megalopolis",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_paris",
+      "timerDurationSeconds": 900,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_ultraspace",
+      "timerDurationSeconds": 300,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_ultra_jungle",
+      "timerDurationSeconds": 300,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_ultra_desert",
+      "timerDurationSeconds": 300,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_ultra_plant",
+      "timerDurationSeconds": 300,
+      "returnToSpawn": false,
+      "allowReset": false
+    },
+    {
+      "dimensionId": "cobblesafari:dungeon_ultra_crater",
+      "timerDurationSeconds": 300,
+      "returnToSpawn": false,
+      "allowReset": false
+    }
+  ]
+}

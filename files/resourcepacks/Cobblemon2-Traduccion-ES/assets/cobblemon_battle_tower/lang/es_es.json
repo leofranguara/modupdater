@@ -1,0 +1,8 @@
+{
+  "battletower.command.tasks.reset.player_required": "Este comando requiere un jugador objetivo cuando se ejecuta desde la consola.",
+  "battletower.command.tasks.reset.failed": "Error al restablecer las tareas: %s",
+  "battletower.command.tasks.reset.none": "No había tareas completadas o reclamadas de la Torre de Batalla elegibles para restablecer.",
+  "battletower.command.tasks.reset.self": "Se han restablecido tus tareas completadas de la Torre de Batalla.",
+  "battletower.command.tasks.reset.player": "Se han restablecido tus tareas completadas de la Torre de Batalla (%d tareas).",
+  "battletower.command.tasks.reset.target": "Se han restablecido %d tareas completadas de la Torre de Batalla para %s."
+}

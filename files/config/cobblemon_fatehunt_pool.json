@@ -1,0 +1,1691 @@
+[
+  {
+    "species": "pidgey",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "rattata",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "bidoof",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "caterpie",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "pikachu",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "eevee",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "growlithe",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "bulbasaur",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "snivy",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "riolu",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "dragonite",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "snorlax",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "lucario",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "mew",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_forest",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:cherry_grove"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "caterpie",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "weedle",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "bellsprout",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "oddish",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "bulbasaur",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "treecko",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "venusaur",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "sceptile",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "slaking",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "mew",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "zarude",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "latias",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_jungle"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "sandshrew",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "diglett",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "geodude",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "rhyhorn",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "charmander",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "torchic",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "gible",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "tyranitar",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "flygon",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "garchomp",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "arcanine",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "regirock",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "moltres",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "regieleki",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_badlands",
+      "minecraft:desert",
+      "#minecraft:is_savanna"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "swinub",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "snorunt",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "spheal",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "snover",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "sneasel",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "vulpix",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "oshawott",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "mamoswine",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "abomasnow",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "glaceon",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "articuno",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "regice",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "regigigas",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_beach"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "slowpoke",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "poliwag",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "corphish",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "shellos",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "mudkip",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "froakie",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "popplio",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "blastoise",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "swampert",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "empoleon",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "feraligatr",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "lugia",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "latias",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "latios",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_ocean",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "geodude",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "onix",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "nosepass",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "bagon",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "dratini",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "salamence",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "metagross",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "dragonite",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "rayquaza",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "registeel",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "zapdos",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "mewtwo",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "regidrago",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "dimension": "minecraft:overworld",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "houndour",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "torkoal",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "charmander",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "litten",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "scorbunny",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "charizard",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "magmortar",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "houndoom",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "moltres",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_nether"
+    ],
+    "dimension": "minecraft:the_nether",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "clefairy",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "elgyem",
+    "form": "Normal",
+    "tier": 0,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 5,
+    "maxLevel": 18
+  },
+  {
+    "species": "lunatone",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "solrock",
+    "form": "Normal",
+    "tier": 1,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 12,
+    "maxLevel": 28
+  },
+  {
+    "species": "beldum",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "dreepy",
+    "form": "Normal",
+    "tier": 2,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 18,
+    "maxLevel": 38
+  },
+  {
+    "species": "metagross",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "dragapult",
+    "form": "Normal",
+    "tier": 3,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 35,
+    "maxLevel": 55
+  },
+  {
+    "species": "eternatus",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  },
+  {
+    "species": "regidrago",
+    "form": "Normal",
+    "tier": 4,
+    "biomes": [
+      "#minecraft:is_end"
+    ],
+    "dimension": "minecraft:the_end",
+    "time": "any",
+    "weather": "any",
+    "minY": -64,
+    "maxY": 320,
+    "minLevel": 50,
+    "maxLevel": 70
+  }
+]

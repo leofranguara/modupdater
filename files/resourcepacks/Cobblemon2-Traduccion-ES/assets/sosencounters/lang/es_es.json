@@ -1,0 +1,11 @@
+{
+  "item.sosencounters.adrenaline_orb": "Nerviosfera",
+  "item.sosencounters.adrenaline_orb.tooltip": "Si se usa, hace que sea más probable que los Pokémon salvajes pidan ayuda. Si lo lleva un Pokémon, aumenta su Velocidad al sufrir intimidación. Solo se puede usar una vez.",
+  "itemgroup.sosencounters.sos_encounters_tab": "Encuentros S.O.S.",
+  "sosencounters.battle.adrenaline_orb.not_wild_battle": "¡No puedes usar una Nerviosfera en este combate!",
+  "sosencounters.battle.adrenaline_orb.item": "%s usó una Nerviosfera.",
+  "sosencounters.battle.adrenaline_orb.use": "¡La Nerviosfera pone nervioso al Pokémon salvaje!",
+  "sosencounters.battle.sos.call": "¡%s ha pedido ayuda!",
+  "sosencounters.battle.sos.failed": "¡No ha acudido nadie en su ayuda!",
+  "sosencounters.battle.sos.success": "¡Ha aparecido %s!"
+}

@@ -1,0 +1,26 @@
+{
+  "devMode": false,
+  "showActionBar": false,
+  "hideIncompatible": false,
+  "sort": "VANILLA",
+  "maxWidth": 0,
+  "resourcepacks": {
+    "applyOnClose": true,
+    "replaceOriginal": true,
+    "hideIncompatibleWarnings": false,
+    "additionalFolders": [],
+    "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
+    "rememberLastViewedProfile": false,
+    "profileOrder": []
+  },
+  "datapacks": {
+    "replaceOriginal": true,
+    "hideIncompatibleWarnings": false,
+    "additionalFolders": [],
+    "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
+    "rememberLastViewedProfile": false,
+    "profileOrder": []
+  }
+}

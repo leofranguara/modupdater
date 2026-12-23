@@ -1,0 +1,17 @@
+{
+  "configVersion": 1,
+  "enabled": true,
+  "spawnDistance": 6.0,
+  "spawnSearchRadius": 3,
+  "airSupportScanDistance": 2.0,
+  "chaseSpeedMultiplier": 3.0,
+  "chaseTimeoutTicks": 120,
+  "chaseRetargetIntervalTicks": 3,
+  "mountDistancePadding": 0.4,
+  "requestCooldownTicks": 10,
+  "inheritMomentum": true,
+  "maxInheritedHorizontalSpeed": 2.5,
+  "maxInheritedVerticalSpeed": 1.5,
+  "playSummonEffects": true,
+  "recallSessionSpawnOnFailure": true
+}

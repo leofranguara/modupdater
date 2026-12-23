@@ -1,0 +1,13 @@
+# OS Weather client configuration
+enhanced_clouds = true
+precipitation = true
+fog = true
+particles = true
+visual_lightning = true
+sounds = true
+# 0=low, 1=medium, 2=high, 3=ultra (1.21.1: enhanced_clouds=false restores vanilla clouds)
+cloud_quality = 2
+weather_clouds_when_vanilla_off = false
+wind_driven_effects = true
+# Absolute cloud altitude in world Y; Sodium Extra takes priority when its cloud-height override is active
+cloud_height = 192

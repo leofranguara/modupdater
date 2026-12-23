@@ -1,0 +1,23 @@
+{
+  "block.cobbledgacha.gacha_machine_11": "Máquina de premios Rocket",
+  "block.cobbledgacha.gacha_machine_12": "Peluche-O-Matic",
+  "item.cobbledgacha.toothy_yarn": "Ovillo dentado",
+  "item.cobbledgacha.sparky_yarn": "Ovillo chispeante",
+  "item.cobbledgacha.soggy_yarn": "Ovillo empapado",
+  "item.cobbledgacha.plain_yarn": "Ovillo liso",
+  "item.cobbledgacha.hardy_yarn": "Ovillo recio",
+  "item.cobbledgacha.grassy_yarn": "Ovillo herboso",
+  "item.cobbledgacha.frosty_yarn": "Ovillo gélido",
+  "item.cobbledgacha.fiery_yarn": "Ovillo ígneo",
+  "item.cobbledgacha.feathery_yarn": "Ovillo plumoso",
+  "item.cobbledgacha.fantasy_yarn": "Ovillo fantástico",
+  "item.cobbledgacha.creepy_yarn": "Ovillo tétrico",
+  "item.cobbledgacha.gacha_ball_2": "Gacha Ball citrina",
+  "item.cobbledgacha.gacha_ball_3": "Gacha Ball verdosa",
+  "item.cobbledgacha.gacha_ball_4": "Gacha Ball celeste",
+  "item.cobbledgacha.gacha_ball_5": "Gacha Ball rosada",
+  "item.cobbledgacha.gacha_ball_6": "Gacha Ball pizarra",
+  "item.cobbledgacha.koban_coin": "Moneda Koban",
+  "tooltip.cobbledgacha.koban_coin.hint": "Mantén Shift para más información",
+  "tooltip.cobbledgacha.koban_coin": "Se obtiene al derrotar Meowth. Se puede usar en la Máquina de premios Rocket."
+}

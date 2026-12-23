@@ -1,0 +1,25 @@
+{
+  "defaultDurationSeconds": 300,
+  "defaultMinIncrement": 100,
+  "antiSnipingEnabled": true,
+  "antiSnipingThresholdSeconds": 30,
+  "antiSnipingExtendToSeconds": 30,
+  "announceNewBidInChat": true,
+  "countdownBroadcastSeconds": [
+    60,
+    30,
+    10,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "quickBidIncrements": [
+    100,
+    500,
+    1000,
+    5000
+  ],
+  "adminPermissionLevel": 2
+}

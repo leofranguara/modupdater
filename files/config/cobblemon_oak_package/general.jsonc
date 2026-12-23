@@ -1,0 +1,21 @@
+// OAK PACKAGE — GENERAL SETTINGS
+// Edit on the server, save as UTF-8, then /oakpackage reload.
+// points: budget per parcel (1–10000).
+// automaticGrant: give one starter parcel per player/world (true/false).
+// keepPackageOnDeath: keep parcels on death (true/false).
+// bindToOwner: restrict parcels to their recipient (true/false).
+// openingDurationMs: opening animation (800–1400 ms).
+// sessionTimeoutSeconds: open-screen expiry (30–3600 s).
+// droppedItemProtectionSeconds: exclusive overflow pickup (0–300 s).
+// Use unquoted numbers/booleans. Leave schemaVersion at 1.
+
+{
+  "schemaVersion": 1,
+  "points": 15,
+  "automaticGrant": true,
+  "keepPackageOnDeath": true,
+  "bindToOwner": true,
+  "openingDurationMs": 1100,
+  "sessionTimeoutSeconds": 600,
+  "droppedItemProtectionSeconds": 30
+}

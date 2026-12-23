@@ -1,0 +1,12 @@
+{
+  "waystones": {
+    "generatedWaystonePolicy": "no_drop"
+  },
+  "lootMultiplier": {
+    "lootRollMultiplierPercent": 100.0
+  },
+  "bookshelves": {
+    "fillEmptySlots": true,
+    "fillChancePercent": 15.0
+  }
+}

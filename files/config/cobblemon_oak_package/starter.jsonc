@@ -1,0 +1,483 @@
+// OAK PACKAGE — STARTER PARCEL
+// Edit this server file, save as UTF-8, then /oakpackage reload.
+// All enabled offers are shown.
+// ADD: {"id":"custom_diamonds","category":"resources","cost":3,"item":"minecraft:diamond","count":2}
+// REMOVE: delete an offer, or set enabled:false (keeps it usable by older parcels).
+// cost: Oak Points (1–10000); count: actual quantity per stack (1–64).
+// id: unique/stable offer id; category: screen filter; required_mod: optional addon id.
+// Bundles use items; choices use variants. Keep existing variant/components/integration.
+// inheritDefaults:false = this list only; true = also include missing built-in offers.
+// catalogVersion: update marker; keep its value when editing/removing offers.
+// Keep schemaVersion:1. Comments/trailing commas are supported.
+
+{
+  "schemaVersion": 1,
+  "inheritDefaults": false,
+  "catalogVersion": 4,
+  "offers": [
+    {
+      "id": "01_poke_balls_small",
+      "enabled": true,
+      "category": "pokeballs",
+      "cost": 2,
+      "variant": "default",
+      "item": "cobblemon:poke_ball",
+      "count": 5
+    },
+    {
+      "id": "02_poke_balls_large",
+      "enabled": true,
+      "category": "pokeballs",
+      "cost": 3,
+      "variant": "default",
+      "item": "cobblemon:poke_ball",
+      "count": 10
+    },
+    {
+      "id": "03_potions",
+      "enabled": true,
+      "category": "healing",
+      "cost": 2,
+      "variant": "default",
+      "item": "cobblemon:potion",
+      "count": 3
+    },
+    {
+      "id": "04_super_potions",
+      "enabled": true,
+      "category": "healing",
+      "cost": 3,
+      "variant": "default",
+      "item": "cobblemon:super_potion",
+      "count": 2
+    },
+    {
+      "id": "05_ev_small",
+      "enabled": true,
+      "category": "training",
+      "cost": 2,
+      "name": "oak.offer.ev_small",
+      "variant": "default",
+      "items": [
+        {
+          "item": "cobblemon:health_feather",
+          "count": 2
+        },
+        {
+          "item": "cobblemon:muscle_feather",
+          "count": 2
+        },
+        {
+          "item": "cobblemon:resist_feather",
+          "count": 2
+        },
+        {
+          "item": "cobblemon:genius_feather",
+          "count": 2
+        },
+        {
+          "item": "cobblemon:clever_feather",
+          "count": 2
+        },
+        {
+          "item": "cobblemon:swift_feather",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "06_ev_large",
+      "enabled": true,
+      "category": "training",
+      "cost": 4,
+      "name": "oak.offer.ev_large",
+      "variant": "default",
+      "items": [{"item":"cobblemon:hp_up","count":1},{"item":"cobblemon:protein","count":1},{"item":"cobblemon:iron","count":1},{"item":"cobblemon:calcium","count":1},{"item":"cobblemon:zinc","count":1},{"item":"cobblemon:carbos","count":1}]
+    },
+    {
+      "id": "07_ability_capsule",
+      "enabled": true,
+      "category": "training",
+      "cost": 5,
+      "variant": "default",
+      "item": "cobblemon:ability_capsule",
+      "count": 1
+    },
+    {
+      "id": "08_ability_patch",
+      "enabled": true,
+      "category": "training",
+      "cost": 8,
+      "variant": "default",
+      "item": "cobblemon:ability_patch",
+      "count": 1
+    },
+    {
+      "id": "09_pokedex",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 4,
+      "variants": [
+        {"id":"cobblemon:pokedex_black","items":[{"item":"cobblemon:pokedex_black","count":1}]},
+        {"id":"cobblemon:pokedex_blue","items":[{"item":"cobblemon:pokedex_blue","count":1}]},
+        {"id":"cobblemon:pokedex_green","items":[{"item":"cobblemon:pokedex_green","count":1}]},
+        {"id":"cobblemon:pokedex_pink","items":[{"item":"cobblemon:pokedex_pink","count":1}]},
+        {"id":"cobblemon:pokedex_red","items":[{"item":"cobblemon:pokedex_red","count":1}]},
+        {"id":"cobblemon:pokedex_white","items":[{"item":"cobblemon:pokedex_white","count":1}]},
+        {"id":"cobblemon:pokedex_yellow","items":[{"item":"cobblemon:pokedex_yellow","count":1}]}
+      ]
+    },
+    {
+      "id": "10_tm_simple",
+      "enabled": true,
+      "category": "training",
+      "cost": 2,
+      "name": "oak.offer.tm_simple",
+      "variants": [
+        {"id":"mudslap","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"mudslap"}}}]},
+        {"id":"swift","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"swift"}}}]},
+        {"id":"workup","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"workup"}}}]}
+      ]
+    },
+    {
+      "id": "11_tm_intermediate",
+      "enabled": true,
+      "category": "training",
+      "cost": 4,
+      "name": "oak.offer.tm_intermediate",
+      "variants": [
+        {"id":"aerialace","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"aerialace"}}}]},
+        {"id":"trailblaze","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"trailblaze"}}}]},
+        {"id":"waterpulse","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"waterpulse"}}}]}
+      ]
+    },
+    {
+      "id": "12_tm_advanced",
+      "enabled": true,
+      "category": "training",
+      "cost": 6,
+      "name": "oak.offer.tm_advanced",
+      "variants": [
+        {"id":"flamethrower","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"flamethrower"}}}]},
+        {"id":"icebeam","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"icebeam"}}}]},
+        {"id":"thunderbolt","items":[{"item":"cobblemon:technical_machine","count":1,"components":{"cobblemon:tm_move":{"move":"thunderbolt"}}}]}
+      ]
+    },
+    {
+      "id": "13_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 6,
+      "variant": "default",
+      "item": "cobblemon:pc",
+      "count": 1
+    },
+    {
+      "id": "14_healing_machine",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 6,
+      "variant": "default",
+      "item": "cobblemon:healing_machine",
+      "count": 1
+    },
+    {
+      "id": "15_gems",
+      "enabled": true,
+      "category": "resources",
+      "cost": 2,
+      "name": "oak.offer.gems",
+      "variants": [
+        {"id":"cobblemon:bug_gem","items":[{"item":"cobblemon:bug_gem","count":3}]},
+        {"id":"cobblemon:dark_gem","items":[{"item":"cobblemon:dark_gem","count":3}]},
+        {"id":"cobblemon:dragon_gem","items":[{"item":"cobblemon:dragon_gem","count":3}]},
+        {"id":"cobblemon:electric_gem","items":[{"item":"cobblemon:electric_gem","count":3}]},
+        {"id":"cobblemon:fairy_gem","items":[{"item":"cobblemon:fairy_gem","count":3}]},
+        {"id":"cobblemon:fighting_gem","items":[{"item":"cobblemon:fighting_gem","count":3}]},
+        {"id":"cobblemon:fire_gem","items":[{"item":"cobblemon:fire_gem","count":3}]},
+        {"id":"cobblemon:flying_gem","items":[{"item":"cobblemon:flying_gem","count":3}]},
+        {"id":"cobblemon:ghost_gem","items":[{"item":"cobblemon:ghost_gem","count":3}]},
+        {"id":"cobblemon:grass_gem","items":[{"item":"cobblemon:grass_gem","count":3}]},
+        {"id":"cobblemon:ground_gem","items":[{"item":"cobblemon:ground_gem","count":3}]},
+        {"id":"cobblemon:ice_gem","items":[{"item":"cobblemon:ice_gem","count":3}]},
+        {"id":"cobblemon:normal_gem","items":[{"item":"cobblemon:normal_gem","count":3}]},
+        {"id":"cobblemon:poison_gem","items":[{"item":"cobblemon:poison_gem","count":3}]},
+        {"id":"cobblemon:psychic_gem","items":[{"item":"cobblemon:psychic_gem","count":3}]},
+        {"id":"cobblemon:rock_gem","items":[{"item":"cobblemon:rock_gem","count":3}]},
+        {"id":"cobblemon:steel_gem","items":[{"item":"cobblemon:steel_gem","count":3}]},
+        {"id":"cobblemon:water_gem","items":[{"item":"cobblemon:water_gem","count":3}]}
+      ]
+    },
+    {
+      "id": "16_apricorn_seeds",
+      "enabled": true,
+      "category": "resources",
+      "cost": 3,
+      "name": "oak.offer.apricorn_seeds",
+      "variants": [
+        {"id":"cobblemon:black_apricorn_seed","items":[{"item":"cobblemon:black_apricorn_seed","count":4}]},
+        {"id":"cobblemon:blue_apricorn_seed","items":[{"item":"cobblemon:blue_apricorn_seed","count":4}]},
+        {"id":"cobblemon:green_apricorn_seed","items":[{"item":"cobblemon:green_apricorn_seed","count":4}]},
+        {"id":"cobblemon:pink_apricorn_seed","items":[{"item":"cobblemon:pink_apricorn_seed","count":4}]},
+        {"id":"cobblemon:red_apricorn_seed","items":[{"item":"cobblemon:red_apricorn_seed","count":4}]},
+        {"id":"cobblemon:white_apricorn_seed","items":[{"item":"cobblemon:white_apricorn_seed","count":4}]},
+        {"id":"cobblemon:yellow_apricorn_seed","items":[{"item":"cobblemon:yellow_apricorn_seed","count":4}]}
+      ]
+    },
+    {
+      "id": "17_apricorns",
+      "enabled": true,
+      "category": "resources",
+      "cost": 2,
+      "name": "oak.offer.apricorns",
+      "variants": [
+        {"id":"cobblemon:black_apricorn","items":[{"item":"cobblemon:black_apricorn","count":6}]},
+        {"id":"cobblemon:blue_apricorn","items":[{"item":"cobblemon:blue_apricorn","count":6}]},
+        {"id":"cobblemon:green_apricorn","items":[{"item":"cobblemon:green_apricorn","count":6}]},
+        {"id":"cobblemon:pink_apricorn","items":[{"item":"cobblemon:pink_apricorn","count":6}]},
+        {"id":"cobblemon:red_apricorn","items":[{"item":"cobblemon:red_apricorn","count":6}]},
+        {"id":"cobblemon:white_apricorn","items":[{"item":"cobblemon:white_apricorn","count":6}]},
+        {"id":"cobblemon:yellow_apricorn","items":[{"item":"cobblemon:yellow_apricorn","count":6}]}
+      ]
+    },
+    {
+      "id": "18_pokenav",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 6,
+      "required_mod": "cobblenav",
+      "variants": [
+        {"id":"cobblenav:pokenav_item_base","items":[{"item":"cobblenav:pokenav_item_base","count":1}]},
+        {"id":"cobblenav:pokenav_item_black","items":[{"item":"cobblenav:pokenav_item_black","count":1}]},
+        {"id":"cobblenav:pokenav_item_blue","items":[{"item":"cobblenav:pokenav_item_blue","count":1}]},
+        {"id":"cobblenav:pokenav_item_brown","items":[{"item":"cobblenav:pokenav_item_brown","count":1}]},
+        {"id":"cobblenav:pokenav_item_cyan","items":[{"item":"cobblenav:pokenav_item_cyan","count":1}]},
+        {"id":"cobblenav:pokenav_item_gholdengo","items":[{"item":"cobblenav:pokenav_item_gholdengo","count":1}]},
+        {"id":"cobblenav:pokenav_item_gray","items":[{"item":"cobblenav:pokenav_item_gray","count":1}]},
+        {"id":"cobblenav:pokenav_item_green","items":[{"item":"cobblenav:pokenav_item_green","count":1}]},
+        {"id":"cobblenav:pokenav_item_light_blue","items":[{"item":"cobblenav:pokenav_item_light_blue","count":1}]},
+        {"id":"cobblenav:pokenav_item_light_gray","items":[{"item":"cobblenav:pokenav_item_light_gray","count":1}]},
+        {"id":"cobblenav:pokenav_item_lime","items":[{"item":"cobblenav:pokenav_item_lime","count":1}]},
+        {"id":"cobblenav:pokenav_item_magenta","items":[{"item":"cobblenav:pokenav_item_magenta","count":1}]},
+        {"id":"cobblenav:pokenav_item_orange","items":[{"item":"cobblenav:pokenav_item_orange","count":1}]},
+        {"id":"cobblenav:pokenav_item_pink","items":[{"item":"cobblenav:pokenav_item_pink","count":1}]},
+        {"id":"cobblenav:pokenav_item_purple","items":[{"item":"cobblenav:pokenav_item_purple","count":1}]},
+        {"id":"cobblenav:pokenav_item_red","items":[{"item":"cobblenav:pokenav_item_red","count":1}]},
+        {"id":"cobblenav:pokenav_item_wanderer","items":[{"item":"cobblenav:pokenav_item_wanderer","count":1}]},
+        {"id":"cobblenav:pokenav_item_white","items":[{"item":"cobblenav:pokenav_item_white","count":1}]},
+        {"id":"cobblenav:pokenav_item_yellow","items":[{"item":"cobblenav:pokenav_item_yellow","count":1}]}
+      ]
+    },
+    {
+      "id": "19_pokefinder",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 5,
+      "required_mod": "cobblenav",
+      "variants": [
+        {"id":"cobblenav:pokefinder_item_black","items":[{"item":"cobblenav:pokefinder_item_black","count":1}]},
+        {"id":"cobblenav:pokefinder_item_blue","items":[{"item":"cobblenav:pokefinder_item_blue","count":1}]},
+        {"id":"cobblenav:pokefinder_item_green","items":[{"item":"cobblenav:pokefinder_item_green","count":1}]},
+        {"id":"cobblenav:pokefinder_item_pink","items":[{"item":"cobblenav:pokefinder_item_pink","count":1}]},
+        {"id":"cobblenav:pokefinder_item_red","items":[{"item":"cobblenav:pokefinder_item_red","count":1}]},
+        {"id":"cobblenav:pokefinder_item_white","items":[{"item":"cobblenav:pokefinder_item_white","count":1}]},
+        {"id":"cobblenav:pokefinder_item_yellow","items":[{"item":"cobblenav:pokefinder_item_yellow","count":1}]}
+      ]
+    },
+    {
+      "id": "20_trainer_card",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 4,
+      "name": "oak.offer.trainer_card",
+      "required_mod": "rctmod",
+      "integration": "rct_series",
+      "variants": [
+        {"id":"rct:bdsp","items":[{"item":"rctmod:trainer_card","count":1}]},
+        {"id":"rct:radicalred","items":[{"item":"rctmod:trainer_card","count":1}]},
+        {"id":"rct:unbound","items":[{"item":"rctmod:trainer_card","count":1}]}
+      ]
+    },
+    {
+      "id": "23_exp_share",
+      "enabled": true,
+      "category": "training",
+      "cost": 6,
+      "variant": "default",
+      "item": "cobblemon:exp_share",
+      "count": 1
+    },
+    {
+      "id": "24_rare_candies",
+      "enabled": true,
+      "category": "training",
+      "cost": 4,
+      "variant": "default",
+      "item": "cobblemon:rare_candy",
+      "count": 3
+    },
+    {
+      "id": "26_fishingnav",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 5,
+      "required_mod": "cobblenav",
+      "variant": "default",
+      "item": "cobblenav:fishingnav_item",
+      "count": 1
+    },
+    {
+      "id": "27_old_pokenav",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 2,
+      "required_mod": "cobblenav",
+      "variant": "default",
+      "item": "cobblenav:pokenav_item_old",
+      "count": 1
+    },
+    {
+      "id": "28_legendary_locator",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 15,
+      "name": "oak.offer.legendary_locator",
+      "required_mod": "legendarymonuments",
+      "variant": "default",
+      "item": "legendarymonuments:arc_phone",
+      "count": 1
+    },
+    {
+      "id": "28_random_mega_stone",
+      "enabled": true,
+      "category": "training",
+      "cost": 12,
+      "name": "oak.offer.random_mega_stone",
+      "required_mod": "mega_showdown",
+      "integration": "random_mega_stone",
+      "variant": "random",
+      "item": "mega_showdown:mega_stone",
+      "count": 1
+    },
+    {
+      "id": "28_safari_base_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 13,
+      "name": "oak.offer.safari_base_pc",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "item": "cobblesafari:secretbase_pc",
+      "count": 1
+    },
+    {
+      "id": "28_safari_gts_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 14,
+      "name": "oak.offer.safari_gts_pc",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "item": "cobblesafari:online_feature_pc_gts",
+      "count": 1
+    },
+    {
+      "id": "28_safari_teleport_kit",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 15,
+      "name": "oak.offer.safari_teleport_kit",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "items": [{"item":"cobblesafari:survival_teleporter_pad","count":2},{"item":"cobblesafari:tinkhammer","count":1}]
+    },
+    {
+      "id": "28_safari_teleporter",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 15,
+      "name": "oak.offer.safari_teleporter",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "item": "cobblesafari:safari_teleporter",
+      "count": 1
+    },
+    {
+      "id": "28_safari_union_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 14,
+      "name": "oak.offer.safari_union_pc",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "item": "cobblesafari:online_feature_pc_union",
+      "count": 1
+    },
+    {
+      "id": "28_safari_wonder_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 15,
+      "name": "oak.offer.safari_wonder_pc",
+      "required_mod": "cobblesafari",
+      "variant": "default",
+      "item": "cobblesafari:online_feature_pc_wonder",
+      "count": 1
+    },
+    {
+      "id": "29_ball_satchel",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 6,
+      "required_mod": "cobblemon_ball_satchel",
+      "variant": "default",
+      "item": "cobblemon_ball_satchel:ball_satchel",
+      "count": 1
+    },
+    {
+      "id": "29_oak_pc",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 6,
+      "variant": "default",
+      "item": "cobblemon_oak_package:oak_pc",
+      "count": 1
+    },
+    {
+      "id": "30_field_vacuum",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 5,
+      "variant": "default",
+      "item": "cobblemon_oak_package:field_vacuum",
+      "count": 1
+    },
+    {
+      "id": "31_poke_specs",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 5,
+      "variant": "default",
+      "item": "cobblemon_oak_package:poke_specs",
+      "count": 1
+    },
+    {
+      "id": "32_chen_mix",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 5,
+      "variant": "default",
+      "item": "cobblemon_oak_package:chen_mix",
+      "count": 1
+    },
+    {
+      "id": "33_poke_ev_bank",
+      "enabled": true,
+      "category": "equipment",
+      "cost": 11,
+      "variant": "default",
+      "item": "cobblemon_oak_package:poke_ev_bank",
+      "count": 1
+    }
+  ]
+}

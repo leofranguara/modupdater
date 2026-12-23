@@ -1,0 +1,23 @@
+{
+  "itemGroup.cobblemon_sanctuary": "Cobblemon: Santuario",
+  "block.cobblemon_sanctuary.sanctuary_core": "Núcleo del Santuario",
+  "block.cobblemon_sanctuary.hub_bell": "Campana Central",
+  "item.cobblemon_sanctuary.sanctuary_journal": "Diario del Santuario",
+  "item.cobblemon_sanctuary.sanctuary_journal.tooltip": "Úsalo para leer sobre tu santuario. Haz clic derecho sobre un residente para interactuar.",
+  "item.cobblemon_sanctuary.whistle": "Silbato",
+  "item.cobblemon_sanctuary.whistle.tooltip": "Te permite llamar a los residentes desde el Diario.",
+  "block.cobblemon_sanctuary.incubator": "Incubadora",
+  "block.cobblemon_sanctuary.egg_nest": "Nido",
+  "item.cobblemon_sanctuary.pokemon_egg": "Huevo Pokémon",
+  "block.cobblemon_sanctuary.gathering_basket": "Cesta de Recolección",
+  "block.cobblemon_sanctuary.pokemon_bed": "Cama Pokémon",
+  "block.cobblemon_sanctuary.bouncy_ball": "Pelota Saltarina",
+  "block.cobblemon_sanctuary.feeding_trough": "Comedero",
+  "block.cobblemon_sanctuary.large_pokemon_bed": "Cama Pokémon Grande",
+  "block.cobblemon_sanctuary.huge_pokemon_bed": "Cama Pokémon Enorme",
+  "block.cobblemon_sanctuary.bed_part": "Cama Pokémon",
+  "block.cobblemon_sanctuary.basket_link": "Vínculo de Cesta",
+  "item.cobblemon_sanctuary.camera": "Cámara del Santuario",
+  "emi.category.cobblemon_sanctuary.finds": "Hallazgos del Santuario",
+  "item.cobblemon_sanctuary.sanctuary_charm": "Amuleto del Santuario"
+}

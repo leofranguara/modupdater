@@ -1,0 +1,4 @@
+{
+  "_info": "timeStopShiftSeconds moves the time stop screen effect in time: positive \u003d later, negative \u003d earlier (-1 to 1). Use it if the effect does not line up with the transformation on your connection.",
+  "timeStopShiftSeconds": 0.0
+}

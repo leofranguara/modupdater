@@ -1,0 +1,9 @@
+# Cobbled Taxis
+# enableDebug   write mod output to Debug.log
+# villagePoints add the taxi point piece to village generation
+# wildPoints    generate rare taxi points outside villages
+# wildRarity    one wild roll per this many chunks
+enableDebug=true
+villagePoints=true
+wildPoints=true
+wildRarity=320

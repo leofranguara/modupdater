@@ -1,0 +1,30 @@
+{
+  "_readme": [
+    "CobbleGamble config. Edit values then restart (or reload the world).",
+    "maxBet: global default max bet, used by any game whose own limit is 0.",
+    "maxBet<Game>: per-game max bet (Roulette/Blackjack/Coinflip/Race/Poker/Crash/Plinko).",
+    "crashHouseEdge / plinkoHouseEdge: house edge, 0..0.9 (0.03 = 3%). Higher = worse for players.",
+    "roulette*Payout: net winnings-to-1 (American: Straight 35, ColumnDozen 2, EvenMoney 1).",
+    "blackjackNaturalPayout: natural blackjack (1.5 = 3:2, 1.2 = 6:5). blackjackWinPayout: normal win (1.0 = even money).",
+    "plinkoFireworkMinMultiplier: Plinko only launches fireworks at/above this multiplier.",
+    "Coin Flip / Race / Poker are player-vs-player (no house edge to set)."
+  ],
+  "maxBet": 5000000,
+  "maxBetRoulette": 5000000,
+  "maxBetBlackjack": 5000000,
+  "maxBetCoinflip": 5000000,
+  "maxBetRace": 5000000,
+  "maxBetPoker": 5000000,
+  "maxBetCrash": 5000000,
+  "maxBetPlinko": 5000000,
+  "maxBetKeno": 5000000,
+  "crashHouseEdge": 0.03,
+  "plinkoHouseEdge": 0.03,
+  "kenoHouseEdge": 0.03,
+  "rouletteStraightPayout": 35,
+  "rouletteColumnDozenPayout": 2,
+  "rouletteEvenMoneyPayout": 1,
+  "blackjackNaturalPayout": 1.5,
+  "blackjackWinPayout": 1.0,
+  "plinkoFireworkMinMultiplier": 10.0
+}

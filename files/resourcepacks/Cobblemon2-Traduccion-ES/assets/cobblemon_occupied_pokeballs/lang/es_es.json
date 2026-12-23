@@ -1,0 +1,17 @@
+{
+  "key.cobblemon_occupied_pokeballs.eject_ball": "Expulsar / Recuperar Poké Ball",
+  "key.category.cobblemon_occupied_pokeballs": "Cobblemon: Poké Balls Ocupadas",
+  "cobblemon_occupied_pokeballs.msg.reclaimed_party": "¡%s se ha añadido a tu equipo!",
+  "cobblemon_occupied_pokeballs.msg.reclaimed_pc": "%s se ha enviado a tu PC (el equipo estaba lleno).",
+  "cobblemon_occupied_pokeballs.msg.pc_full": "¡Tu PC también está lleno! No se pudo recuperar a %s.",
+  "cobblemon_occupied_pokeballs.msg.party_full": "¡Tu equipo está lleno!",
+  "cobblemon_occupied_pokeballs.msg.corrupt": "¡Los datos de esta Poké Ball parecen estar dañados!",
+  "cobblemon_occupied_pokeballs.msg.pokemon_out": "¡Ese Pokémon está fuera de su Poké Ball!",
+  "cobblemon_occupied_pokeballs.msg.untradeable": "Este Pokémon no es intercambiable y solo puede reclamarlo su dueño.",
+  "block.cobblemon_occupied_pokeballs.placed_ball": "Expositor de Poké Ball",
+  "config.cobblemon_occupied_pokeballs.title": "Configuración de Cobblemon Occupied Pokéballs",
+  "config.cobblemon_occupied_pokeballs.show_floating_name": "Mostrar nombres de Poké Balls colocadas",
+  "config.cobblemon_occupied_pokeballs.show_floating_name.tooltip": "Muestra el nombre, nivel y marca variocolor del Pokémon como etiqueta flotante sobre los expositores de Poké Ball.",
+  "config.cobblemon_occupied_pokeballs.drop_party_on_death": "Soltar equipo al morir",
+  "config.cobblemon_occupied_pokeballs.drop_party_on_death.tooltip": "Si se activa, los Pokémon del equipo caen como objetos de Poké Ball al morir. Respeta la regla keepInventory."
+}

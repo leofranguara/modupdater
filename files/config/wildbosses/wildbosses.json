@@ -1,0 +1,88 @@
+{
+  "configVersion": 2,
+  "bossSpawnChance": 0.001953125,
+  "spawnCooldownTicks": 18000,
+  "excludedSpeciesLabels": [
+    "legendary",
+    "mythical",
+    "ultra_beast"
+  ],
+  "blockedBossMoves": [
+    "fissure",
+    "guillotine",
+    "horndrill",
+    "sheercold",
+    "perishsong",
+    "destinybond",
+    "endeavor",
+    "painsplit",
+    "superfang",
+    "naturesmadness",
+    "ruination",
+    "toxic",
+    "leechseed",
+    "saltcure",
+    "curse",
+    "haze",
+    "clearsmog",
+    "topsyturvy",
+    "trick",
+    "switcheroo"
+  ],
+  "enableBossGlow": true,
+  // available modes: "nearest_player", "coordinates", "disabled"
+  "bossSpawnMessageMode": "nearest_player",
+  // available ranges: "global", "dimension", "blocks", "chunks"
+  // global alerts everyone; dimension alerts players in the boss dimension
+  // message mode disabled skips all alerts regardless of range
+  "bossSpawnAlertRange": "global",
+  // radius is ignored for global and dimension; blocks use 3d distance, chunks use x/z chunk distance
+  "bossSpawnAlertRadius": 128,
+  "maxScaledLevel": 200,
+  "enrageIntervalTurns": 8,
+  "enrageStatStages": 1,
+  "bossAiDebugLogging": false,
+  "bossLifetimeTicks": 12000,
+  "tiers": {
+    "UNCOMMON": {
+      "weight": 54,
+      "levelBonus": 5,
+      "aiSkill": 2,
+      "shinyChance": 0.0,
+      "guaranteedPerfectIVs": false,
+      "megaEvolutionChance": 0.0
+    },
+    "RARE": {
+      "weight": 30,
+      "levelBonus": 10,
+      "aiSkill": 3,
+      "shinyChance": 0.0,
+      "guaranteedPerfectIVs": false,
+      "megaEvolutionChance": 0.0
+    },
+    "EPIC": {
+      "weight": 10,
+      "levelBonus": 15,
+      "aiSkill": 4,
+      "shinyChance": 0.0,
+      "guaranteedPerfectIVs": true,
+      "megaEvolutionChance": 0.0
+    },
+    "LEGENDARY": {
+      "weight": 5,
+      "levelBonus": 20,
+      "aiSkill": 5,
+      "shinyChance": 0.25,
+      "guaranteedPerfectIVs": true,
+      "megaEvolutionChance": 0.5
+    },
+    "MYTHIC": {
+      "weight": 1,
+      "levelBonus": 25,
+      "aiSkill": 5,
+      "shinyChance": 0.45,
+      "guaranteedPerfectIVs": true,
+      "megaEvolutionChance": 1.0
+    }
+  }
+}

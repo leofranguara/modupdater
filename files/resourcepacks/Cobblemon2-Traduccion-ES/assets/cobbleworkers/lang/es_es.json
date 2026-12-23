@@ -1,0 +1,11 @@
+{
+  "cobbleworkers.ui.interact.rest": "Descansar",
+  "cobbleworkers.ui.rest.started": "Tu Pokémon está descansando",
+  "cobbleworkers.ui.rest.stopped": "Tu Pokémon ha dejado de descansar",
+  "item.cobbleworkers.worker_inventory_selector": "Selector de inventario de trabajadores",
+  "item.cobbleworkers.worker_inventory_selector.tooltip.use": "Haz clic derecho en un inventario para seleccionarlo o deseleccionarlo como punto de entrega",
+  "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": "Los pastos sin ningún inventario seleccionado al alcance usarán cualquiera cercano",
+  "cobbleworkers.inventory_selector.added": "Inventario seleccionado como punto de entrega",
+  "cobbleworkers.inventory_selector.removed": "Inventario deseleccionado como punto de entrega",
+  "cobbleworkers.inventory_selector.out_of_range": "Fuera del alcance del pasto: los inventarios deben estar a un máximo de %s bloques en horizontal y %s en vertical de un pasto"
+}

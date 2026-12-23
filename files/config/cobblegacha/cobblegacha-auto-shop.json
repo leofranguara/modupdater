@@ -1,0 +1,12 @@
+{
+  "bannerPokemonEnabled": true,
+  "bannerPokemonMaxIvs": false,
+  "bannerPokemonShiny": false,
+  "bannerPokemonPrice": 350,
+  "weeklyResetDay": 1,
+  "wishCycle": "WEEKLY",
+  "wishlightBudget": 0,
+  "wishprismBudget": 0,
+  "wishResetDay": 0,
+  "wishOffers": {}
+}

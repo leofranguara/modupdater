@@ -1,0 +1,21 @@
+{
+  "item.pokebelt.pokebelt": "Pokécinturón",
+  "item.pokebelt.shiny_charm": "Amuleto Iris",
+  "advancement.pokebelt.root.title": "Algo espacioso",
+  "advancement.pokebelt.root.desc": "Consigue un Pokécinturón.",
+  "advancement.pokebelt.style_icon.title": "Icono de estilo",
+  "advancement.pokebelt.style_icon.desc": "Tiñe tu Pokécinturón para lucir estilo.",
+  "advancement.pokebelt.jack_of_all_trades.title": "Aprendiz de todo",
+  "advancement.pokebelt.jack_of_all_trades.desc": "Fabrica una mejora de cinturón.",
+  "advancement.pokebelt.bigger_is_better.title": "Cuanto más grande, mejor",
+  "advancement.pokebelt.bigger_is_better.desc": "Fabrica un Pokécinturón Super o Ultra.",
+  "advancement.pokebelt.cashback.title": "Reembolso",
+  "advancement.pokebelt.cashback.desc": "Registra 200 Pokémon en tu Pokédex.",
+  "advancement.pokebelt.u_nown_them.title": "¿Los co-Unown-ces?",
+  "advancement.pokebelt.u_nown_them.desc": "Captura todas las formas de Unown.",
+  "advancement.pokebelt.shine_shine_shine.title": "Ecos de la creación",
+  "advancement.pokebelt.shine_shine_shine.desc": "¿Qué secretos guarda Él?",
+  "item.pokebelt.guide": "Guía del Pokécinturón",
+  "text.lavender.index": "Índice",
+  "text.lavender.index_category.title": "Índice"
+}

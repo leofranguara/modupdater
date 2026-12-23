@@ -1,0 +1,13 @@
+{
+  "bloom": true,
+  "bloom_intensity": 1.0,
+  "impact_frames": true,
+  "screen_flash": true,
+  "camera_shake": true,
+  "squash_stretch": true,
+  "particle_density": 1.0,
+  "sounds": true,
+  "sound_volume": 1.0,
+  "special_sendouts": true,
+  "mute_cobblemon_sendout_sounds": true
+}

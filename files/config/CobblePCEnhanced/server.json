@@ -1,0 +1,109 @@
+{
+  "maxBoxes": 280,
+  "baseUnlocked": 46,
+  "tiers": [
+    {
+      "id": "classic",
+      "displayName": "CLASSIC",
+      "unlockedBoxes": 46,
+      "cost": []
+    },
+    {
+      "id": "iron",
+      "displayName": "IRON",
+      "unlockedBoxes": 82,
+      "cost": [
+        {
+          "item": "minecraft:iron_block",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "displayName": "GOLD",
+      "unlockedBoxes": 136,
+      "cost": [
+        {
+          "item": "minecraft:gold_block",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "emerald",
+      "displayName": "EMERALD",
+      "unlockedBoxes": 172,
+      "cost": [
+        {
+          "item": "minecraft:emerald_block",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "diamond",
+      "displayName": "DIAMOND",
+      "unlockedBoxes": 208,
+      "cost": [
+        {
+          "item": "minecraft:diamond_block",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "netherite",
+      "displayName": "NETHERITE",
+      "unlockedBoxes": 244,
+      "cost": [
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "id": "nether_star",
+      "displayName": "NETHER STAR",
+      "unlockedBoxes": 280,
+      "cost": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "alphaBoxes": {
+    "enabled": true,
+    "count": 4,
+    "nameFormat": "Alpha {index}"
+  },
+  "shinyBoxes": {
+    "enabled": true,
+    "count": 4,
+    "nameFormat": "Shiny {index}"
+  },
+  "radiantBoxes": {
+    "enabled": true,
+    "count": 4,
+    "nameFormat": "Radiant {index}"
+  },
+  "freeBoxes": {
+    "fixedCount": 16
+  },
+  "remotePc": {
+    "enabled": true,
+    "requiredTier": "nether_star",
+    "allowItemUse": true,
+    "allowKeybind": true,
+    "allowTrinket": true,
+    "showBlockedMessage": true
+  },
+  "messages": {
+    "statusHeaderKey": "cobblepcenhanced.status.title",
+    "fullStopKey": "cobblepcenhanced.full_stop",
+    "maxKey": "cobblepcenhanced.status.max"
+  }
+}

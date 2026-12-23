@@ -1,0 +1,17 @@
+{
+  "musicDelayLength2": "SONGPACK_DEFAULT",
+  "musicSwitchSpeed2": "SONGPACK_DEFAULT",
+  "debugModeEnabled": false,
+  "loadedUserSongpack": "Cobblemon-Reactive-Classic-Music-v1.2",
+  "blacklistedDimensions": [],
+  "savedHomePositions": {
+    "saved": {
+      "field_1352": -1833.5,
+      "field_1351": 65.5625,
+      "field_1350": 2059.5
+    }
+  },
+  "soundsMuteMusic": [],
+  "soundsMuteMusicIgnoreDistance": [],
+  "hasForcedInitialVolume": true
+}

@@ -1,0 +1,505 @@
+{
+  "configVersion": 4,
+  "rtpRadiusBlocks": 10000,
+  "rtpCooldownSeconds": 300,
+  "rtpMaxAttempts": 24,
+  "dailyResetHour": 5,
+  "streakMilestoneDays": 7,
+  "dailyRewards": [
+    {
+      "item": "cobblemon:poke_ball",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "cobblemon:great_ball",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:ultra_ball",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "cobblemon:potion",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:super_potion",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:revive",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "cobblemon:exp_candy_s",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:red_apricorn",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:blue_apricorn",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:black_apricorn",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:rare_candy",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "min": 3,
+      "max": 6
+    }
+  ],
+  "streakMilestoneRewards": [
+    {
+      "item": "cobblemon:rare_candy",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:ultra_ball",
+      "min": 5,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:max_revive",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "arceusWishItemId": "cobbleserverutils:desejo_de_arceus",
+  "trainerDropChancePercent": 10.0,
+  "bossTrainerTypeIds": [
+    "leader",
+    "e4",
+    "champ"
+  ],
+  "normalDropCount": 1,
+  "bossDropCount": 1,
+  "pokeVialMaxCharge": 100,
+  "pokeVialUseCost": 20,
+  "pokeVialRedstoneRestore": 20,
+  "wishChestLootEnabled": true,
+  "wishChestLootChancePercent": 15.0,
+  "wishChestMinCount": 1,
+  "wishChestMaxCount": 1,
+  "silverCapChestLootChancePercent": 5.0,
+  "wishChestLootTables": [
+    "minecraft:chests/simple_dungeon",
+    "minecraft:chests/abandoned_mineshaft",
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_crossing",
+    "minecraft:chests/stronghold_library",
+    "minecraft:chests/desert_pyramid",
+    "minecraft:chests/jungle_temple",
+    "minecraft:chests/igloo_chest",
+    "minecraft:chests/pillager_outpost",
+    "minecraft:chests/woodland_mansion",
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/ruined_portal",
+    "minecraft:chests/buried_treasure",
+    "minecraft:chests/shipwreck_treasure",
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/ancient_city"
+  ],
+  "gachaWishCostCount": 1,
+  "gachaCooldownSeconds": 5,
+  "gachaHistorySize": 20,
+  "gachaPokemonLevel": 5,
+  "chanceCommonPercent": 94.43157,
+  "chanceRarePercent": 4.761905,
+  "chanceEpicPercent": 0.694444,
+  "chanceUltraPercent": 0.092081,
+  "chanceLegendaryPercent": 0.02,
+  "pityEpicPulls": 60,
+  "pityUltraPulls": 90,
+  "pityLegendaryPulls": 135,
+  "legendaryPokemonLevel": 50,
+  "legendaryShinyChancePercent": 20.0,
+  "legendaryLabels": [
+    "legendary",
+    "mythical",
+    "ultra_beast"
+  ],
+  "epicMegaStoneChancePercent": 35.0,
+  "epicMaterialChancePercent": 25.0,
+  "epicMaterials": [
+    {
+      "item": "minecraft:netherite_ingot",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "obc:bottle_cap_hp",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "obc:bottle_cap_attack",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "obc:bottle_cap_defence",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "obc:bottle_cap_special_attack",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "obc:bottle_cap_special_defence",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "obc:bottle_cap_speed",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "megaStoneNamespaces": [
+    "mega_showdown"
+  ],
+  "megaStonePathSuffixes": [
+    "ite",
+    "ite_x",
+    "ite_y"
+  ],
+  "megaStoneExtraItemIds": [],
+  "multiPullCount": 10,
+  "multiPullGuaranteeRare": true,
+  "rareTierPokemonChancePercent": 50.0,
+  "commonRewards": [
+    {
+      "item": "cobblemon:red_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:yellow_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:green_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:blue_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:pink_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:white_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:black_apricorn",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "cobblemon:poke_ball",
+      "min": 5,
+      "max": 10
+    },
+    {
+      "item": "cobblemon:great_ball",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:ultra_ball",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:potion",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:super_potion",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:hyper_potion",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "cobblemon:revive",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "cobblemon:full_heal",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "cobblemon:exp_candy_xs",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:exp_candy_s",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "min": 4,
+      "max": 10
+    },
+    {
+      "item": "minecraft:redstone",
+      "min": 4,
+      "max": 12
+    },
+    {
+      "item": "minecraft:coal",
+      "min": 4,
+      "max": 12
+    },
+    {
+      "item": "cobblemon:oran_berry",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "cobblemon:sitrus_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:lum_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:leppa_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:cheri_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:chesto_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:pecha_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:rawst_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:aspear_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:persim_berry",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "cobblemon:pomeg_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:kelpsy_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:qualot_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:hondew_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:grepa_berry",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "cobblemon:tamato_berry",
+      "min": 1,
+      "max": 3
+    }
+  ],
+  "rareBattleItems": [
+    "cobblemon:leftovers",
+    "cobblemon:choice_specs",
+    "cobblemon:choice_band",
+    "cobblemon:choice_scarf",
+    "cobblemon:focus_sash",
+    "cobblemon:life_orb",
+    "cobblemon:assault_vest",
+    "cobblemon:rocky_helmet",
+    "cobblemon:expert_belt",
+    "cobblemon:muscle_band",
+    "cobblemon:wise_glasses",
+    "cobblemon:ability_patch",
+    "cobblemon:ability_capsule",
+    "cobblemon:lonely_mint",
+    "cobblemon:adamant_mint",
+    "cobblemon:naughty_mint",
+    "cobblemon:brave_mint",
+    "cobblemon:bold_mint",
+    "cobblemon:impish_mint",
+    "cobblemon:lax_mint",
+    "cobblemon:relaxed_mint",
+    "cobblemon:modest_mint",
+    "cobblemon:mild_mint",
+    "cobblemon:rash_mint",
+    "cobblemon:quiet_mint",
+    "cobblemon:calm_mint",
+    "cobblemon:gentle_mint",
+    "cobblemon:careful_mint",
+    "cobblemon:sassy_mint",
+    "cobblemon:timid_mint",
+    "cobblemon:hasty_mint",
+    "cobblemon:jolly_mint",
+    "cobblemon:naive_mint",
+    "cobblemon:serious_mint"
+  ],
+  "rareMaterialChancePercent": 30.0,
+  "rareMaterials": [
+    {
+      "item": "obc:bottle_cap",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:diamond",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:blaze_rod",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:echo_shard",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "min": 4,
+      "max": 10
+    },
+    {
+      "item": "minecraft:gold_block",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "minecraft:iron_block",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "minecraft:quartz",
+      "min": 6,
+      "max": 14
+    },
+    {
+      "item": "minecraft:name_tag",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "minecraft:heart_of_the_sea",
+      "min": 1,
+      "max": 1
+    }
+  ]
+}

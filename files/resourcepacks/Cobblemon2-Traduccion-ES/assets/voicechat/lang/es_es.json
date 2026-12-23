@@ -1,0 +1,23 @@
+{
+  "message.voicechat.gain": "Ganancia: %s",
+  "message.voicechat.gain.auto": "Automática",
+  "message.voicechat.gain.manual.warning": "Mantén activado el ajuste automático de ganancia del micrófono para garantizar un volumen constante para todos los que te escuchan.",
+  "message.voicechat.microphone_gain.warning": "¡Superar los %s dB de amplificación puede producir distorsión de audio y otros problemas!",
+  "message.voicechat.voice_activation_detection": "Activación por voz: %s",
+  "message.voicechat.voice_activation_detection.auto": "Automática",
+  "message.voicechat.default_microphone": "Predeterminado del sistema",
+  "message.voicechat.default_speaker": "Predeterminado del sistema",
+  "message.voicechat.test_speaker": "Pulsa para reproducir un sonido de prueba.",
+  "message.voicechat.ping_received_attempt": "Respuesta recibida en %s ms tras %s intentos",
+  "message.voicechat.native_error": "Error al cargar algunos módulos: es posible que tu sistema operativo no sea compatible.",
+  "cloth_config.voicechat.category.group_chat_icons": "Iconos del chat de grupo",
+  "cloth_config.voicechat.config.offline_player_volume_adjustment.description": "Si la interfaz de ajuste de volumen también debe mostrar a los jugadores desconectados.",
+  "cloth_config.voicechat.config.freecam_mode.camera": "Cámara",
+  "cloth_config.voicechat.config.freecam_mode.player": "Jugador",
+  "cloth_config.voicechat.config.ptt_deactivation_delay": "Retardo de desactivación de pulsar para hablar",
+  "cloth_config.voicechat.config.ptt_deactivation_delay.description": "El tiempo que tarda en desactivarse el micrófono al usar pulsar para hablar.\nUn valor de 1 equivale a 20 milisegundos, 2 = 40 ms, 3 = 60 ms, etc.",
+  "cloth_config.voicechat.config.show_nametag_icons": "Mostrar iconos del chat de voz en las etiquetas de nombre",
+  "cloth_config.voicechat.config.show_nametag_icons.description": "Si los iconos del chat de voz junto a los nombres de los jugadores deben ser visibles",
+  "cloth_config.voicechat.config.show_hud_icons": "Mostrar iconos del chat de voz en el HUD",
+  "cloth_config.voicechat.config.show_hud_icons.description": "Si los iconos del chat de voz en el HUD deben ser visibles"
+}

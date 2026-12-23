@@ -1,0 +1,76 @@
+{
+  "_help": "Server-local Minecraft permissions. Assign online players or UUIDs with /cobblegacha permissions role \u003cplayer\u003e \u003crole\u003e. Edit roles below, then run /cobblegacha permissions reload. LuckPerms nodes use cobblegacha.\u003cnode\u003e. Level 4 operators retain recovery access. Web accounts are separate.",
+  "_precedence": "Level 4 recovery \u003e explicit LuckPerms result \u003e local player override \u003e role rules (deny wins) \u003e level 2 operator default. No permissions are granted to ordinary players by default.",
+  "availablePermissions": [
+    "cobblegacha.banners.view",
+    "cobblegacha.banners.create",
+    "cobblegacha.banners.edit",
+    "cobblegacha.banners.delete",
+    "cobblegacha.banners.rotation",
+    "cobblegacha.banners.backgrounds",
+    "cobblegacha.banners.balance",
+    "cobblegacha.banners.simulate",
+    "cobblegacha.events.manage",
+    "cobblegacha.shop.edit",
+    "cobblegacha.quests.edit",
+    "cobblegacha.loot.edit",
+    "cobblegacha.rankings.manage",
+    "cobblegacha.economy.manage",
+    "cobblegacha.machines.manage",
+    "cobblegacha.pity.edit",
+    "cobblegacha.rewards.edit",
+    "cobblegacha.network.view",
+    "cobblegacha.settings.manage",
+    "cobblegacha.logs.view",
+    "cobblegacha.permissions.manage"
+  ],
+  "operatorDefaults": true,
+  "roles": {
+    "banner_editor": {
+      "cobblegacha.banners.backgrounds": true,
+      "cobblegacha.banners.create": true,
+      "cobblegacha.banners.edit": true,
+      "cobblegacha.banners.simulate": true,
+      "cobblegacha.banners.view": true
+    },
+    "machine_manager": {
+      "cobblegacha.machines.manage": true
+    },
+    "manager": {
+      "cobblegacha.banners.backgrounds": true,
+      "cobblegacha.banners.balance": true,
+      "cobblegacha.banners.create": true,
+      "cobblegacha.banners.delete": true,
+      "cobblegacha.banners.edit": true,
+      "cobblegacha.banners.rotation": true,
+      "cobblegacha.banners.simulate": true,
+      "cobblegacha.banners.view": true,
+      "cobblegacha.economy.manage": true,
+      "cobblegacha.events.manage": true,
+      "cobblegacha.logs.view": true,
+      "cobblegacha.loot.edit": true,
+      "cobblegacha.machines.manage": true,
+      "cobblegacha.network.view": true,
+      "cobblegacha.pity.edit": true,
+      "cobblegacha.quests.edit": true,
+      "cobblegacha.rankings.manage": true,
+      "cobblegacha.rewards.edit": true,
+      "cobblegacha.settings.manage": true,
+      "cobblegacha.shop.edit": true
+    },
+    "moderator": {
+      "cobblegacha.banners.rotation": true,
+      "cobblegacha.banners.view": true,
+      "cobblegacha.rankings.manage": true
+    },
+    "quest_manager": {
+      "cobblegacha.quests.edit": true
+    },
+    "shop_manager": {
+      "cobblegacha.banners.balance": true,
+      "cobblegacha.banners.view": true,
+      "cobblegacha.shop.edit": true
+    }
+  },
+  "players": {}
+}

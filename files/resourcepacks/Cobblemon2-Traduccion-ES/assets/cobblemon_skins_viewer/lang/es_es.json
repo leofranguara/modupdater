@@ -1,0 +1,13 @@
+{
+  "cobblemon_skins_viewer.button.skins": "Skins",
+  "cobblemon_skins_viewer.screen.title": "%s - Skins",
+  "cobblemon_skins_viewer.screen.how_to_get": "Cómo conseguirlo",
+  "cobblemon_skins_viewer.screen.cosmetic_hint": "Dale este objeto al Pokémon desde su rueda de interacción.",
+  "cobblemon_skins_viewer.screen.default_skin": "Aspecto por defecto de este Pokémon.",
+  "cobblemon_skins_viewer.screen.no_item": "Sin objeto conocido. Puede venir de un evento, un spawn u otro mod.",
+  "cobblemon_skins_viewer.screen.back_hint": "Esc: volver",
+  "cobblemon_skins_viewer.screen.rotate_hint": "Arrastrar: rotar  -  Clic derecho: restablecer",
+  "cobblemon_skins_viewer.skin.base": "Por defecto",
+  "cobblemon_skins_viewer.item.tag": "cualquier #%s",
+  "cobblemon_skins_viewer.item.missing": "%s (mod no instalado)"
+}

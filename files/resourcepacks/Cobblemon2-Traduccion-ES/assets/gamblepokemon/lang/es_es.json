@@ -1,0 +1,12 @@
+{
+  "block.gamblepokemon.roulette_table": "Mesa de Ruleta",
+  "block.gamblepokemon.coinflip_table": "Mesa de Cara o Cruz",
+  "block.gamblepokemon.race_booth": "Cabina de Carreras",
+  "block.gamblepokemon.circle_table": "Mesa de Póker",
+  "block.gamblepokemon.poker_bench": "Banco de Póker",
+  "block.gamblepokemon.blackjack_table": "Mesa de Blackjack",
+  "block.gamblepokemon.crash_table": "Mesa de Crash",
+  "block.gamblepokemon.plinko_table": "Mesa de Plinko",
+  "block.gamblepokemon.keno_table": "Mesa de Keno",
+  "entity.gamblepokemon.seat": "Asiento"
+}

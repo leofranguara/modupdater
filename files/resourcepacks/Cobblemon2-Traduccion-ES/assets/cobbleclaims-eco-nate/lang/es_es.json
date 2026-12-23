@@ -1,0 +1,9 @@
+{
+  "block.cobbleclaims-eco-nate.parcel_block": "Atril de zona",
+  "item.cobbleclaims-eco-nate.parcel_block": "Atril de terreno (15×15)",
+  "item.cobbleclaims-eco-nate.shop_pupitre_s": "Atril de tienda S (15×15)",
+  "item.cobbleclaims-eco-nate.shop_pupitre_m": "Atril de tienda M (25×25)",
+  "item.cobbleclaims-eco-nate.shop_pupitre_l": "Atril de tienda L (35×35)",
+  "item.cobbleclaims-eco-nate.shop_pupitre_xl": "Atril de tienda XL (45×45)",
+  "entity.cobbleclaims-eco-nate.parcel_agent": "NPC de CobbleClaims"
+}

@@ -1,0 +1,171 @@
+{
+    "create_only":  [
+                        "config/jade/jade.json"
+                    ],
+    "ignore":  [
+                   "options.txt",
+                   "servers.dat",
+                   "servers.dat_old",
+                   "command_history.txt",
+                   "usercache.json",
+                   "config/actualizador_mod.json",
+                   "config/sodium-options.json",
+                   "config/sodium-extra-options.json",
+                   "config/sodium-extra.properties",
+                   "config/sodium-fingerprint.json",
+                   "config/sodium-mixins.properties",
+                   "config/sodium-shadowy-path-blocks-options.json",
+                   "config/iris.properties",
+                   "config/iris-excluded.json",
+                   "config/renderscale.json5",
+                   "config/dynamic_fps.json",
+                   "config/entityculling.json",
+                   "config/moreculling.toml",
+                   "config/immediatelyfast.json",
+                   "config/enhanced_bes.properties",
+                   "config/badoptimizations.txt",
+                   "config/clearview-client.json",
+                   "config/scalablelux.properties",
+                   "config/c2me.toml",
+                   "config/lithium.properties",
+                   "config/ferritecore.mixin.properties",
+                   "config/modernfix-mixins.properties",
+                   "config/voicechat/voicechat-client.properties",
+                   "config/voicechat/category-volumes.properties",
+                   "config/voicechat/player-volumes.properties",
+                   "config/voicechat/username-cache.json",
+                   "config/emotecraft.json",
+                   "config/emotecraft_emote_map.json",
+                   "config/languagereload.json",
+                   "config/betterthirdperson.json5",
+                   "config/betterf3.json",
+                   "config/appleskin.json5",
+                   "config/modmenu.json",
+                   "config/minecraft-cursor.json",
+                   "config/soundsbegone.json",
+                   "config/fancymenu/user_variables.db"
+               ],
+    "ignore_prefixes":  [
+                            "config/chiselmon/worlds/",
+                            "config/spark/",
+                            "config/crash_assistant/"
+                        ],
+    "ignore_globs":  [
+                         "shaderpacks/*.txt",
+                         "*.log"
+                     ],
+    "external_files":  [
+                           {
+                               "path":  "mods/Cobblemon AFP 2.0.2-1.21.1-Fabric.jar",
+                               "sha256":  "8828a6e1faee7c89397d298864606d0397634f74b1cceb360df95eef0d1e18ce",
+                               "size":  121034692,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/nHMcH3tj/versions/gzbzVgfi/Cobblemon%20AFP%202.0.2-1.21.1-Fabric.jar"
+                           },
+                           {
+                               "path":  "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+                               "sha256":  "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+                               "size":  139966403,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+                           },
+                           {
+                               "path":  "mods/cobblemon-trainers-2.4.0.jar",
+                               "sha256":  "f3bd5c69dbdeffe883ecbaa6c7725bf7ddeb35d8f86caa663056e863957bf10e",
+                               "size":  44747518,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/khlinTrc/versions/3sZ4i41m/cobblemon-trainers-2.4.0.jar"
+                           },
+                           {
+                               "path":  "mods/cobblemonopponents-fabric-1.8.0.jar",
+                               "sha256":  "e8b8f559f8e3bc38b1a1c29183903b44baf003e971c19eec82094c10dc467611",
+                               "size":  30740566,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/12e2QV8Q/versions/nmq9DGIq/cobblemonopponents-fabric-1.8.0.jar"
+                           },
+                           {
+                               "path":  "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
+                               "sha256":  "e3ec368ad9f13def60f77407e9a88fc40576cc3ae36fa75795ed861220599c24",
+                               "size":  52073009,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar"
+                           },
+                           {
+                               "path":  "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
+                               "sha256":  "57c144e22552149bf4f2f3ca48a2580845f8483a28babb16e3641b442aa0bb89",
+                               "size":  73776706,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/zj3GsKts/versions/yxoCB8d4/cobblesafari-fabric-1.21.1-0.4.1.jar"
+                           },
+                           {
+                               "path":  "mods/CobbleThemes-1.0.1.jar",
+                               "sha256":  "fddd68efc08bf3d0e1bdfcfa35cb6372922c1df0415f479bcc8e9305863787ac",
+                               "size":  174223680,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/PAO12Ixe/versions/Qrdq2nlk/CobbleThemes-1.0.1.jar"
+                           },
+                           {
+                               "path":  "mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+                               "sha256":  "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
+                               "size":  38544780,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5gN8ZkT4/fancymenu_fabric_3.11.1_MC_1.21.1.jar"
+                           },
+                           {
+                               "path":  "mods/Gacha-Time-Fabric-1.0.jar",
+                               "sha256":  "e024355727a49817abb03594a977655788a032af26ac5e4444192823ed175a23",
+                               "size":  56722722,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/Hc0S9Ugh/versions/SPrM3uIo/Gacha-Time-Fabric-1.0.jar"
+                           },
+                           {
+                               "path":  "mods/lasers-fakemon-pack-1.7.2.jar",
+                               "sha256":  "29a4fb64264d7ae38de372a3e7a5769b8b643d54c71ad766d03928b03b5905e0",
+                               "size":  30481299,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/MkY2yZlo/versions/DOxlQtzH/lasers-fakemon-pack-1.7.2.jar"
+                           },
+                           {
+                               "path":  "mods/lively-mons-1.11.3.jar",
+                               "sha256":  "db5095b085abe3fedf5610f3805f812493a2efaebf7320ba1ba2453c6a3294b9",
+                               "size":  34716312,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/KLxbNxCP/versions/LPkZNr5m/lively-mons-1.11.3.jar"
+                           },
+                           {
+                               "path":  "mods/reactivemusic-fabric-1.3.5+1.21.1.jar",
+                               "sha256":  "beb9de3cd82d1ddebbba9baae65456f48c6f3be34712e946d782364b1bf6fdc0",
+                               "size":  294710534,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/Bqnfeesx/versions/CdeSdetl/reactivemusic-fabric-1.3.5%2B1.21.1.jar"
+                           },
+                           {
+                               "path":  "mods/VanillaBackport-fabric-1.21.1-1.2.2.jar",
+                               "sha256":  "e0f73c72ac1ce16bcde2bd7351fb45c7087e9d48797426c3bed842e5e3e73f70",
+                               "size":  63988749,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/6xwxDTgf/versions/pdLJZwZ1/VanillaBackport-fabric-1.21.1-1.2.2.jar"
+                           },
+                           {
+                               "path":  "mods/watermedia_binaries-3.0.4.jar",
+                               "sha256":  "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3",
+                               "size":  152516392,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+                           },
+                           {
+                               "path":  "resourcepacks/Cobblemon Kiria Battle Themes.zip",
+                               "sha256":  "60c6cd2fe5155f05795d4eecc105cbed5eb45e74069a16e68106e357b20b486d",
+                               "size":  241301930,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/9llLIUdz/versions/wDSIKSst/Cobblemon%20Kiria%20Battle%20Themes.zip"
+                           },
+                           {
+                               "path":  "resourcepacks/Cobblemon-Reactive-Classic-Music-v1.2.zip",
+                               "sha256":  "9ddd0394bce6e7b5a558558f111661c0678aa6b9fa7e366450fcfc777655be1c",
+                               "size":  255748392,
+                               "mode":  "overwrite",
+                               "url":  "https://cdn.modrinth.com/data/TLgPsS8t/versions/DY2X8vjA/Cobblemon-Reactive-Classic-Music-v1.2.zip"
+                           }
+                       ]
+}

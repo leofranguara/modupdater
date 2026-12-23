@@ -1,0 +1,168 @@
+{
+  "spidops_web_launcher": {
+    "swing": true,
+    "sticky_web": true,
+    "reel": true,
+    "entity_anchor": true,
+    "block_anchor": true
+  },
+  "alolan_marowak_staff": {
+    "flamethrower": true,
+    "ignition": true
+  },
+  "alolan_marowak_skull": {
+    "placement": true
+  },
+  "marowak_bone": {
+    "boomerang": true,
+    "curved_throw": true
+  },
+  "water_shuriken": {
+    "throw": true,
+    "cut_blocks": true,
+    "extinguish_fire": true,
+    "passive_recharge": true,
+    "partner_recharge": true
+  },
+  "greninja_kunai": {
+    "throw": true,
+    "substitution": true,
+    "water_burst": true,
+    "extinguish_fire": true,
+    "piercing_damage": true,
+    "dive_at_max_range": true,
+    "passive_recharge": true,
+    "partner_recharge": true
+  },
+  "greninja_katana": {
+    "vertical_slash": true,
+    "horizontal_slash": true,
+    "extinguish_fire": true,
+    "passive_recharge": true,
+    "partner_recharge": true
+  },
+  "sirfetchd_spear": {
+    "thrust": true,
+    "charge": true
+  },
+  "sirfetchd_shield": {
+    "counterattack_bonus": true
+  },
+  "kleavor_axe": {
+    "dual_wield": true,
+    "combo": true
+  },
+  "blastoise_shell": {
+    "rear_protection": true,
+    "water_jetpack": true,
+    "extinguish_fire": true
+  },
+  "seviper_dagger": {
+    "throw": true,
+    "toxic": true,
+    "empowered_recovery": true,
+    "zombie_throw": true,
+    "zombie_equipment": true
+  },
+  "magnezone_magnet": {
+    "block_pickup": true,
+    "mob_pickup": true,
+    "item_attraction": true
+  },
+  "bastiodon_shield": {
+    "perfect_parry": true,
+    "knockback": true,
+    "ground_slam": true,
+    "slam_fall_protection": true
+  },
+  "aegislash_shield": {
+    "shield_strike": true,
+    "throw": true,
+    "weakening_parry": true,
+    "ricochet": true
+  },
+  "magmortar_cannon": {
+    "fireball": true,
+    "ignition": true
+  },
+  "clawitzer_claw": {
+    "bubble": true,
+    "hydro_pump": true,
+    "aqua_jet": true,
+    "extinguish_fire": true
+  },
+  "eiscue_helmet": {
+    "ice_face": true,
+    "cold_recovery": true
+  },
+  "sneasler_claws": {
+    "alternating_strikes": true,
+    "lunge": true,
+    "wall_cling": true,
+    "ceiling_cling": true,
+    "charged_jump": true,
+    "toxic": true
+  },
+  "torkoal_shell": {
+    "smelting": true,
+    "storage": true,
+    "placement": true,
+    "solar_heat": true,
+    "heat_sources": true,
+    "rear_smoke": true,
+    "smoke_blindness": true,
+    "smoke_ignition": true,
+    "lava_flotation": true
+  },
+  "excadrill_drill": {
+    "multi_tool": true,
+    "area_mining": true,
+    "earth_repair": true
+  },
+  "gholdengo_board": {
+    "riding": true,
+    "auto_step": true,
+    "gold_rush": true,
+    "charged_jump": true
+  },
+  "inteleon_glider": {
+    "gliding": true,
+    "dive": true,
+    "water_skimming": true,
+    "updrafts": true
+  },
+  "cofagrigus_sarcophagus": {
+    "hostile_spawn_ward": true,
+    "spawner_ward": true,
+    "buried_treasure": true,
+    "transmutation": true
+  },
+  "scovillain_seed": {
+    "planting": true,
+    "flamethrower": true,
+    "fire_blast": true,
+    "fire_fang": true,
+    "razor_leaf": true,
+    "giga_drain": true,
+    "leaf_storm": true,
+    "synthesis": true
+  },
+  "delibird_sack": {
+    "throw": true,
+    "area_effect": true,
+    "healing": true,
+    "damage": true
+  },
+  "relic_guide": {
+    "open_guide": true
+  },
+  "shedinja_halo": {
+    "death_protection": true,
+    "heart_pulse": true
+  },
+  "heliolisk_shield": {
+    "sunlight_charge": true,
+    "parry_beam": true,
+    "impact_area": true
+  }
+}

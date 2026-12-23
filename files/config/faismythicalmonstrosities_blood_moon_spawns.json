@@ -1,0 +1,423 @@
+[
+  {
+    "species": "cobblemon:ursaluna aspect\u003dbloodmoon",
+    "weight": 0.015,
+    "minLevel": 84,
+    "maxLevel": 88,
+    "scale": 1.65,
+    "minIntensity": 0.72,
+    "condition": "miniboss",
+    "minibossTitle": "Ursaluna",
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_taiga",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 62,
+    "maxY": 130,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": []
+  },
+  {
+    "species": "cobblemon:faylure",
+    "weight": 0.08,
+    "minLevel": 56,
+    "maxLevel": 64,
+    "ability": "deathblossom",
+    "scale": 1.0,
+    "minIntensity": 0.15,
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_swamp"
+    ],
+    "minY": 58,
+    "maxY": 110,
+    "requiredWeather": "rain",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 6,
+    "requiredNearbyFluid": "water",
+    "nearbyFluidRadius": 3
+  },
+  {
+    "species": "cobblemon:bloodsplitter",
+    "weight": 0.24,
+    "minLevel": 48,
+    "maxLevel": 56,
+    "ability": "facecollector",
+    "scale": 1.0,
+    "minIntensity": 0.0,
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 60,
+    "maxY": 120,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiredLunarEvent": "blood_moon",
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [
+      "#minecraft:is_beach"
+    ],
+    "minBlockLight": 0,
+    "maxBlockLight": 3
+  },
+  {
+    "species": "cobblemon:umbreon",
+    "weight": 0.18,
+    "minLevel": 38,
+    "maxLevel": 46,
+    "scale": 1.0,
+    "minIntensity": 0.0,
+    "requiredBiomeTags": [
+      "#minecraft:is_overworld"
+    ],
+    "minY": 60,
+    "maxY": 124,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [
+      4
+    ],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minSkyLight": 6,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:zoroark_hisui",
+    "weight": 0.13,
+    "minLevel": 52,
+    "maxLevel": 60,
+    "scale": 1.0,
+    "minIntensity": 0.32,
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_badlands",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 62,
+    "maxY": 140,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [],
+    "requiredLunarEvent": "blood_moon",
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 7
+  },
+  {
+    "species": "cobblemon:lunatone",
+    "weight": 0.07,
+    "minLevel": 43,
+    "maxLevel": 49,
+    "scale": 1.0,
+    "minIntensity": 0.0,
+    "requiredBiomeTags": [
+      "#minecraft:is_mountain",
+      "#minecraft:is_beach",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 64,
+    "maxY": 180,
+    "requiredWeather": "clear",
+    "requiredMoonPhase": 0,
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minSkyLight": 10,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:spiritomb",
+    "weight": 0.09,
+    "minLevel": 50,
+    "maxLevel": 58,
+    "scale": 1.05,
+    "minIntensity": 0.4,
+    "requiredBiomeTags": [
+      "#minecraft:is_overworld"
+    ],
+    "minY": -24,
+    "maxY": 45,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [
+      0
+    ],
+    "requiresOpenSky": false,
+    "excludedBiomeTags": [
+      "#minecraft:is_ocean"
+    ],
+    "minBlockLight": 0,
+    "maxBlockLight": 4
+  },
+  {
+    "species": "cobblemon:mismagius",
+    "weight": 0.075,
+    "minLevel": 52,
+    "maxLevel": 60,
+    "scale": 1.0,
+    "minIntensity": 0.48,
+    "requiredBiomeTags": [
+      "#minecraft:is_overworld"
+    ],
+    "minY": 65,
+    "maxY": 170,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 5
+  },
+  {
+    "species": "cobblemon:absol",
+    "weight": 0.12,
+    "minLevel": 44,
+    "maxLevel": 53,
+    "scale": 1.0,
+    "minIntensity": 0.22,
+    "requiredBiomeTags": [
+      "#minecraft:is_mountain",
+      "#minecraft:is_forest"
+    ],
+    "minY": 68,
+    "maxY": 200,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minSkyLight": 8,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:honchkrow",
+    "weight": 0.085,
+    "minLevel": 47,
+    "maxLevel": 56,
+    "ability": "superluck",
+    "scale": 1.0,
+    "minIntensity": 0.18,
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 62,
+    "maxY": 140,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [
+      "#minecraft:is_jungle"
+    ],
+    "minSkyLight": 7,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:houndoom",
+    "weight": 0.07,
+    "minLevel": 50,
+    "maxLevel": 59,
+    "ability": "flashfire",
+    "scale": 1.0,
+    "minIntensity": 0.36,
+    "requiredBiomeTags": [
+      "#minecraft:is_badlands",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 58,
+    "maxY": 132,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 6,
+    "requiredNearbyFluid": "lava",
+    "nearbyFluidRadius": 4
+  },
+  {
+    "species": "cobblemon:froslass",
+    "weight": 0.062,
+    "minLevel": 49,
+    "maxLevel": 58,
+    "scale": 1.0,
+    "minIntensity": 0.28,
+    "requiredBiomeTags": [
+      "#minecraft:is_taiga",
+      "#minecraft:is_mountain"
+    ],
+    "minY": 80,
+    "maxY": 196,
+    "requiredWeather": "clear",
+    "requiredMoonPhase": 0,
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minSkyLight": 6,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:weavile",
+    "weight": 0.072,
+    "minLevel": 52,
+    "maxLevel": 61,
+    "ability": "pressure",
+    "scale": 1.0,
+    "minIntensity": 0.46,
+    "requiredBiomeTags": [
+      "#minecraft:is_mountain",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 92,
+    "maxY": 220,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 5
+  },
+  {
+    "species": "cobblemon:hydreigon",
+    "weight": 0.018,
+    "minLevel": 78,
+    "maxLevel": 84,
+    "scale": 1.18,
+    "minIntensity": 0.82,
+    "condition": "miniboss",
+    "minibossTitle": "Hydreigon",
+    "requiredBiomeTags": [
+      "#minecraft:is_overworld"
+    ],
+    "minY": 64,
+    "maxY": 170,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [
+      4
+    ],
+    "requiredLunarEvent": "blood_moon",
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [
+      "#minecraft:is_beach",
+      "#minecraft:is_ocean"
+    ],
+    "minSkyLight": 8,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:skuntank",
+    "weight": 0.08,
+    "minLevel": 41,
+    "maxLevel": 50,
+    "ability": "aftermath",
+    "scale": 1.0,
+    "minIntensity": 0.16,
+    "requiredBiomeTags": [
+      "#minecraft:is_swamp",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 58,
+    "maxY": 114,
+    "requiredWeather": "rain",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minBlockLight": 0,
+    "maxBlockLight": 6,
+    "requiredNearbyFluid": "water",
+    "nearbyFluidRadius": 3
+  },
+  {
+    "species": "cobblemon:banette",
+    "weight": 0.076,
+    "minLevel": 48,
+    "maxLevel": 57,
+    "scale": 1.0,
+    "minIntensity": 0.33,
+    "requiredBiomeTags": [
+      "#minecraft:is_forest",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 62,
+    "maxY": 136,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [
+      "#minecraft:is_jungle"
+    ],
+    "minBlockLight": 0,
+    "maxBlockLight": 4
+  },
+  {
+    "species": "cobblemon:greninja",
+    "weight": 0.035,
+    "minLevel": 62,
+    "maxLevel": 70,
+    "scale": 1.03,
+    "minIntensity": 0.64,
+    "requiredBiomeTags": [
+      "#minecraft:is_river",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 55,
+    "maxY": 120,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [],
+    "requiredLunarEvent": "blood_moon",
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "requiredNearbyFluid": "water",
+    "nearbyFluidRadius": 4
+  },
+  {
+    "species": "cobblemon:kingambit",
+    "weight": 0.022,
+    "minLevel": 74,
+    "maxLevel": 82,
+    "ability": "supremeoverlord",
+    "scale": 1.15,
+    "minIntensity": 0.86,
+    "condition": "miniboss",
+    "minibossTitle": "Kingambit",
+    "requiredBiomeTags": [
+      "#minecraft:is_badlands",
+      "#minecraft:is_overworld"
+    ],
+    "minY": 66,
+    "maxY": 154,
+    "requiredWeather": "thunder",
+    "excludedMoonPhases": [],
+    "requiredLunarEvent": "blood_moon",
+    "requiresOpenSky": true,
+    "excludedBiomeTags": [],
+    "minSkyLight": 8,
+    "maxSkyLight": 15
+  },
+  {
+    "species": "cobblemon:sableye",
+    "weight": 0.11,
+    "minLevel": 34,
+    "maxLevel": 42,
+    "scale": 1.0,
+    "minIntensity": 0.0,
+    "requiredBiomeTags": [
+      "#minecraft:is_overworld"
+    ],
+    "minY": -48,
+    "maxY": 48,
+    "requiredWeather": "clear",
+    "excludedMoonPhases": [],
+    "requiresOpenSky": false,
+    "excludedBiomeTags": [
+      "#minecraft:is_ocean"
+    ],
+    "minBlockLight": 0,
+    "maxBlockLight": 4
+  }
+]

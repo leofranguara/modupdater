@@ -1,0 +1,22 @@
+{
+  "moneyLossPercent": 10,
+  "xpLevelLossPercent": 50,
+  "healingMachineCooldownSeconds": 900,
+  "healTeam": true,
+  "restorePlayerHealth": true,
+  "triggerOnNpcLoss": true,
+  "triggerOnWildLoss": true,
+  "triggerOutsideBattle": true,
+  "triggerOnPlayerDeath": true,
+  "cooldownTicks": 100,
+  "fadeInTicks": 10,
+  "holdBlackTicks": 40,
+  "fadeOutTicks": 12,
+  "titleText": "¡Te has quedado sin Pokémon disponibles!",
+  "deathTitleText": "¡Has caído inconsciente!",
+  "subtitleWithLossText": "Perdiste $%d en el camino hacia tu refugio...",
+  "subtitleNoLossText": "Corriste hacia un lugar seguro...",
+  "excludedDimensionPrefixes": [
+    "cobblesafari:"
+  ]
+}
