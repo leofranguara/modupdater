@@ -1,7 +1,7 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "version": "2.0.1",
-  "changelog": "Limpiar caches de jugadores y actualizar workflow",
+  "version": "2.0.2",
+  "changelog": "Ignorar configs .properties que reescriben fecha al iniciar",
   "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
   "files": [
     {
@@ -218,18 +218,6 @@
       "path": "config/cobblegacha/cobblegacha-shop.json",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "size": 2,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/cobblegacha-ui.properties",
-      "sha256": "9f3909d6b9f53953f829ceb0d1984e5dc8393fb97943d6e586e7b3fc22a01e1c",
-      "size": 88,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/cobbleserverutils-auto-rotation.properties",
-      "sha256": "7ee7ec9b8061dc37b87a9296fd20b9363079aaba22038234419c79c58c7b3da9",
-      "size": 357,
       "mode": "overwrite"
     },
     {
@@ -1127,12 +1115,6 @@
       "mode": "overwrite"
     },
     {
-      "path": "config/fabric/indigo-renderer.properties",
-      "sha256": "7c9a478bba4669f2910fadfa517e5b04aef39795dfe1f4bd41e397820e029388",
-      "size": 290,
-      "mode": "overwrite"
-    },
-    {
       "path": "config/faismythicalmonstrosities.json",
       "sha256": "704446462f1e7a3083d99d8550d940426590b22fe05ff70b2e5c65bf350ea47f",
       "size": 6933,
@@ -1538,7 +1520,7 @@
       "path": "config/osweather-cobblemon/osweather-cobblemon.properties",
       "sha256": "7a7b57021431c97c549e025671383f36e4f934123a9a357b18682bcb3acacf03",
       "size": 262,
-      "mode": "overwrite"
+      "mode": "create_only"
     },
     {
       "path": "config/osweather/client.toml",
@@ -1568,12 +1550,6 @@
       "path": "config/packed_packs/config.meta.json",
       "sha256": "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67",
       "size": 144,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/packed_packs/preferences.properties",
-      "sha256": "146ab53489a356855ebd366d72a65e18731515c84fdef8f14674e1e332f365a6",
-      "size": 142,
       "mode": "overwrite"
     },
     {
@@ -1622,12 +1598,6 @@
       "path": "config/pokemon-editor/data-editor/manifest.json",
       "sha256": "ae396d4580c46fd36614fb3028967fa596a1f601309e8362ce777bd5e2a96f52",
       "size": 144,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/pokemon_editor-server.properties",
-      "sha256": "fe58def26782d09119149204747e9b72ee49331c18be64c6405029d800501040",
-      "size": 364,
       "mode": "overwrite"
     },
     {
