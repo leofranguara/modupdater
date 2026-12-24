@@ -8,6 +8,8 @@ on:
       - "files/**"
       - "reglas.json"
       - "config-pack.json"
+      - "scripts/generar_manifest.py"
+      - ".github/workflows/actualizar-manifest.yml"
   workflow_dispatch:
     inputs:
       changelog:
@@ -27,14 +29,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
       - name: Generar manifest.json
         env:
