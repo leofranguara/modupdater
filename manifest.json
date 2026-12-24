@@ -1,7 +1,7 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "version": "2.0.0",
-  "changelog": "Versión inicial Cobblemon Extremo 2.0.0",
+  "version": "2.0.1",
+  "changelog": "Limpiar caches de jugadores y actualizar workflow",
   "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
   "files": [
     {
@@ -179,42 +179,6 @@
       "mode": "overwrite"
     },
     {
-      "path": "config/cobblegacha/backups/backup-20261220-212351.zip",
-      "sha256": "7797e5d14aec7e2889ac4adc1423335af1987a45ff4302fa0eca23bdc04d79a4",
-      "size": 31698,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/backups/backup-20261221-035157.zip",
-      "sha256": "aca4d7c1dad6bad4068344032bbe1df3d6a80427c9153bc570fb678e40f3adc7",
-      "size": 65045,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/backups/backup-20261221-045757.zip",
-      "sha256": "0a58d8320edd7f63f7886d6026e7cd9e84c9a6fe0b36877f4c1b8ecad55266c7",
-      "size": 45639,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/backups/backup-20261221-061109.zip",
-      "sha256": "e6b29e18cc2e05c58f67ccfb602021903806c2f595bfa4671993bfb8b14b31c4",
-      "size": 46401,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/backups/backup-20261221-173423.zip",
-      "sha256": "f143098386c886dda0615850fe0f964adc64c2fe62f86256a232755170acf714",
-      "size": 46402,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/backups/backup-20261221-185718.zip",
-      "sha256": "597b26ac4aecb8a14afd98faa0debabae8d2ed0dccb67214b3d88522696cfcd8",
-      "size": 46402,
-      "mode": "overwrite"
-    },
-    {
       "path": "config/cobblegacha/banner-sets.properties",
       "sha256": "7f5271322e3c62f7542708964b210d21184aa78a1a43bd29fa17ee5c67d83b76",
       "size": 3076,
@@ -344,12 +308,6 @@
       "path": "config/cobblemon-battle-lobby.json",
       "sha256": "5cdace954853b75545ce478106e1e86d4c8ba093475bc3054707087b88d3e57d",
       "size": 139,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblemon-clasificacion.json",
-      "sha256": "59f2fca3081e8eda786e9183348429fa02fc392dd2153156d5ae1473e1d1952a",
-      "size": 834,
       "mode": "overwrite"
     },
     {
@@ -1385,12 +1343,6 @@
       "mode": "overwrite"
     },
     {
-      "path": "config/faststats/config.properties",
-      "sha256": "df6535938948b01b5308b0c5c729e52b9e0d1fb14ab50f93738d6cee06718c7e",
-      "size": 1124,
-      "mode": "overwrite"
-    },
-    {
       "path": "config/fightorflight.json5",
       "sha256": "8e9e9777aa93a8c356fc1e26b1527f206618b46a5d8d6f0d36fac21933874b8a",
       "size": 19589,
@@ -1466,12 +1418,6 @@
       "path": "config/jade/sort-order.json",
       "sha256": "34eb1b3086c6198cb8b8ef7cf153dc3ddf6967e73bc522e766bb3f0570bebc32",
       "size": 2693,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/jade/usernamecache.json",
-      "sha256": "acc895740129ce270020f54043d19c9f454f059114de4290ff363b89f0501415",
-      "size": 788,
       "mode": "overwrite"
     },
     {
@@ -1735,12 +1681,6 @@
     {
       "path": "config/rustlingspots-teamrocket/trainers.json",
       "sha256": "da73df259d90bf7bd4eb3cf178e2b405d47b507a087c6d8399750e7622d88982",
-      "size": 14368,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/rustlingspots-teamrocket/trainers.json.migration.bak",
-      "sha256": "c9b6e0ace29131c951572a5c26c4ef2071a39340ffe1a5a7ff3981c6a0d3478c",
       "size": 14368,
       "mode": "overwrite"
     },
@@ -2084,12 +2024,6 @@
       "path": "config/skinrestorer/config.json",
       "sha256": "f534c528527dec2b5d13f9817b97179ba4107bec810d2ed4c605876a37b8b79f",
       "size": 1206,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/skinrestorer/mojang_profile_cache.json",
-      "sha256": "c920613b38b1b6d35ede520c9240b3606ecbe74630540734958d2a7949ef704c",
-      "size": 862,
       "mode": "overwrite"
     },
     {
