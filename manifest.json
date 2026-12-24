@@ -1,7 +1,7 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "version": "2.0.2",
-  "changelog": "Ignorar configs .properties que reescriben fecha al iniciar",
+  "version": "2.0.3",
+  "changelog": "Ignorar config grafica de pantalla completa sin bordes (cwb.json)",
   "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
   "files": [
     {
@@ -836,12 +836,6 @@
       "path": "config/cri.json",
       "sha256": "6223277dea868a09eefbf2b828b8aff8932fb5080c0b769356d703ad19064025",
       "size": 104,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cwb.json",
-      "sha256": "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983",
-      "size": 366,
       "mode": "overwrite"
     },
     {
