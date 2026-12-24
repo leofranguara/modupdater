@@ -43,16 +43,22 @@
                    "config/modmenu.json",
                    "config/minecraft-cursor.json",
                    "config/soundsbegone.json",
-                   "config/fancymenu/user_variables.db"
+                   "config/fancymenu/user_variables.db",
+                   "config/jade/usernamecache.json",
+                   "config/skinrestorer/mojang_profile_cache.json",
+                   "config/cobblemon-clasificacion.json",
+                   "config/faststats/config.properties"
                ],
     "ignore_prefixes":  [
                             "config/chiselmon/worlds/",
                             "config/spark/",
-                            "config/crash_assistant/"
+                            "config/crash_assistant/",
+                            "config/cobblegacha/backups/"
                         ],
     "ignore_globs":  [
                          "shaderpacks/*.txt",
-                         "*.log"
+                         "*.log",
+                         "*.bak"
                      ],
     "external_files":  [
                            {
