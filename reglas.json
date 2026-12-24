@@ -1,6 +1,7 @@
 {
     "create_only":  [
-                        "config/jade/jade.json"
+                        "config/jade/jade.json",
+                        "config/osweather-cobblemon/osweather-cobblemon.properties"
                     ],
     "ignore":  [
                    "options.txt",
@@ -47,7 +48,12 @@
                    "config/jade/usernamecache.json",
                    "config/skinrestorer/mojang_profile_cache.json",
                    "config/cobblemon-clasificacion.json",
-                   "config/faststats/config.properties"
+                   "config/faststats/config.properties",
+                   "config/fabric/indigo-renderer.properties",
+                   "config/pokemon_editor-server.properties",
+                   "config/cobblegacha/cobblegacha-ui.properties",
+                   "config/cobblegacha/cobbleserverutils-auto-rotation.properties",
+                   "config/packed_packs/preferences.properties"
                ],
     "ignore_prefixes":  [
                             "config/chiselmon/worlds/",
