@@ -54,7 +54,8 @@
                    "config/cobblegacha/cobblegacha-ui.properties",
                    "config/cobblegacha/cobbleserverutils-auto-rotation.properties",
                    "config/packed_packs/preferences.properties",
-                   "config/cwb.json"
+                   "config/cwb.json",
+                   "config/cobblegacha/cobbleserverutils-banners.properties"
                ],
     "ignore_prefixes":  [
                             "config/chiselmon/worlds/",
