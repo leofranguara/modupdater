@@ -1,4 +1,17 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/"
+  "github_repo": "leofranguara/modupdater",
+  "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
+  "release_folders": {
+    "mods-grandes": "mods",
+    "resourcepacks-grandes": "resourcepacks",
+    "multimedia-grande": "multimedia",
+    "shaderpacks-grandes": "shaderpacks",
+    "datapacks-grandes": "datapacks"
+  },
+  "auto_create_releases": [
+    "mods-grandes",
+    "resourcepacks-grandes",
+    "multimedia-grande"
+  ]
 }

@@ -10,6 +10,12 @@ on:
       - "config-pack.json"
       - "scripts/generar_manifest.py"
       - ".github/workflows/actualizar-manifest.yml"
+  release:
+    types:
+      - published
+      - edited
+      - released
+      - deleted
   workflow_dispatch:
     inputs:
       changelog:
@@ -31,18 +37,26 @@ jobs:
       - name: Descargar repositorio
         uses: actions/checkout@v7
         with:
+          ref: main
           fetch-depth: 1
 
-      - name: Generar manifest.json
+      - name: Generar manifest.json (files + Releases + Modrinth)
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_CHANGELOG: ${{ github.event.inputs.changelog }}
           COMMIT_MSG: ${{ github.event.head_commit.message }}
+          EVENT_NAME: ${{ github.event_name }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           CHANGELOG="$INPUT_CHANGELOG"
           if [ -z "$CHANGELOG" ]; then
-            CHANGELOG="$COMMIT_MSG"
+            if [ "$EVENT_NAME" = "release" ]; then
+              CHANGELOG="Actualización en $RELEASE_TAG"
+            else
+              CHANGELOG="$COMMIT_MSG"
+            fi
           fi
-          python3 scripts/generar_manifest.py --repo-dir . --changelog "$CHANGELOG"
+          python3 scripts/generar_manifest.py --repo-dir . --ensure-releases --changelog "$CHANGELOG"
 
       - name: Guardar cambios en manifest.json
         run: |
@@ -53,5 +67,5 @@ jobs:
           else
             git add manifest.json
             git commit -m "Actualizar manifest.json automáticamente [skip ci]"
-            git push
+            git push origin main
           fi
