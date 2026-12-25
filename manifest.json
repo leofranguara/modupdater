@@ -1,7 +1,7 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "version": "2.0.4",
-  "changelog": "Actualización en mods-grandes",
+  "version": "2.0.5",
+  "changelog": "Ignorar cobbleserverutils-banners.properties (rota temporizadores diarios)",
   "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
   "files": [
     {
@@ -218,12 +218,6 @@
       "path": "config/cobblegacha/cobblegacha-shop.json",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "size": 2,
-      "mode": "overwrite"
-    },
-    {
-      "path": "config/cobblegacha/cobbleserverutils-banners.properties",
-      "sha256": "e9976d067ed51e3da316d07160abd96c5f875d08e7566a06998da3a642bb60d6",
-      "size": 225327,
       "mode": "overwrite"
     },
     {
