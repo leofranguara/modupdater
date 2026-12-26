@@ -1,7 +1,7 @@
 {
   "pack_name": "Cobblemon Extremo 2.0.0",
-  "version": "2.0.8",
-  "changelog": "mods nuevos",
+  "version": "2.0.9",
+  "changelog": "Actualización en mods-grandes",
   "base_url": "https://raw.githubusercontent.com/leofranguara/modupdater/main/files/",
   "files": [
     {
@@ -3028,13 +3028,6 @@
       "sha256": "207f0ae91b8f10f96995496baaca1c77ad3bdc559391765b96e15f523679ecf7",
       "size": 8815503,
       "mode": "overwrite"
-    },
-    {
-      "path": "mods/evento1-1.0.0.jar",
-      "sha256": "4b785642f0fc8b0e97e84f5a6051fcf58e877eae48ac3921244f394dfb4dd8c0",
-      "size": 29560835,
-      "mode": "overwrite",
-      "url": "https://github.com/leofranguara/modupdater/releases/download/mods-grandes/evento1-1.0.0.jar"
     },
     {
       "path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
